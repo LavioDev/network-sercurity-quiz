@@ -65,6 +65,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-ICMP",
+  "group": "Phần I: câu 1–50",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"ICMP\" bằng tiếng Anh.",
+  "answer": "Internet Control Message Protocol",
+  "note": "Giao thức báo lỗi và kiểm tra kết nối mạng, ví dụ lệnh ping."
+ },
+ {
   "id": "p1-6",
   "group": "Phần I: câu 1–50",
   "ref": "I.6",
@@ -167,6 +176,15 @@ const QUESTIONS = [
    "Tấn công Man-in-the-middle"
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-Malware",
+  "group": "Phần I: câu 1–50",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"Malware\" bằng tiếng Anh.",
+  "answer": "Malicious Software",
+  "note": "Phần mềm độc hại nói chung: virus, worm, trojan, ransomware."
  },
  {
   "id": "p1-14",
@@ -310,6 +328,15 @@ const QUESTIONS = [
    "Điều tra và phân tích tội phạm mạng"
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-MD5",
+  "group": "Phần I: câu 1–50",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"MD5\" bằng tiếng Anh.",
+  "answer": "Message Digest Algorithm 5",
+  "note": "Hàm băm 128 bit dùng kiểm tra toàn vẹn dữ liệu; không còn an toàn trước tấn công va chạm."
  },
  {
   "id": "p1-25",
@@ -533,6 +560,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-NGFW",
+  "group": "Phần I: câu 1–50",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"NGFW\" bằng tiếng Anh.",
+  "answer": "Next-Generation Firewall",
+  "note": "Tường lửa thế hệ mới, tích hợp DPI, IPS và nhận diện ứng dụng."
+ },
+ {
   "id": "p1-42",
   "group": "Phần I: câu 1–50",
   "ref": "I.42",
@@ -596,6 +632,15 @@ const QUESTIONS = [
    "Cập nhật phần mềm tự động"
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-PKI",
+  "group": "Phần I: câu 1–50",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"PKI\" bằng tiếng Anh.",
+  "answer": "Public Key Infrastructure",
+  "note": "Hạ tầng quản lý khóa công khai và chứng chỉ số."
  },
  {
   "id": "p1-47",
@@ -752,6 +797,15 @@ const QUESTIONS = [
    "Tấn công brute-force"
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-SHA",
+  "group": "Phần I: câu 51–100",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SHA\" bằng tiếng Anh.",
+  "answer": "Secure Hash Algorithm",
+  "note": "Họ hàm băm chuẩn (SHA-1, SHA-2, SHA-3); SHA-1 không còn an toàn."
  },
  {
   "id": "p1-59",
@@ -975,6 +1029,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-MFA",
+  "group": "Phần I: câu 51–100",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"MFA\" bằng tiếng Anh.",
+  "answer": "Multi-Factor Authentication",
+  "note": "Xác thực bằng từ hai yếu tố khác loại trở lên."
+ },
+ {
   "id": "p1-76",
   "group": "Phần I: câu 51–100",
   "ref": "I.76",
@@ -1064,6 +1127,15 @@ const QUESTIONS = [
    "Lưu lượng máy chủ được quản lý hiệu quả."
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-SOC",
+  "group": "Phần I: câu 51–100",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SOC\" bằng tiếng Anh.",
+  "answer": "Security Operations Center",
+  "note": "Trung tâm giám sát, phát hiện và ứng phó sự cố an ninh mạng."
  },
  {
   "id": "p1-83",
@@ -1235,6 +1307,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-MITM",
+  "group": "Phần I: câu 51–100",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"MITM\" bằng tiếng Anh.",
+  "answer": "Man-in-the-Middle",
+  "note": "Tấn công chen giữa hai bên đang liên lạc để nghe lén hoặc sửa dữ liệu."
+ },
+ {
   "id": "p1-96",
   "group": "Phần I: câu 51–100",
   "ref": "I.96",
@@ -1300,6 +1381,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-CIA",
+  "group": "Phần I: câu 51–100",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"CIA\" bằng tiếng Anh.",
+  "answer": "Confidentiality, Integrity, Availability",
+  "note": "Ba mục tiêu cốt lõi của an ninh thông tin: tính bí mật, tính toàn vẹn, tính sẵn sàng."
+ },
+ {
   "id": "p2-1",
   "group": "Phần II: câu 1–29",
   "ref": "II.1",
@@ -1337,6 +1427,15 @@ const QUESTIONS = [
    "Tất cả các phương án đều đúng"
   ],
   "answer": 2
+ },
+ {
+  "id": "abbr-TCP",
+  "group": "Phần II: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"TCP\" bằng tiếng Anh.",
+  "answer": "Transmission Control Protocol",
+  "note": "Giao thức tầng giao vận hướng kết nối, truyền dữ liệu tin cậy, đúng thứ tự."
  },
  {
   "id": "p2-4",
@@ -1506,6 +1605,15 @@ const QUESTIONS = [
   "answer": 1
  },
  {
+  "id": "abbr-TPM",
+  "group": "Phần II: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"TPM\" bằng tiếng Anh.",
+  "answer": "Trusted Platform Module",
+  "note": "Phần cứng bảo mật trên bo mạch chủ, lưu khóa mã hóa và kiểm tra toàn vẹn khi khởi động."
+ },
+ {
   "id": "p2-17",
   "group": "Phần II: câu 1–29",
   "ref": "II.17",
@@ -1584,6 +1692,15 @@ const QUESTIONS = [
   "answer": 3
  },
  {
+  "id": "abbr-XSS",
+  "group": "Phần II: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"XSS\" bằng tiếng Anh.",
+  "answer": "Cross-Site Scripting",
+  "note": "Lỗ hổng web cho phép chèn mã độc chạy trên trình duyệt của nạn nhân."
+ },
+ {
   "id": "p2-23",
   "group": "Phần II: câu 1–29",
   "ref": "II.23",
@@ -1646,6 +1763,15 @@ const QUESTIONS = [
    "Transaction Control protocol/ Internet protocol"
   ],
   "answer": 1
+ },
+ {
+  "id": "abbr-SA",
+  "group": "Phần II: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SA\" bằng tiếng Anh.",
+  "answer": "Security Association",
+  "note": "Bộ tham số bảo mật (thuật toán, khóa, thời hạn) hai bên thống nhất trong IPsec."
  },
  {
   "id": "p2-28",
@@ -1909,6 +2035,15 @@ const QUESTIONS = [
   "answer": 1
  },
  {
+  "id": "abbr-NAC",
+  "group": "Phần II: câu 30–60",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"NAC\" bằng tiếng Anh.",
+  "answer": "Network Access Control",
+  "note": "Kiểm tra thiết bị và người dùng trước khi cho kết nối vào mạng."
+ },
+ {
   "id": "p2-49",
   "group": "Phần II: câu 30–60",
   "ref": "II.49",
@@ -2000,6 +2135,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-SMTP",
+  "group": "Phần II: câu 30–60",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SMTP\" bằng tiếng Anh.",
+  "answer": "Simple Mail Transfer Protocol",
+  "note": "Giao thức gửi thư điện tử."
+ },
+ {
   "id": "p2-56",
   "group": "Phần II: câu 30–60",
   "ref": "II.56",
@@ -2064,6 +2208,24 @@ const QUESTIONS = [
    "Kevin Poulsen"
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-IDS",
+  "group": "Phần II: câu 30–60",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"IDS\" bằng tiếng Anh.",
+  "answer": "Intrusion Detection System",
+  "note": "Hệ thống phát hiện và cảnh báo xâm nhập; không tự chặn."
+ },
+ {
+  "id": "abbr-NOC",
+  "group": "Phần II: câu 30–60",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"NOC\" bằng tiếng Anh.",
+  "answer": "Network Operations Center",
+  "note": "Trung tâm giám sát và vận hành hạ tầng mạng."
  },
  {
   "id": "p3-1",
@@ -2144,6 +2306,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-SQLi",
+  "group": "Phần III: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SQLi\" bằng tiếng Anh.",
+  "answer": "SQL Injection",
+  "note": "Tấn công chèn câu lệnh SQL qua dữ liệu đầu vào để đọc hoặc sửa cơ sở dữ liệu trái phép."
+ },
+ {
   "id": "p3-7",
   "group": "Phần III: câu 1–29",
   "ref": "III.7",
@@ -2181,6 +2352,15 @@ const QUESTIONS = [
    "Tất cả các phương án đều đúng"
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-RSA",
+  "group": "Phần III: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"RSA\" bằng tiếng Anh.",
+  "answer": "Rivest-Shamir-Adleman",
+  "note": "Thuật toán mật mã bất đối xứng, dùng để mã hóa và ký số."
  },
  {
   "id": "p3-10",
@@ -2404,6 +2584,15 @@ const QUESTIONS = [
   "answer": 3
  },
  {
+  "id": "abbr-HTTPS",
+  "group": "Phần III: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"HTTPS\" bằng tiếng Anh.",
+  "answer": "HyperText Transfer Protocol Secure",
+  "note": "HTTP chạy trên TLS, có mã hóa dữ liệu và xác thực máy chủ."
+ },
+ {
   "id": "p3-27",
   "group": "Phần III: câu 1–29",
   "ref": "III.27",
@@ -2430,6 +2619,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-SSL",
+  "group": "Phần III: câu 1–29",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SSL\" bằng tiếng Anh.",
+  "answer": "Secure Sockets Layer",
+  "note": "Giao thức mã hóa kết nối mạng, tiền thân của TLS; không còn được dùng."
+ },
+ {
   "id": "p3-29",
   "group": "Phần III: câu 1–29",
   "ref": "III.29",
@@ -2454,6 +2652,15 @@ const QUESTIONS = [
    "Tất cả các phương án đều đúng"
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-DPI",
+  "group": "Phần IV: câu 1–48",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DPI\" bằng tiếng Anh.",
+  "answer": "Deep Packet Inspection",
+  "note": "Kỹ thuật kiểm tra cả nội dung gói tin, không chỉ phần tiêu đề."
  },
  {
   "id": "p4-2",
@@ -2517,6 +2724,15 @@ const QUESTIONS = [
    "Phần mềm gián điệp"
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-DMZ",
+  "group": "Phần IV: câu 1–48",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DMZ\" bằng tiếng Anh.",
+  "answer": "Demilitarized Zone",
+  "note": "Vùng mạng đệm giữa mạng nội bộ và Internet, nơi đặt các máy chủ công khai."
  },
  {
   "id": "p4-7",
@@ -2827,6 +3043,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-DES",
+  "group": "Phần IV: câu 1–48",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DES\" bằng tiếng Anh.",
+  "answer": "Data Encryption Standard",
+  "note": "Chuẩn mã hóa khối đối xứng cũ, khóa 56 bit; không còn an toàn."
+ },
+ {
   "id": "p4-31",
   "group": "Phần IV: câu 1–48",
   "ref": "IV.31",
@@ -2981,6 +3206,15 @@ const QUESTIONS = [
    "Một mạng intranet công ty"
   ],
   "answer": 2
+ },
+ {
+  "id": "abbr-TLS",
+  "group": "Phần IV: câu 1–48",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"TLS\" bằng tiếng Anh.",
+  "answer": "Transport Layer Security",
+  "note": "Giao thức mã hóa và xác thực kết nối mạng, thay thế SSL; dùng trong HTTPS."
  },
  {
   "id": "p4-43",
@@ -3412,6 +3646,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-DDoS",
+  "group": "Phần IV: câu 49–97",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DDoS\" bằng tiếng Anh.",
+  "answer": "Distributed Denial of Service",
+  "note": "Tấn công từ chối dịch vụ từ nhiều nguồn cùng lúc, làm hệ thống quá tải."
+ },
+ {
   "id": "p4-76",
   "group": "Phần IV: câu 49–97",
   "ref": "IV.76",
@@ -3477,6 +3720,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-AES",
+  "group": "Phần IV: câu 49–97",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"AES\" bằng tiếng Anh.",
+  "answer": "Advanced Encryption Standard",
+  "note": "Chuẩn mã hóa khối đối xứng thay thế DES; khóa 128, 192 hoặc 256 bit."
+ },
+ {
   "id": "p4-81",
   "group": "Phần IV: câu 49–97",
   "ref": "IV.81",
@@ -3540,6 +3792,15 @@ const QUESTIONS = [
    "Tất cả các phương án đều đúng"
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-DTLS",
+  "group": "Phần IV: câu 49–97",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DTLS\" bằng tiếng Anh.",
+  "answer": "Datagram Transport Layer Security",
+  "note": "Giao thức bảo mật dựa trên TLS, hoạt động trên UDP."
  },
  {
   "id": "p4-86",
@@ -3644,6 +3905,15 @@ const QUESTIONS = [
    "Các phương pháp để bảo vệ tài liệu của bạn khỏi các vi phạm vật lý."
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-APT",
+  "group": "Phần IV: câu 49–97",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"APT\" bằng tiếng Anh.",
+  "answer": "Advanced Persistent Threat",
+  "note": "Tấn công có chủ đích, âm thầm và kéo dài vào một mục tiêu cụ thể."
  },
  {
   "id": "p4-94",
@@ -3993,6 +4263,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-OTP",
+  "group": "Phần IV: câu 98–146",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"OTP\" bằng tiếng Anh.",
+  "answer": "One-Time Password",
+  "note": "Mật khẩu chỉ dùng được một lần, thường có thời hạn ngắn."
+ },
+ {
   "id": "p4-121",
   "group": "Phần IV: câu 98–146",
   "ref": "IV.121",
@@ -4030,6 +4309,15 @@ const QUESTIONS = [
    "Chèn mã (script) phía máy khách vào các trang web."
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-CA",
+  "group": "Phần IV: câu 98–146",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"CA\" bằng tiếng Anh.",
+  "answer": "Certificate Authority",
+  "note": "Tổ chức cấp, quản lý và thu hồi chứng chỉ số, xác nhận chủ sở hữu khóa công khai."
  },
  {
   "id": "p4-124",
@@ -4095,6 +4383,15 @@ const QUESTIONS = [
    "Là toàn bộ dữ liệu của một mạng máy tính."
   ],
   "answer": 2
+ },
+ {
+  "id": "abbr-DNS",
+  "group": "Phần IV: câu 98–146",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DNS\" bằng tiếng Anh.",
+  "answer": "Domain Name System",
+  "note": "Hệ thống phân giải tên miền thành địa chỉ IP."
  },
  {
   "id": "p4-129",
@@ -4331,6 +4628,15 @@ const QUESTIONS = [
   "answer": 1
  },
  {
+  "id": "abbr-ACL",
+  "group": "Phần IV: câu 98–146",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"ACL\" bằng tiếng Anh.",
+  "answer": "Access Control List",
+  "note": "Danh sách quy tắc cho phép hoặc từ chối truy cập tài nguyên hệ thống, mạng."
+ },
+ {
   "id": "p4-147",
   "group": "Phần IV: câu 147–195",
   "ref": "IV.147",
@@ -4342,6 +4648,15 @@ const QUESTIONS = [
    "Máy chủ được xây dựng trên NoSQL."
   ],
   "answer": 1
+ },
+ {
+  "id": "abbr-IPS",
+  "group": "Phần IV: câu 147–195",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"IPS\" bằng tiếng Anh.",
+  "answer": "Intrusion Prevention System",
+  "note": "Hệ thống phát hiện và tự động chặn xâm nhập."
  },
  {
   "id": "p4-148",
@@ -4631,6 +4946,15 @@ const QUESTIONS = [
   "answer": 0
  },
  {
+  "id": "abbr-AV",
+  "group": "Phần IV: câu 147–195",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"AV\" bằng tiếng Anh.",
+  "answer": "Antivirus",
+  "note": "Phần mềm phát hiện, ngăn chặn và loại bỏ mã độc."
+ },
+ {
   "id": "p4-170",
   "group": "Phần IV: câu 147–195",
   "ref": "IV.170",
@@ -4694,6 +5018,15 @@ const QUESTIONS = [
    "Khóa xác thực công khai."
   ],
   "answer": 2
+ },
+ {
+  "id": "abbr-UTM",
+  "group": "Phần IV: câu 147–195",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"UTM\" bằng tiếng Anh.",
+  "answer": "Unified Threat Management",
+  "note": "Giải pháp gộp nhiều chức năng bảo mật (tường lửa, AV, IPS, VPN) trên một thiết bị."
  },
  {
   "id": "p4-175",
@@ -4944,6 +5277,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-UDP",
+  "group": "Phần IV: câu 147–195",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"UDP\" bằng tiếng Anh.",
+  "answer": "User Datagram Protocol",
+  "note": "Giao thức tầng giao vận không kết nối, nhanh nhưng không đảm bảo dữ liệu đến nơi."
+ },
+ {
   "id": "p4-194",
   "group": "Phần IV: câu 147–195",
   "ref": "IV.194",
@@ -5085,6 +5427,15 @@ const QUESTIONS = [
    "Tất cả các phương án đều đúng"
   ],
   "answer": 3
+ },
+ {
+  "id": "abbr-WAF",
+  "group": "Phần IV: câu 196–244",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"WAF\" bằng tiếng Anh.",
+  "answer": "Web Application Firewall",
+  "note": "Tường lửa ứng dụng web, lọc lưu lượng HTTP/HTTPS để chặn SQLi, XSS."
  },
  {
   "id": "p4-205",
@@ -5347,6 +5698,15 @@ const QUESTIONS = [
   "answer": 3
  },
  {
+  "id": "abbr-3DES",
+  "group": "Phần IV: câu 196–244",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"3DES\" bằng tiếng Anh.",
+  "answer": "Triple Data Encryption Standard",
+  "note": "Mã hóa khối đối xứng, áp dụng DES ba lần cho mỗi khối dữ liệu; đã lỗi thời."
+ },
+ {
   "id": "p4-225",
   "group": "Phần IV: câu 196–244",
   "ref": "IV.225",
@@ -5425,6 +5785,15 @@ const QUESTIONS = [
   "answer": 3
  },
  {
+  "id": "abbr-2FA",
+  "group": "Phần IV: câu 196–244",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"2FA\" bằng tiếng Anh.",
+  "answer": "Two-Factor Authentication",
+  "note": "Xác thực bằng hai yếu tố khác loại, ví dụ mật khẩu và mã OTP."
+ },
+ {
   "id": "p4-231",
   "group": "Phần IV: câu 196–244",
   "ref": "IV.231",
@@ -5449,6 +5818,15 @@ const QUESTIONS = [
    "Gắn thẻ thư rác"
   ],
   "answer": 1
+ },
+ {
+  "id": "abbr-DH",
+  "group": "Phần IV: câu 196–244",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"DH\" bằng tiếng Anh.",
+  "answer": "Diffie-Hellman",
+  "note": "Thuật toán trao đổi khóa, giúp hai bên tạo khóa bí mật chung qua kênh không an toàn."
  },
  {
   "id": "p4-233",
@@ -5789,6 +6167,15 @@ const QUESTIONS = [
   "answer": 2
  },
  {
+  "id": "abbr-HTTP",
+  "group": "Phần IV: câu 245–293",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"HTTP\" bằng tiếng Anh.",
+  "answer": "HyperText Transfer Protocol",
+  "note": "Giao thức truyền nội dung web giữa trình duyệt và máy chủ; không mã hóa."
+ },
+ {
   "id": "p4-259",
   "group": "Phần IV: câu 245–293",
   "ref": "IV.259",
@@ -5958,6 +6345,15 @@ const QUESTIONS = [
   "answer": 3
  },
  {
+  "id": "abbr-WPA2",
+  "group": "Phần IV: câu 245–293",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"WPA2\" bằng tiếng Anh.",
+  "answer": "Wi-Fi Protected Access 2",
+  "note": "Chuẩn bảo mật Wi-Fi, dùng mã hóa AES."
+ },
+ {
   "id": "p4-272",
   "group": "Phần IV: câu 245–293",
   "ref": "IV.272",
@@ -5967,6 +6363,15 @@ const QUESTIONS = [
    "Âm tính giả (False negatives)."
   ],
   "answer": 0
+ },
+ {
+  "id": "abbr-SIEM",
+  "group": "Phần IV: câu 245–293",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"SIEM\" bằng tiếng Anh.",
+  "answer": "Security Information and Event Management",
+  "note": "Hệ thống thu thập, phân tích nhật ký từ nhiều nguồn để phát hiện và cảnh báo sự cố."
  },
  {
   "id": "p4-273",
@@ -5993,6 +6398,15 @@ const QUESTIONS = [
    "Không có phương án nào đúng"
   ],
   "answer": 1
+ },
+ {
+  "id": "abbr-VPN",
+  "group": "Phần IV: câu 245–293",
+  "ref": "Viết tắt",
+  "type": "text",
+  "q": "Viết đầy đủ từ viết tắt \"VPN\" bằng tiếng Anh.",
+  "answer": "Virtual Private Network",
+  "note": "Mạng riêng ảo, tạo kết nối mã hóa qua mạng công cộng."
  },
  {
   "id": "p4-275",

@@ -59,6 +59,11 @@ h1:focus, h2:focus { outline:none; }
 .option.ok, .option.ok:hover:not(:disabled), .nums .ok { background:var(--ok-bg); border-color:var(--ok); color:var(--ok); }
 .option.bad, .option.bad:hover:not(:disabled), .nums .bad { background:var(--bad-bg); border-color:var(--bad); color:var(--bad); }
 .tag { flex:none; font-weight:700; font-size:13px; }
+.typed { margin-top:16px; display:flex; flex-wrap:wrap; gap:10px; }
+.typed input { flex:1 1 240px; min-width:0; min-height:44px; font:inherit; color:inherit; background:transparent; border:1.5px solid var(--line); border-radius:12px; padding:8px 14px; }
+.typed input.ok { border-color:var(--ok); background:var(--ok-bg); }
+.typed input.bad { border-color:var(--bad); background:var(--bad-bg); }
+.typed .muted, .typed p { flex-basis:100%; }
 .note { border-left:3px solid var(--accent); padding-left:10px; margin-top:12px; }
 .verdict { font-weight:700; margin-top:12px; min-height:1.6em; }
 .ok-text { color:var(--ok); }
@@ -166,7 +171,12 @@ function shuffle(list) {
   return a;
 }
 const lastOption = /^(Tất cả|Cả |Không (có )?(phương án|lựa chọn|câu|đáp án))/;
+const clean = t => t.normalize('NFC').replace(/[\u2010-\u2015]/g, '-').replace(/\s+/g, ' ').trim();
+const correct = (q, pick) => pick !== null && (q.type === 'text' ? clean(pick) === clean(q.answer) : pick === q.answer);
+const answerText = q => q.type === 'text' ? q.answer : q.options[q.answer];
+const caseHint = (q, pick) => q.type === 'text' && pick !== null && !correct(q, pick) && clean(pick).toLowerCase() === clean(q.answer).toLowerCase() ? ' (đúng chữ, sai hoa/thường)' : '';
 function optionOrder(q, mix) {
+  if (q.type === 'text') return [];
   const all = q.options.map((_, i) => i);
   if (!mix || all.length < 3) return all;
   const pinned = all.filter(i => lastOption.test(q.options[i]));
@@ -245,13 +255,31 @@ function quiz(title, questions, isExam = false) {
     confirmBox.replaceChildren(el('div', { className: 'box' }, el('span', {}, message), el('div', { className: 'bar' }, stay, button(yes, action, 'primary'))));
     stay.focus();
   }
-  const isRight = n => picks[n] === items[n].q.answer;
+  const isRight = n => correct(items[n].q, picks[n]);
+  const typed = () => {
+    const input = el('input', { type: 'text', value: picks[i] ?? '', placeholder: 'Nhập tên đầy đủ', autocomplete: 'off', spellcheck: false });
+    for (const [k, v] of [['autocapitalize', 'off'], ['autocorrect', 'off'], ['aria-label', 'Câu trả lời']]) input.setAttribute(k, v);
+    if (isExam) input.oninput = () => { picks[i] = input.value.trim() ? input.value : null; confirmBox.replaceChildren(); paint(); };
+    return el('form', { className: 'typed', onsubmit: e => {
+      e.preventDefault();
+      if (isExam) go(Math.min(i + 1, items.length - 1));
+      else if (input.value.trim()) pick(input.value);
+    } }, input, isExam ? null : el('button', { type: 'submit', className: 'primary' }, 'Trả lời'),
+      el('span', { className: 'muted' }, 'Phân biệt chữ hoa và chữ thường.'), el('p', {}));
+  };
   const answered = () => picks.filter(p => p !== null).length;
 
   function paint() {
     const { q, order } = items[i];
     const revealed = !isExam && picks[i] !== null;
-    [...options.children].forEach((node, n) => {
+    if (q.type === 'text') {
+      const [input] = options.firstChild;
+      input.readOnly = revealed;
+      input.className = !revealed ? '' : isRight(i) ? 'ok' : 'bad';
+      const submit = options.querySelector('button');
+      if (submit) submit.disabled = revealed;
+      options.querySelector('p').textContent = revealed && !isRight(i) ? `✓ Đáp án: ${q.answer}${caseHint(q, picks[i])}` : '';
+    } else [...options.children].forEach((node, n) => {
       const k = order[n];
       const right = revealed && k === q.answer, bad = revealed && k === picks[i] && k !== q.answer;
       node.disabled = revealed;
@@ -278,7 +306,7 @@ function quiz(title, questions, isExam = false) {
   function pick(k) {
     if (!isExam) {
       if (picks[i] !== null) return;
-      record(items[i].q.id, k === items[i].q.answer);
+      record(items[i].q.id, correct(items[i].q, k));
     }
     picks[i] = k;
     confirmBox.replaceChildren();
@@ -288,9 +316,9 @@ function quiz(title, questions, isExam = false) {
   function go(n) {
     i = n;
     const { q, order } = items[i];
-    kicker.textContent = `Câu hỏi ${i + 1} · Tài liệu ${q.ref}`;
+    kicker.textContent = `Câu hỏi ${i + 1} · ${q.type === 'text' ? '' : 'Tài liệu '}${q.ref}`;
     question.textContent = q.q;
-    options.replaceChildren(...order.map((k, n) => el('button', { type: 'button', className: 'option', onclick: () => pick(k) },
+    options.replaceChildren(...q.type === 'text' ? [typed()] : order.map((k, n) => el('button', { type: 'button', className: 'option', onclick: () => pick(k) },
       el('span', { className: 'letter' }, 'ABCD'[n]), el('span', { className: 'text' }, q.options[k]), el('span', { className: 'tag' }))));
     fill.style.width = `${(i + 1) / items.length * 100}%`;
     position.textContent = `Câu ${i + 1}/${items.length}`;
@@ -325,6 +353,8 @@ function quiz(title, questions, isExam = false) {
       ...items.map(({ q, order }, n) => el('div', { className: 'review' },
         el('p', { className: picks[n] === null ? 'muted' : isRight(n) ? 'ok-text' : 'bad-text' }, picks[n] === null ? '– Bỏ qua' : isRight(n) ? '✓ Đúng' : '✗ Sai'),
         el('strong', {}, `Câu ${n + 1} (${q.ref}): ${q.q}`),
+        q.type !== 'text' ? null : el('p', { className: 'opt' + (isRight(n) ? ' ok' : ' bad') }, `Bạn nhập: ${picks[n] ?? '(bỏ trống)'}${caseHint(q, picks[n])}`),
+        q.type !== 'text' || isRight(n) ? null : el('p', { className: 'opt ok' }, `Đáp án: ${answerText(q)}`),
         ...order.map((k, j) => el('p', { className: 'opt' + (k === q.answer ? ' ok' : k === picks[n] ? ' bad' : '') },
           `${'ABCD'[j]}. ${q.options[k]}${k === q.answer ? ' ✓' : k === picks[n] ? ' ✗ (bạn chọn)' : ''}`)),
         q.note ? el('p', { className: 'note' }, q.note) : null))));
