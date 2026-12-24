@@ -178,7 +178,7 @@ const caseHint = (q, pick) => q.type === 'text' && pick !== null && !correct(q, 
 function optionOrder(q, mix) {
   if (q.type === 'text') return [];
   const all = q.options.map((_, i) => i);
-  if (!mix || all.length < 3) return all;
+  if (!mix || all.length < 3 || q.options.some(o => /(^|\s)[A-Da-d] (và|&) [A-Da-d](\s|$)/.test(o))) return all;
   const pinned = all.filter(i => lastOption.test(q.options[i]));
   return [...shuffle(all.filter(i => !pinned.includes(i))), ...pinned];
 }
