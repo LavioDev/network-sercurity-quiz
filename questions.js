@@ -1,7 +1,7 @@
 const QUESTIONS = [
  {
   "id": "p1-1",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.1",
   "q": "Mục tiêu chính của bảo mật web là gì?",
   "options": [
@@ -14,7 +14,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-2",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.2",
   "q": "Đâu là lỗ hổng phổ biến trong ứng dụng web?",
   "options": [
@@ -27,7 +27,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-3",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.3",
   "q": "HTTPS là viết tắt của gì?",
   "options": [
@@ -40,7 +40,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-4",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.4",
   "q": "Công cụ nào thường được sử dụng để thu thập dữ liệu mạng?",
   "options": [
@@ -53,7 +53,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-5",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.5",
   "q": "Chức năng chính của tường lửa trong bảo mật web là gì?",
   "options": [
@@ -66,7 +66,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-ICMP",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"ICMP\" bằng tiếng Anh.",
@@ -75,7 +75,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-6",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.6",
   "q": "Công cụ pháp y nào được sử dụng để phân tích memory dump?",
   "options": [
@@ -88,7 +88,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-7",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.7",
   "q": "SQL Injection là gì?",
   "options": [
@@ -101,7 +101,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-8",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.8",
   "q": "Thuật ngữ “phishing” (lừa đảo) đề cập đến điều gì?",
   "options": [
@@ -114,7 +114,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-9",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.9",
   "q": "Mục đích chính của mã hóa trong bảo mật web là gì?",
   "options": [
@@ -127,7 +127,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-10",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.10",
   "q": "Tấn công DDoS được mô tả như thế nào?",
   "options": [
@@ -140,7 +140,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-11",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.11",
   "q": "Trong bảo mật web, “session hijacking” (chiếm đoạt phiên) đề cập đến điều gì?",
   "options": [
@@ -153,7 +153,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-12",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.12",
   "q": "SSL trong bảo mật web là viết tắt của gì?",
   "options": [
@@ -166,7 +166,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-13",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.13",
   "q": "Đâu là một ví dụ về tấn công kỹ thuật xã hội?",
   "options": [
@@ -179,7 +179,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-Malware",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"Malware\" bằng tiếng Anh.",
@@ -188,7 +188,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-14",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.14",
   "q": "Giao thức nào được sử dụng để duyệt web an toàn?",
   "options": [
@@ -201,7 +201,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-15",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.15",
   "q": "Mục đích chính của pháp y số (digital forensics) là gì?",
   "options": [
@@ -214,7 +214,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-16",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.16",
   "q": "Đâu là một cuộc tấn công nhắm mục tiêu vào trình duyệt web?",
   "options": [
@@ -227,7 +227,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-17",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.17",
   "q": "Chứng chỉ số (digital certificate) xác thực điều gì?",
   "options": [
@@ -240,7 +240,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-18",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.18",
   "q": "Honeypot trong bảo mật web là gì?",
   "options": [
@@ -253,7 +253,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-19",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.19",
   "q": "Công cụ nào được sử dụng trong pháp y số và phân tích ổ đĩa?",
   "options": [
@@ -266,7 +266,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-20",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.20",
   "q": "Đâu là phương pháp được sử dụng để ngăn chặn chiếm đoạt phiên?",
   "options": [
@@ -279,7 +279,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-21",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.21",
   "q": "Loại phần mềm độc hại nào ghi lại các phím mà người dùng nhập?",
   "options": [
@@ -292,7 +292,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-22",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.22",
   "q": "Mục tiêu chính của công cụ quét lỗ hổng (vulnerability scanner) là gì?",
   "options": [
@@ -305,7 +305,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-23",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.23",
   "q": "Đâu là giao thức bảo mật không dây phổ biến?",
   "options": [
@@ -318,7 +318,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-24",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.24",
   "q": "“Forensics” trong pháp y số (cyber forensics) đề cập đến điều gì?",
   "options": [
@@ -331,7 +331,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-MD5",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"MD5\" bằng tiếng Anh.",
@@ -340,7 +340,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-25",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.25",
   "q": "Công cụ dưới đây có thể được sử dụng để giải mã các tệp?",
   "options": [
@@ -353,7 +353,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-26",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.26",
   "q": "Brute-force attack là gì?",
   "options": [
@@ -366,7 +366,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-27",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.27",
   "q": "Đâu là công cụ được sử dụng để phát hiện hoạt động mạng đáng ngờ?",
   "options": [
@@ -379,7 +379,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-28",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.28",
   "q": "Thuật ngữ “hashing” trong bảo mật web đề cập đến điều gì?",
   "options": [
@@ -392,7 +392,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-29",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.29",
   "q": "Mục đích chính của việc sử dụng VPN (Mạng riêng ảo) là gì?",
   "options": [
@@ -405,7 +405,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-30",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.30",
   "q": "Đâu là một vector tấn công (Attack Vector) phổ biến trong bảo mật web?",
   "options": [
@@ -418,7 +418,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-31",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.31",
   "q": "Công cụ pháp y nào sau đây được sử dụng để trích xuất dữ liệu từ tệp?",
   "options": [
@@ -431,7 +431,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-32",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.32",
   "q": "DNS spoofing nghĩa là gì?",
   "options": [
@@ -444,7 +444,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-33",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.33",
   "q": "Kỹ thuật nào sau đây giúp ngăn chặn truy cập trái phép?",
   "options": [
@@ -457,7 +457,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-34",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.34",
   "q": "CAPTCHA là viết tắt của gì?",
   "options": [
@@ -470,7 +470,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-35",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.35",
   "q": "Lỗ hổng zero-day là gì?",
   "options": [
@@ -483,7 +483,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-36",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.36",
   "q": "Giao thức nào thường được sử dụng để truyền email an toàn?",
   "options": [
@@ -496,7 +496,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-37",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.37",
   "q": "Mục đích của chữ ký số trong bảo mật web là gì?",
   "options": [
@@ -509,7 +509,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-38",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.38",
   "q": "Tấn công “man-in-the-middle” là gì?",
   "options": [
@@ -522,7 +522,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-39",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.39",
   "q": "PGP trong mã hóa là viết tắt của gì?",
   "options": [
@@ -535,7 +535,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-40",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.40",
   "q": "Công cụ nào sau đây giúp xác minh danh tính của các trang web?",
   "options": [
@@ -548,7 +548,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-41",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.41",
   "q": "Hình ảnh pháp y là gì?",
   "options": [
@@ -561,7 +561,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-NGFW",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"NGFW\" bằng tiếng Anh.",
@@ -570,7 +570,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-42",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.42",
   "q": "Công cụ nào sau đây được sử dụng để phân tích tệp nhật ký của máy chủ web?",
   "options": [
@@ -583,7 +583,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-43",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.43",
   "q": "Cuộc tấn công nào khai thác sự tin tưởng của một trang web đối với trình duyệt của người dùng?",
   "options": [
@@ -596,7 +596,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-44",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.44",
   "q": "Đâu KHÔNG phải là mối đe dọa bảo mật ứng dụng web?",
   "options": [
@@ -609,7 +609,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-45",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.45",
   "q": "Mục đích của việc kiểm tra trong bảo mật web là gì?",
   "options": [
@@ -622,7 +622,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-46",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.46",
   "q": "Rootkit cho phép kẻ tấn công có thể làm gì?",
   "options": [
@@ -635,7 +635,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-PKI",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"PKI\" bằng tiếng Anh.",
@@ -644,7 +644,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-47",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.47",
   "q": "Kỹ thuật nào được sử dụng để ẩn dữ liệu trong một tệp khác?",
   "options": [
@@ -657,7 +657,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-48",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.48",
   "q": "Loại phần mềm độc hại nào yêu cầu thanh toán để khôi phục dữ liệu người dùng?",
   "options": [
@@ -670,7 +670,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-49",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.49",
   "q": "Phương pháp phổ biến nào để bảo mật truyền dữ liệu qua Internet?",
   "options": [
@@ -683,7 +683,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-50",
-  "group": "Phần I: câu 1–50",
+  "group": "Bảo mật web và pháp y số (1)",
   "ref": "I.50",
   "q": "“Readiness” pháp y nghĩa là gì trong pháp y số?",
   "options": [
@@ -696,7 +696,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-51",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.51",
   "q": "SQL Injection chủ yếu nhắm mục tiêu vào đâu?",
   "options": [
@@ -709,7 +709,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-52",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.52",
   "q": "Botnet là gì?",
   "options": [
@@ -722,7 +722,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-53",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.53",
   "q": "Trong pháp y số, \"chuỗi giám sát\" là gì?",
   "options": [
@@ -735,7 +735,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-54",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.54",
   "q": "Phương pháp phổ biến nào được sử dụng để phá mật khẩu?",
   "options": [
@@ -748,7 +748,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-55",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.55",
   "q": "Chức năng chính của chứng chỉ số trong bảo mật web là gì?",
   "options": [
@@ -761,7 +761,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-56",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.56",
   "q": "Honeypot trong bảo mật web là gì?",
   "options": [
@@ -774,7 +774,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-57",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.57",
   "q": "Mục đích của SSL/TLS trong bảo mật web là gì?",
   "options": [
@@ -787,7 +787,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-58",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.58",
   "q": "Cuộc tấn công nào cố gắng làm quá tải mạng hoặc dịch vụ bằng lưu lượng truy cập vượt quá mức?",
   "options": [
@@ -800,7 +800,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SHA",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SHA\" bằng tiếng Anh.",
@@ -809,7 +809,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-59",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.59",
   "q": "Vai trò của tường lửa trong bảo mật mạng là gì?",
   "options": [
@@ -822,7 +822,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-60",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.60",
   "q": "Đâu là hình thức bằng chứng vật lý trong pháp y số?",
   "options": [
@@ -835,7 +835,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-61",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.61",
   "q": "Tấn công chiếm đoạt phiên (session hijacking) là gì?",
   "options": [
@@ -848,7 +848,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-62",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.62",
   "q": "Phương pháp mã hóa nào sử dụng cùng một khóa cho cả mã hóa và giải mã?",
   "options": [
@@ -861,7 +861,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-63",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.63",
   "q": "Mục đích chính của tệp nhật ký trong pháp y web là gì?",
   "options": [
@@ -874,7 +874,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-64",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.64",
   "q": "OWASP là viết tắt của gì?",
   "options": [
@@ -887,7 +887,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-65",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.65",
   "q": "Kẻ tấn công nhắm đến mục tiêu gì với SQL Injection?",
   "options": [
@@ -900,7 +900,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-66",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.66",
   "q": "Advanced Persistent Threat (APT) là gì?",
   "options": [
@@ -913,7 +913,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-67",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.67",
   "q": "Chức năng của trình quét lỗ hổng (vulnerability scanner) là gì?",
   "options": [
@@ -926,7 +926,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-68",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.68",
   "q": "Cross-Site Scripting (XSS) là gì?",
   "options": [
@@ -939,7 +939,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-69",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.69",
   "q": "Công cụ nào sau đây được sử dụng để đảm bảo tính toàn vẹn của dữ liệu trong bảo mật web?",
   "options": [
@@ -952,7 +952,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-70",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.70",
   "q": "Phân tích pháp y bộ nhớ tạm (volatile memory) được sử dụng để phát hiện điều gì?",
   "options": [
@@ -965,7 +965,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-71",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.71",
   "q": "Cơ quan chứng thực (CA) là gì?",
   "options": [
@@ -978,7 +978,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-72",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.72",
   "q": "Mục đích của mã hóa trong bảo mật web là gì?",
   "options": [
@@ -991,7 +991,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-73",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.73",
   "q": "Vai trò của hệ thống ngăn chặn xâm nhập (IPS) là gì?",
   "options": [
@@ -1004,7 +1004,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-74",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.74",
   "q": "Hàm băm được sử dụng để làm gì?",
   "options": [
@@ -1017,7 +1017,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-75",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.75",
   "q": "Phân tích phần mềm độc hại (malware analysis) là gì?",
   "options": [
@@ -1030,7 +1030,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-MFA",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"MFA\" bằng tiếng Anh.",
@@ -1039,7 +1039,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-76",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.76",
   "q": "Kỹ thuật lừa đảo xã hội (social engineering) trong bảo mật web là gì?",
   "options": [
@@ -1052,7 +1052,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-77",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.77",
   "q": "Tấn công phát lại (replay attack) là gì?",
   "options": [
@@ -1065,7 +1065,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-78",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.78",
   "q": "DDoS mitigation là gì?",
   "options": [
@@ -1078,7 +1078,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-79",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.79",
   "q": "Khắc phục dữ liệu pháp y (forensic data carving) là gì?",
   "options": [
@@ -1091,7 +1091,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-80",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.80",
   "q": "\"Tràn bộ đệm\" (buffer overflow) nghĩa là gì trong bảo mật web?",
   "options": [
@@ -1104,7 +1104,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-81",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.81",
   "q": "Lỗ hổng (vulnerability) trong bối cảnh bảo mật web là gì?",
   "options": [
@@ -1117,7 +1117,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-82",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.82",
   "q": "\"Write-blocking” trong pháp y đảm bảo điều gì?",
   "options": [
@@ -1130,7 +1130,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SOC",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SOC\" bằng tiếng Anh.",
@@ -1139,7 +1139,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-83",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.83",
   "q": "“Security token” được sử dụng để làm gì?",
   "options": [
@@ -1152,7 +1152,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-84",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.84",
   "q": "Vai trò của phần mềm diệt virus trong bảo mật web là gì?",
   "options": [
@@ -1165,7 +1165,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-85",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.85",
   "q": "Phân tích pháp y siêu dữ liệu (metadata) của tệp được sử dụng để làm gì?",
   "options": [
@@ -1178,7 +1178,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-86",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.86",
   "q": "\"Phishing\" là gì?",
   "options": [
@@ -1191,7 +1191,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-87",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.87",
   "q": "Mục đích của kiểm tra xâm nhập (penetration testing) là gì?",
   "options": [
@@ -1204,7 +1204,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-88",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.88",
   "q": "Giao thức nào cung cấp mã hóa đầu cuối để truyền tệp an toàn?",
   "options": [
@@ -1217,7 +1217,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-89",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.89",
   "q": "Ransomware là gì?",
   "options": [
@@ -1230,7 +1230,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-90",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.90",
   "q": "Chức năng của tường lửa ứng dụng web (WAF) là gì?",
   "options": [
@@ -1243,7 +1243,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-91",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.91",
   "q": "\"Packet sniffing\" là gì?",
   "options": [
@@ -1256,7 +1256,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-92",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.92",
   "q": "Sandbox trong bảo mật web là gì?",
   "options": [
@@ -1269,7 +1269,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-93",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.93",
   "q": "\"Cross-site scripting\" cho phép kẻ tấn công làm gì?",
   "options": [
@@ -1282,7 +1282,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-94",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.94",
   "q": "\"DNS poisoning\" là gì?",
   "options": [
@@ -1295,7 +1295,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-95",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.95",
   "q": "Tấn công \"spoofing\" là gì?",
   "options": [
@@ -1308,7 +1308,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-MITM",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"MITM\" bằng tiếng Anh.",
@@ -1317,7 +1317,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-96",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.96",
   "q": "\"Forensic triage\" là gì?",
   "options": [
@@ -1330,7 +1330,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-97",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.97",
   "q": "Chứng chỉ SSL được sử dụng để làm gì?",
   "options": [
@@ -1343,7 +1343,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-98",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.98",
   "q": "\"Session fixation\" là gì?",
   "options": [
@@ -1356,7 +1356,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-99",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.99",
   "q": "Mục đích chính của hệ thống phát hiện xâm nhập (IDS) là gì?",
   "options": [
@@ -1369,7 +1369,7 @@ const QUESTIONS = [
  },
  {
   "id": "p1-100",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "I.100",
   "q": "\"Endpoint security\" đề cập đến điều gì?",
   "options": [
@@ -1382,7 +1382,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-CIA",
-  "group": "Phần I: câu 51–100",
+  "group": "Bảo mật web và pháp y số (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"CIA\" bằng tiếng Anh.",
@@ -1391,7 +1391,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-1",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.1",
   "q": "Trong tình huống nào sau đây, một người liên tục bị theo dõi hoặc bị truy đuổi bởi một người khác hoặc một nhóm người?",
   "options": [
@@ -1404,7 +1404,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-2",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.2",
   "q": "Đâu được coi là một loại mối đe dọa trực tiếp đối với máy chủ?",
   "options": [
@@ -1417,7 +1417,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-3",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.3",
   "q": "Đâu được coi là loại email không mong muốn?",
   "options": [
@@ -1430,7 +1430,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-TCP",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"TCP\" bằng tiếng Anh.",
@@ -1439,7 +1439,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-4",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.4",
   "q": "Thứ nào sau đây thường theo dõi mọi hoạt động trên Internet của nạn nhân, ngầm thu thập tất cả thông tin và gửi nó cho một người nào khác?",
   "options": [
@@ -1452,7 +1452,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-5",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.5",
   "q": "Đâu là một loại phần mềm được thiết kế để giúp máy tính của người dùng phát hiện và tránh virus.",
   "options": [
@@ -1465,7 +1465,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-6",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.6",
   "q": "Đâu là một loại chương trình chống virus?",
   "options": [
@@ -1478,7 +1478,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-7",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.7",
   "q": "Đâu có thể là một chương trình phần mềm hoặc một thiết bị phần cứng lọc tất cả các gói dữ liệu đi qua mạng, Internet, v.v",
   "options": [
@@ -1491,7 +1491,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-8",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.8",
   "q": "Điều nào sau đây đề cập đến việc đánh cắp ý tưởng hoặc phát minh của người khác và sử dụng nó cho lợi ích của riêng mình?",
   "options": [
@@ -1504,7 +1504,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-9",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.9",
   "q": "Trong một số trường hợp, việc “hack” một máy tính hoặc mạng có thể hợp pháp không?",
   "options": [
@@ -1515,7 +1515,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-10",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.10",
   "q": "Điều nào sau đây đề cập đến việc khám phá các hành vi phù hợp, đạo đức liên quan đến môi trường trực tuyến và nền tảng phương tiện kỹ thuật số?",
   "options": [
@@ -1528,7 +1528,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-11",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.11",
   "q": "Điều nào sau đây liên quan đến sự vi phạm nguyên tắc nếu một máy tính không còn truy cập được nữa?",
   "options": [
@@ -1541,7 +1541,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-12",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.12",
   "q": "Điều nào sau đây đề cập đến kỹ thuật được sử dụng để xác minh tính toàn vẹn của thông điệp?",
   "options": [
@@ -1554,7 +1554,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-13",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.13",
   "q": "Công cụ nào sau đây thường được sử dụng trong quá trình “hack” mạng Wi-Fi?",
   "options": [
@@ -1567,7 +1567,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-14",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.14",
   "q": "Công cụ quét cổng và địa chỉ IP nào sau đây nổi tiếng với người dùng?",
   "options": [
@@ -1580,7 +1580,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-15",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.15",
   "q": "Trong ethical hacking và an ninh mạng, có bao nhiêu loại quét:",
   "options": [
@@ -1593,7 +1593,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-16",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.16",
   "q": "Loại quét nào sau đây không phải là một kiểu quét?",
   "options": [
@@ -1606,7 +1606,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-TPM",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"TPM\" bằng tiếng Anh.",
@@ -1615,7 +1615,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-17",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.17",
   "q": "Trong tấn công hệ thống, hoạt động nào sau đây là quan trọng nhất?",
   "options": [
@@ -1628,7 +1628,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-18",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.18",
   "q": "Đâu là các loại quét?",
   "options": [
@@ -1641,7 +1641,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-19",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.19",
   "q": "Loại nào sau đây thực sự được coi là virus máy tính đầu tiên?",
   "options": [
@@ -1654,7 +1654,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-20",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.20",
   "q": "Để bảo vệ hệ thống máy tính khỏi tin tặc và các loại tấn công mạng, người dùng nên bật gì thường xuyên trên hệ thống máy tính?",
   "options": [
@@ -1667,7 +1667,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-21",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.21",
   "q": "Code Red là một loại…?",
   "options": [
@@ -1680,7 +1680,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-22",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.22",
   "q": "Yếu tố nào sau đây có thể được xem là thành phần của an ninh mạng?",
   "options": [
@@ -1693,7 +1693,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-XSS",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"XSS\" bằng tiếng Anh.",
@@ -1702,7 +1702,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-23",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.23",
   "q": "Hình thức tấn công mạng nào sau đây phổ biến và thường được hacker sử dụng để xâm nhập vào hệ thống của người dùng?",
   "options": [
@@ -1715,7 +1715,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-24",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.24",
   "q": "Thứ nào sau đây cũng được gọi là phần mềm độc hại?",
   "options": [
@@ -1728,7 +1728,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-25",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.25",
   "q": "Các hacker thường sử dụng virus máy tính với mục đích gì?",
   "options": [
@@ -1741,7 +1741,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-26",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.26",
   "q": "Trong bảo mật Wi-Fi, giao thức nào sau đây được sử dụng nhiều nhất?",
   "options": [
@@ -1754,7 +1754,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-27",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.27",
   "q": "Thuật ngữ \"TCP/IP\" đại diện cho?",
   "options": [
@@ -1766,7 +1766,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SA",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SA\" bằng tiếng Anh.",
@@ -1775,7 +1775,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-28",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.28",
   "q": "Thời gian phản hồi và thời gian truyền được sử dụng để đo lường yếu tố nào của một mạng?",
   "options": [
@@ -1788,7 +1788,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-29",
-  "group": "Phần II: câu 1–29",
+  "group": "Kiến thức cơ bản (1)",
   "ref": "II.29",
   "q": "Yếu tố nào của mạng bị ảnh hưởng lớn khi số lượng người dùng vượt quá giới hạn của mạng?",
   "options": [
@@ -1801,7 +1801,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-30",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.30",
   "q": "Trong mạng máy tính, các kỹ thuật mã hóa chủ yếu được sử dụng để cải thiện yếu tố nào?",
   "options": [
@@ -1814,7 +1814,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-31",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.31",
   "q": "Câu nào sau đây đúng về tường lửa?",
   "options": [
@@ -1827,7 +1827,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-32",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.32",
   "q": "Virus máy tính đầu tiên được tạo ra vào năm nào?",
   "options": [
@@ -1840,7 +1840,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-33",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.33",
   "q": "Đâu được xem là chương trình antivirus đầu tiên trên thế giới?",
   "options": [
@@ -1853,7 +1853,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-34",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.34",
   "q": "Nguyên tắc nào trong an ninh mạng đề cập rằng cơ chế bảo mật phải càng nhỏ gọn và đơn giản càng tốt?",
   "options": [
@@ -1866,7 +1866,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-35",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.35",
   "q": "Nguyên tắc nào trong an ninh mạng hạn chế cách thức các quyền truy cập được khởi tạo khi bất kỳ đối tượng hoặc chủ thể nào được tạo ra?",
   "options": [
@@ -1879,7 +1879,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-36",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.36",
   "q": "Giả sử một nhân viên yêu cầu quyền truy cập root vào hệ thống UNIX, nơi mà ta là quản trị viên; quyền truy cập đó không nên được cấp cho nhân viên trừ khi nhân viên đó có công việc yêu cầu quyền lợi và đặc quyền nhất định. Điều này có thể được xem là ví dụ hoàn hảo của nguyên tắc nào trong an ninh mạng?",
   "options": [
@@ -1892,7 +1892,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-38",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.38",
   "q": "Nguyên tắc nào dưới đây nói rằng: đôi khi việc lưu lại chi tiết của một cuộc xâm nhập trở nên có lợi hơn so với việc áp dụng các biện pháp hiệu quả để tránh nó?",
   "options": [
@@ -1905,7 +1905,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-39",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.39",
   "q": "Các ứng dụng web như trang web ngân hàng nên yêu cầu người dùng đăng nhập lại sau một khoảng thời gian cụ thể, chẳng hạn như 30 phút. Đây có thể được coi là một ví dụ của nguyên tắc bảo mật nào?",
   "options": [
@@ -1918,7 +1918,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-40",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.40",
   "q": "Câu nào sau đây đúng về bảo mật email trong các phương pháp bảo mật mạng?",
   "options": [
@@ -1931,7 +1931,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-41",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.41",
   "q": "Câu nào sau đây đúng về VPN trong bảo mật mạng?",
   "options": [
@@ -1944,7 +1944,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-42",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.42",
   "q": "Loại văn bản nào sau đây được chuyển đổi bằng cách sử dụng thuật toán mã hóa?",
   "options": [
@@ -1958,7 +1958,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-43",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.43",
   "q": "Thuật ngữ \"CHAP\" viết tắt cho?",
   "options": [
@@ -1971,7 +1971,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-44",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.44",
   "q": "Loại phần mềm độc hại nào dưới đây không tự sao chép hoặc nhân bản bản thân qua việc lây nhiễm?",
   "options": [
@@ -1984,7 +1984,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-45",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.45",
   "q": "Loại phần mềm độc hại nào dưới đây cho phép kẻ tấn công truy cập vào quyền điều khiển quản trị và cho phép hắn thực hiện hầu hết mọi hành động mà hắn muốn với máy tính bị nhiễm?",
   "options": [
@@ -1997,7 +1997,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-46",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.46",
   "q": "Câu nào dưới đây là đúng về Trojan?",
   "options": [
@@ -2010,7 +2010,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-47",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.47",
   "q": "Câu nào dưới đây hoàn toàn đối lập với nguyên tắc Open Design?",
   "options": [
@@ -2023,7 +2023,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-48",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.48",
   "q": "Loại phần mềm độc hại nào dưới đây là một chương trình độc lập và không yêu cầu chương trình chủ?",
   "options": [
@@ -2036,7 +2036,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-NAC",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"NAC\" bằng tiếng Anh.",
@@ -2045,7 +2045,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-49",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.49",
   "q": "Loại cổng nào dưới đây thường được coi là cổng mặc định của Apache và một số máy chủ web khác?",
   "options": [
@@ -2058,7 +2058,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-50",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.50",
   "q": "DNS dịch một tên miền thành …?",
   "options": [
@@ -2071,7 +2071,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-51",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.51",
   "q": "Hệ thống nào dưới đây không thể được coi là một ví dụ về hệ điều hành?",
   "options": [
@@ -2084,7 +2084,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-52",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.52",
   "q": "Trong Mô hình CIA, yếu tố nào dưới đây không liên quan?",
   "options": [
@@ -2097,7 +2097,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-53",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.53",
   "q": "Trong bất kỳ tổ chức, công ty hoặc doanh nghiệp nào, các chính sách bảo mật thông tin thuộc về …?",
   "options": [
@@ -2110,7 +2110,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-54",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.54",
   "q": "Tại sao các yếu tố như Bảo mật, Toàn vẹn, Sẵn sàng và Tính xác thực được coi là những yếu tố cơ bản?",
   "options": [
@@ -2123,7 +2123,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-55",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.55",
   "q": "Để đảm bảo bảo mật cho dữ liệu/thông tin, chúng ta cần phải làm gì đối với dữ liệu:",
   "options": [
@@ -2136,7 +2136,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SMTP",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SMTP\" bằng tiếng Anh.",
@@ -2145,7 +2145,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-56",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.56",
   "q": "Hệ điều hành Linux nào dưới đây được coi là an toàn nhất và cũng cung cấp tính năng ẩn danh và chế độ ẩn danh để bảo vệ thông tin của người dùng?",
   "options": [
@@ -2158,7 +2158,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-57",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.57",
   "q": "Loại tài khoản UNIX nào dưới đây cung cấp tất cả các quyền và đặc quyền để thực hiện các chức năng quản trị?",
   "options": [
@@ -2172,7 +2172,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-58",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.58",
   "q": "Đâu được xem là hội nghị Hacker đầu tiên?",
   "options": [
@@ -2185,7 +2185,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-59",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.59",
   "q": "Đâu được biết đến là kỹ thuật “hack” điện thoại lâu đời nhất mà hacker sử dụng để thực hiện các cuộc gọi miễn phí?",
   "options": [
@@ -2198,7 +2198,7 @@ const QUESTIONS = [
  },
  {
   "id": "p2-60",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "II.60",
   "q": "Tên của hacker đã xâm nhập hệ thống SIPRNET là ai?",
   "options": [
@@ -2211,7 +2211,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-IDS",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"IDS\" bằng tiếng Anh.",
@@ -2220,7 +2220,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-NOC",
-  "group": "Phần II: câu 30–60",
+  "group": "Kiến thức cơ bản (2)",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"NOC\" bằng tiếng Anh.",
@@ -2229,7 +2229,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-1",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.1",
   "q": "Thời gian thẩm định hồ sơ đề nghị đưa hệ thống thông tin vào Danh mục hệ thống thông tin quan trọng về an ninh quốc gia?",
   "options": [
@@ -2242,7 +2242,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-2",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.2",
   "q": "Theo Luật An ninh mạng, nội dung triển khai hoạt động bảo vệ an ninh mạng bao gồm?",
   "options": [
@@ -2255,7 +2255,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-3",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.3",
   "q": "Quy tắc ứng xử cho tổ chức, cá nhân được quy định tại Điều mấy Bộ Quy tắc ứng xử trên không gian mạng?",
   "options": [
@@ -2268,7 +2268,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-4",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.4",
   "q": "Hợp tác quốc tế về an ninh mạng dựa trên các cơ sở nào?",
   "options": [
@@ -2281,7 +2281,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-5",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.5",
   "q": "Trẻ em có quyền được bảo vệ, tiếp cận thông tin, tham gia hoạt động xã hội, vui chơi, giải trí, giữ bí mật cá nhân, đời sống riêng tư và các quyền khác khi tham gia trên không gian mạng hay không?",
   "options": [
@@ -2294,7 +2294,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-6",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.6",
   "q": "Luật An ninh mạng có hiệu lực kể từ ngày tháng năm nào?",
   "options": [
@@ -2307,7 +2307,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SQLi",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SQLi\" bằng tiếng Anh.",
@@ -2316,7 +2316,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-7",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.7",
   "q": "Người có hành vi vi phạm được quy định trong Luật An ninh mạng bị xử lý như thế nào?",
   "options": [
@@ -2329,7 +2329,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-8",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.8",
   "q": "Hệ thống thông tin quan trọng về an ninh quốc gia bao gồm?",
   "options": [
@@ -2342,7 +2342,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-9",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.9",
   "q": "Để bảo vệ an ninh mạng, thì môi trường vận hành của hệ thống thông tin quan trọng về an ninh quốc gia phải đáp ứng những yêu cầu nào?",
   "options": [
@@ -2355,7 +2355,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-RSA",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"RSA\" bằng tiếng Anh.",
@@ -2364,7 +2364,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-10",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.10",
   "q": "Trình tự giám sát an ninh mạng của lực lượng chuyên trách bảo vệ an ninh mạng?",
   "options": [
@@ -2377,7 +2377,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-11",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.11",
   "q": "Theo Luật An ninh mạng năm 2018, đơn vị nào chủ trì, phối hợp với Bộ, ngành có liên quan tổ chức bồi dưỡng nghiệp vụ an ninh mạng cho lực lượng bảo vệ an ninh mạng và công chức, viên chức, người lao động tham gia bảo vệ an ninh mạng?",
   "options": [
@@ -2390,7 +2390,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-12",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.12",
   "q": "Khi xảy ra tấn công mạng, lực lượng nào có quyền yêu cầu doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet cung cấp đầy đủ, kịp thời thông tin, tài liệu liên quan theo Luật An ninh mạng năm 2018?",
   "options": [
@@ -2403,7 +2403,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-13",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.13",
   "q": "Trách nhiệm của doanh nghiệp trong nước và ngoài nước cung cấp dịch vụ trên mạng viễn thông, mạng Internet tại Việt Nam theo Luật An ninh mạng năm 2018 là gì?",
   "options": [
@@ -2416,7 +2416,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-14",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.14",
   "q": "Cơ quan có trách nhiệm xây dựng và triển khai hoạt động phổ biến kiến thức, nâng cao nhận thức về an ninh mạng cho cơ quan, tổ chức, cá nhân của địa phương?",
   "options": [
@@ -2429,7 +2429,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-15",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.15",
   "q": "Theo Luật An ninh mạng năm 2018, phương án nào dưới đây đúng khi nói về việc bố trí lực lượng chuyên trách bảo vệ an ninh mạng?",
   "options": [
@@ -2442,7 +2442,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-16",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.16",
   "q": "Theo Luật An ninh mạng năm 2018, về giáo dục, bồi dưỡng kiến thức, nghiệp vụ an ninh mạng, nội dung nào sau đây là đúng?",
   "options": [
@@ -2455,7 +2455,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-17",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.17",
   "q": "Ông X mua lại thông tin về 100 tài khoản ngân hàng của người khác được rao bán trên mạng. Theo Bộ luật Hình sự năm 2015, sửa đổi, bổ sung năm 2017, hành vi của ông X phạm tội nào?",
   "options": [
@@ -2468,7 +2468,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-18",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.18",
   "q": "Hành vi cố ý vượt qua cảnh báo, mã truy cập để xâm nhập trái phép vào mạng máy tính của người khác và lấy cắp dữ liệu thì phạm tội nào theo Bộ luật Hình sự năm 2015, sửa đổi, bổ sung năm 2017?",
   "options": [
@@ -2481,7 +2481,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-19",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.19",
   "q": "Hành vi nào dưới đây phạm tội phạm sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản theo Bộ luật Hình sự năm 2015, sửa đổi, bổ sung năm 2017?",
   "options": [
@@ -2494,7 +2494,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-20",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.20",
   "q": "Dấu hiệu nhận biết tin giả trên không gian mạng?",
   "options": [
@@ -2507,7 +2507,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-21",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.21",
   "q": "Để không đăng tải, chia sẻ thông tin giả, tin sai sự thật trên không gian mạng thì cần ghi nhớ và thực hiện điều gì sau đây?",
   "options": [
@@ -2520,7 +2520,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-22",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.22",
   "q": "Nguồn thông tin nào sau đây đáng tin cậy nhất?",
   "options": [
@@ -2533,7 +2533,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-23",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.23",
   "q": "Tình huống: Tài khoản ngân hàng của bạn thông báo số dư tăng lên, sau đó có người liên hệ đến giới thiệu là nhân viên ngân hàng thông báo số tiền tăng lên trong tài khoản của bạn là do một người khác chuyển nhầm đồng thời yêu cầu bạn cung cấp thông tin tài khoản ngân hàng và mã OTP để hoàn trả số tiền trên. Bạn làm gì trong tình huống này để không bị lừa đảo?",
   "options": [
@@ -2546,7 +2546,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-24",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.24",
   "q": "Cách bảo mật tài khoản Facebook là?",
   "options": [
@@ -2559,7 +2559,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-25",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.25",
   "q": "phương án nào sau đây sai khi nói về biện pháp phòng tránh các thủ đoạn lừa đảo chiếm đoạt tài sản trên không gian mạng?",
   "options": [
@@ -2572,7 +2572,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-26",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.26",
   "q": "Biện pháp phòng ngừa để không bị lừa đảo chiếm đoạt tài sản qua việc quét mã QR là gì?",
   "options": [
@@ -2585,7 +2585,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-HTTPS",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"HTTPS\" bằng tiếng Anh.",
@@ -2594,7 +2594,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-27",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.27",
   "q": "Khi có người gọi điện thông báo bạn đang có khoản tiền nợ ngân hàng đến ngày thanh toán nhưng thực tế bạn không có khoản vay nào. Đối tượng cung cấp các thông tin cá nhân của người vay tiền hoàn toàn trùng khớp với thông tin cá nhân của bạn, sau đó yêu cầu chuyển tiền thanh toán khoản vay đó. Bạn làm theo phương án nào sau đây để không bị lừa đảo?",
   "options": [
@@ -2607,7 +2607,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-28",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.28",
   "q": "Việc làm nào không an toàn khi bạn thay đổi số điện thoại cá nhân?",
   "options": [
@@ -2620,7 +2620,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SSL",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SSL\" bằng tiếng Anh.",
@@ -2629,7 +2629,7 @@ const QUESTIONS = [
  },
  {
   "id": "p3-29",
-  "group": "Phần III: câu 1–29",
+  "group": "Luật An ninh mạng và phòng lừa đảo",
   "ref": "III.29",
   "q": "Khi nhận được tin nhắn có nội dung: “Xin chào, tôi là trưởng phòng nhân sự của Cty ABC hiện Công ty đang tuyển dụng nhân viên bán thời gian. Tiền lương được trả hàng ngày. Bạn có thể làm việc tại nhà và thu nhập từ 15tr đến 30tr một tháng bình quân 500k-1tr/ngày. Công việc đơn giản và có thể thực hiện mọi lúc, mọi nơi. Để ứng tuyển, vui lòng liên hệ với chúng tôi qua Zalo: zalo.me/84xxxxxxxxx”. Theo bạn phương án nào dưới đây đúng?",
   "options": [
@@ -2642,7 +2642,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-1",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.1",
   "q": "Chương trình nào sau đây là phần mềm chống virus?",
   "options": [
@@ -2655,7 +2655,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DPI",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DPI\" bằng tiếng Anh.",
@@ -2664,7 +2664,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-2",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.2",
   "q": "Đâu không phải là ví dụ về các mối đe dọa bảo mật và quyền riêng tư:",
   "options": [
@@ -2677,7 +2677,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-3",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.3",
   "q": "Trojan horse rất giống virus ở điểm chúng là các chương trình máy tính có thể tự sao chép.",
   "options": [
@@ -2688,7 +2688,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-4",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.4",
   "q": "Thứ nào giám sát hoạt động của người dùng trên Internet và truyền thông tin đó trong nền đến một người khác.",
   "options": [
@@ -2701,7 +2701,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-5",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.5",
   "q": "Firewall là một loại…?.",
   "options": [
@@ -2714,7 +2714,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-6",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.6",
   "q": "Thư điện tử thương mại không mong muốn được gọi là…?",
   "options": [
@@ -2727,7 +2727,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DMZ",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DMZ\" bằng tiếng Anh.",
@@ -2736,7 +2736,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-7",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.7",
   "q": "Điều nào sau đây không phải là mối đe dọa từ bên ngoài đối với máy tính hoặc mạng máy tính?",
   "options": [
@@ -2749,7 +2749,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-8",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.8",
   "q": "Khi một người bị quấy rối liên tục thông qua việc bị theo dõi, gọi điện hoặc gửi tin nhắn, người đó là mục tiêu của:",
   "options": [
@@ -2762,7 +2762,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-9",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.9",
   "q": "Điều nào sau đây là một loại mối đe dọa cho máy tính?",
   "options": [
@@ -2775,7 +2775,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-10",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.10",
   "q": "Giấy phép (license) cho phép người dùng sử dụng tài liệu có bản quyền.",
   "options": [
@@ -2786,7 +2786,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-11",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.11",
   "q": "Đâu là một chương trình hoặc thiết bị phần cứng lọc thông tin đi qua kết nối Internet vào một mạng hoặc hệ thống máy tính?",
   "options": [
@@ -2799,7 +2799,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-12",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.12",
   "q": "Thứ nào cho phép một trang web lưu trữ thông tin của chính nó về người dùng trên máy tính của họ.",
   "options": [
@@ -2812,7 +2812,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-13",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.13",
   "q": "Đâu là hành vi ăn cắp ý tưởng hoặc sáng tạo của người khác.",
   "options": [
@@ -2825,7 +2825,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-14",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.14",
   "q": "Việc tấn công máy tính là hành vi bất hợp pháp và bị pháp luật trừng phạt.",
   "options": [
@@ -2836,7 +2836,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-15",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.15",
   "q": "Khám phá các hành vi phù hợp và có đạo đức liên quan đến môi trường trực tuyến và phương tiện kỹ thuật số là…?",
   "options": [
@@ -2849,7 +2849,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-16",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.16",
   "q": "Tiêu chuẩn chứng chỉ số nào sau đây là đúng?",
   "options": [
@@ -2862,7 +2862,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-17",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.17",
   "q": "Kỹ thuật nào sau đây được sử dụng để xác minh tính toàn vẹn của thông điệp?",
   "options": [
@@ -2875,7 +2875,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-18",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.18",
   "q": "Nguyên tắc nào sau đây bị vi phạm nếu hệ thống máy tính không thể truy cập được?",
   "options": [
@@ -2888,7 +2888,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-19",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.19",
   "q": "Cơ quan cấp chứng chỉ (Certificate Authority) ký chứng chỉ số bằng:",
   "options": [
@@ -2901,7 +2901,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-20",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.20",
   "q": "Thời gian truyền và thời gian phản hồi đo lường yếu tố nào của một mạng.",
   "options": [
@@ -2914,7 +2914,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-21",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.21",
   "q": "Số lượng người dùng trên mạng có ảnh hưởng lớn nhất đến yếu tố nào của mạng.",
   "options": [
@@ -2927,7 +2927,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-22",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.22",
   "q": "Sự cố mạng chủ yếu là vấn đề về yếu tố nào?",
   "options": [
@@ -2940,7 +2940,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-23",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.23",
   "q": "Đâu là một vấn đề về độ tin cậy của mạng.",
   "options": [
@@ -2953,7 +2953,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-24",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.24",
   "q": "Đâu là một vấn đề về độ tin cậy của mạng.",
   "options": [
@@ -2966,7 +2966,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-25",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.25",
   "q": "Truy cập trái phép là một vấn đề về yếu tố nào của mạng.",
   "options": [
@@ -2979,7 +2979,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-26",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.26",
   "q": "Virus là một vấn đề về yếu tố nào của mạng.",
   "options": [
@@ -2992,7 +2992,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-27",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.27",
   "q": "Các kỹ thuật mã hóa cải thiện yếu tố nào của mạng.",
   "options": [
@@ -3005,7 +3005,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-28",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.28",
   "q": "Thứ nào là các đoạn mã được đưa vào bất hợp pháp gây hư hại cho thiết bị mạng.",
   "options": [
@@ -3018,7 +3018,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-29",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.29",
   "q": "Mật khẩu được sử dụng để cải thiện yếu tố nào của mạng.",
   "options": [
@@ -3031,7 +3031,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-30",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.30",
   "q": "Truy cập trái phép và virus là các vấn đề liên quan đến yếu tố nào của mạng.",
   "options": [
@@ -3044,7 +3044,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DES",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DES\" bằng tiếng Anh.",
@@ -3053,7 +3053,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-31",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.31",
   "q": "Những vấn đề nào sau đây liên quan đến độ tin cậy của mạng?",
   "options": [
@@ -3066,7 +3066,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-32",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.32",
   "q": "Khi một tin tặc xâm nhập vào mạng, đâu là vấn đề về yếu tố nào của mạng.",
   "options": [
@@ -3079,7 +3079,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-33",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.33",
   "q": "Khi một máy chủ bị hỏng, đâu là vấn đề về yếu tố nào của mạng.",
   "options": [
@@ -3092,7 +3092,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-34",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.34",
   "q": "Khi một trận động đất làm đứt cáp quang, đâu là vấn đề về yếu tố nào của mạng.",
   "options": [
@@ -3105,7 +3105,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-35",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.35",
   "q": "Khi một mạng được nâng cấp phương tiện truyền dẫn lên tốc độ dữ liệu nhanh gấp 100 lần, điều này cải thiện yếu tố nào của mạng.",
   "options": [
@@ -3118,7 +3118,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-36",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.36",
   "q": "Một công ty tăng gấp đôi số lượng nút trong mạng sẽ ảnh hưởng lớn nhất đến yếu tố nào của mạng.",
   "options": [
@@ -3131,7 +3131,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-37",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.37",
   "q": "Một công ty thay đổi cấu hình mạng để chỉ có một thay vì nhiều router có thể truy cập Internet, điều này ảnh hưởng lớn nhất đến yếu tố nào của mạng.",
   "options": [
@@ -3144,7 +3144,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-38",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.38",
   "q": "Một công ty yêu cầu người dùng đổi mật khẩu mỗi tháng một lần. Điều này cải thiện yếu tố nào của mạng.",
   "options": [
@@ -3157,7 +3157,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-39",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.39",
   "q": "Một công ty mua một máy tính để làm dự phòng cho máy chủ chính. Điều này sẽ chủ yếu ảnh hưởng đến yếu tố nào của mạng.",
   "options": [
@@ -3170,7 +3170,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-40",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.40",
   "q": "Một công ty yêu cầu mỗi nhân viên tắt máy tính vào cuối ngày. Quy tắc này được áp dụng để làm cho mạng:",
   "options": [
@@ -3183,7 +3183,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-41",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.41",
   "q": "Khi sử dụng IDS (Hệ thống phát hiện xâm nhập), sự đánh đổi về bảo mật nào xảy ra?",
   "options": [
@@ -3196,7 +3196,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-42",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.42",
   "q": "Sử dụng EDI (Trao đổi dữ liệu điện tử) yêu cầu:",
   "options": [
@@ -3209,7 +3209,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-TLS",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"TLS\" bằng tiếng Anh.",
@@ -3218,7 +3218,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-43",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.43",
   "q": "Phương án nào không đúng: EDI (Trao đổi dữ liệu điện tử) qua Internet sử dụng:",
   "options": [
@@ -3231,7 +3231,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-44",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.44",
   "q": "Để truyền EDI (Trao đổi dữ liệu điện tử) an toàn trên internet:",
   "options": [
@@ -3244,7 +3244,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-45",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.45",
   "q": "Tiêu chuẩn EDI (Trao đổi dữ liệu điện tử):",
   "options": [
@@ -3257,7 +3257,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-46",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.46",
   "q": "Phương án nào không đúng: Trong thương mại điện tử, bảo mật có nghĩa là:",
   "options": [
@@ -3270,7 +3270,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-47",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.47",
   "q": "Một tường lửa (Firewall) là:",
   "options": [
@@ -3283,7 +3283,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-48",
-  "group": "Phần IV: câu 1–48",
+  "group": "Mạng, tường lửa và EDI",
   "ref": "IV.48",
   "q": "Tường lửa có thể được triển khai trong:",
   "options": [
@@ -3296,7 +3296,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-49",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.49",
   "q": "Tường lửa, nếu là một phần của bộ định tuyến, sẽ:",
   "options": [
@@ -3309,7 +3309,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-50",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.50",
   "q": "Chức năng chính của tường lửa proxy application gateway là:",
   "options": [
@@ -3322,7 +3322,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-51",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.51",
   "q": "Phương án nào không đúng: Proxy application gateway…",
   "options": [
@@ -3335,7 +3335,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-52",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.52",
   "q": "Một host tường lửa được củng cố trên mạng nội bộ (intranet) là:",
   "options": [
@@ -3348,7 +3348,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-53",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.53",
   "q": "Mã hóa văn bản có nghĩa là:",
   "options": [
@@ -3361,7 +3361,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-54",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.54",
   "q": "Mã hóa cần thiết để:",
   "options": [
@@ -3374,7 +3374,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-55",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.55",
   "q": "Mã hóa có thể được thực hiện:",
   "options": [
@@ -3387,7 +3387,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-56",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.56",
   "q": "Mã hóa khóa đối xứng có nghĩa là:",
   "options": [
@@ -3400,7 +3400,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-57",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.57",
   "q": "Từ viết tắt DES đại diện cho",
   "options": [
@@ -3413,7 +3413,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-58",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.58",
   "q": "DES hoạt động bằng cách sử dụng…?",
   "options": [
@@ -3426,7 +3426,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-59",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.59",
   "q": "DES…",
   "options": [
@@ -3439,7 +3439,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-60",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.60",
   "q": "DES sử dụng khóa 56 bit",
   "options": [
@@ -3452,7 +3452,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-61",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.61",
   "q": "Triple DES sử dụng",
   "options": [
@@ -3465,7 +3465,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-62",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.62",
   "q": "Ripple DES",
   "options": [
@@ -3478,7 +3478,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-63",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.63",
   "q": "Triple DES",
   "options": [
@@ -3491,7 +3491,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-64",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.64",
   "q": "Phương pháp mã hóa khóa công khai là một hệ thống",
   "options": [
@@ -3504,7 +3504,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-65",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.65",
   "q": "Hệ thống khóa công khai hữu ích vì",
   "options": [
@@ -3517,7 +3517,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-66",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.66",
   "q": "Trong mã hóa khóa công khai, nếu A muốn gửi một thông điệp được mã hóa",
   "options": [
@@ -3530,7 +3530,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-67",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.67",
   "q": "Trong hệ thống mã hóa khóa công khai, nếu A mã hóa một thông điệp bằng khóa riêng của mình và gửi nó cho B",
   "options": [
@@ -3543,7 +3543,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-68",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.68",
   "q": "Thông điệp có thể được gửi an toàn hơn khi sử dụng DES bằng cách",
   "options": [
@@ -3556,7 +3556,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-69",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.69",
   "q": "DES và thuật toán khóa công khai được kết hợp",
   "options": [
@@ -3569,7 +3569,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-70",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.70",
   "q": "Chữ ký số là",
   "options": [
@@ -3582,7 +3582,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-71",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.71",
   "q": "Phương án nào chưa đúng: Chữ ký số được yêu cầu",
   "options": [
@@ -3595,7 +3595,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-72",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.72",
   "q": "Phương án nào chưa đúng: Một hàm băm (hashing function) cho chữ ký số",
   "options": [
@@ -3608,7 +3608,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-73",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.73",
   "q": "Thông điệp băm được ký bởi người gửi bằng",
   "options": [
@@ -3621,7 +3621,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-74",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.74",
   "q": "Khi gửi một thông điệp đã ký, người gửi",
   "options": [
@@ -3634,7 +3634,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-75",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.75",
   "q": "Trách nhiệm của cơ quan chứng nhận (CA) đối với chữ ký số là xác thực",
   "options": [
@@ -3647,7 +3647,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DDoS",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DDoS\" bằng tiếng Anh.",
@@ -3656,7 +3656,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-76",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.76",
   "q": "Việc chứng nhận chữ ký số bởi một cơ quan độc lập là cần thiết vì",
   "options": [
@@ -3669,7 +3669,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-77",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.77",
   "q": "Giao thức Secure Electronic Transaction (SET) được sử dụng để",
   "options": [
@@ -3682,7 +3682,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-78",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.78",
   "q": "Trong giao thức Secure Electronic Transaction (SET), khách hàng mã hóa số thẻ tín dụng bằng",
   "options": [
@@ -3695,7 +3695,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-79",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.79",
   "q": "Trong giao thức Secure Electronic Transaction (SET), khách hàng gửi đơn hàng mua sắm…?",
   "options": [
@@ -3708,7 +3708,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-80",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.80",
   "q": "Một trong các vấn đề khi sử dụng giao thức Secure Electronic Transaction (SET) là",
   "options": [
@@ -3721,7 +3721,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-AES",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"AES\" bằng tiếng Anh.",
@@ -3730,7 +3730,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-81",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.81",
   "q": "Ngân hàng cần có các khóa công khai của tất cả khách hàng trong giao thức Secure Electronic Transaction (SET) vì",
   "options": [
@@ -3743,7 +3743,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-82",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.82",
   "q": "Trong thanh toán bằng séc điện tử, người ta giả định rằng hầu hết các giao dịch sẽ là",
   "options": [
@@ -3756,7 +3756,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-83",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.83",
   "q": "Trong giao thức thanh toán bằng séc, đơn đặt hàng được người mua ký bằng",
   "options": [
@@ -3769,7 +3769,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-84",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.84",
   "q": "Trong giao thức NetBill dành cho thanh toán nhỏ cho dịch vụ trên Internet",
   "options": [
@@ -3782,7 +3782,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-85",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.85",
   "q": "Trong giao thức NetBill dành cho thanh toán nhỏ cho dịch vụ Internet",
   "options": [
@@ -3795,7 +3795,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DTLS",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DTLS\" bằng tiếng Anh.",
@@ -3804,7 +3804,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-86",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.86",
   "q": "Trong thanh toán bằng tiền mặt điện tử",
   "options": [
@@ -3817,7 +3817,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-87",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.87",
   "q": "IP trong mạng máy tính có nghĩa là gì?",
   "options": [
@@ -3830,7 +3830,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-88",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.88",
   "q": "Điều gì xảy ra với dữ liệu của bạn khi nó được mã hóa?",
   "options": [
@@ -3843,7 +3843,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-89",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.89",
   "q": "Virus máy tính là gì?",
   "options": [
@@ -3856,7 +3856,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-90",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.90",
   "q": "Sự khác biệt hợp lý nào giữa Virus và Spyware?",
   "options": [
@@ -3869,7 +3869,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-91",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.91",
   "q": "Làm thế nào để tránh các cuộc tấn công kiểu Man-in-the-middle?",
   "options": [
@@ -3882,7 +3882,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-92",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.92",
   "q": "Điều gì xảy ra trong cuộc tấn công TCP; Từ chối Dịch vụ (Denial of Service)?",
   "options": [
@@ -3895,7 +3895,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-93",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.93",
   "q": "Internet Protocol Security là gì?",
   "options": [
@@ -3908,7 +3908,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-APT",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"APT\" bằng tiếng Anh.",
@@ -3917,7 +3917,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-94",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.94",
   "q": "Yêu cầu nào sau đây là hợp lệ cho An ninh mạng?",
   "options": [
@@ -3930,7 +3930,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-95",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.95",
   "q": "Chữ ký số cung cấp những điều nào sau đây?",
   "options": [
@@ -3943,7 +3943,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-96",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.96",
   "q": "Trong giao thức nào sau đây, nếu truy cập một trang web bằng giao thức đó, phiên làm việc sẽ được mã hóa bằng Chứng chỉ Số (Digital Certificate)?",
   "options": [
@@ -3956,7 +3956,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-97",
-  "group": "Phần IV: câu 49–97",
+  "group": "Mã hóa và thanh toán điện tử",
   "ref": "IV.97",
   "q": "Đâu là những mối đe dọa bảo mật có thể xảy ra?",
   "options": [
@@ -3969,7 +3969,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-98",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.98",
   "q": "Firewall là gì?",
   "options": [
@@ -3982,7 +3982,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-99",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.99",
   "q": "Hành động nào sau đây liên quan đến việc gửi càng nhiều yêu cầu càng tốt đến một máy tính hoặc dịch vụ Internet, làm quá tải và ngăn nó xử lý các yêu cầu hợp lệ?",
   "options": [
@@ -3995,7 +3995,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-100",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.100",
   "q": "Các khóa đối xứng nào sau đây có thể được dẫn xuất từ khóa chính đối xứng?",
   "options": [
@@ -4008,7 +4008,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-101",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.101",
   "q": "Loại khóa mật mã nào sau đây là hợp lệ?",
   "options": [
@@ -4021,7 +4021,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-102",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.102",
   "q": "HTTP có phải là giao thức không an toàn hay không?",
   "options": [
@@ -4032,7 +4032,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-103",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.103",
   "q": "Cách tốt nhất để tăng cường bảo mật cho một hệ thống là gì?",
   "options": [
@@ -4045,7 +4045,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-104",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.104",
   "q": "Tại sao việc mã hóa dữ liệu khi truyền tải lại quan trọng?",
   "options": [
@@ -4058,7 +4058,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-105",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.105",
   "q": "Những chức năng cơ bản nào sau đây là của giao thức IPsec?",
   "options": [
@@ -4071,7 +4071,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-106",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.106",
   "q": "Proxy có thể được sử dụng như một firewall hay không? Nếu có, bằng cách nào?",
   "options": [
@@ -4084,7 +4084,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-107",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.107",
   "q": "Phương thức gian lận nào sau đây liên quan đến việc gửi email hợp pháp/trông như hợp pháp nhằm thu thập thông tin cá nhân và tài chính từ người nhận?",
   "options": [
@@ -4097,7 +4097,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-108",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.108",
   "q": "Điều nào sau đây là đúng về TLS?",
   "options": [
@@ -4110,7 +4110,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-109",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.109",
   "q": "Loại Hệ thống quản lý khóa nào sau đây là hợp lệ?",
   "options": [
@@ -4123,7 +4123,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-110",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.110",
   "q": "Một trong những cách trình duyệt web dễ bị tấn công là gì?",
   "options": [
@@ -4136,7 +4136,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-111",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.111",
   "q": "Hai loại chính của các hình trạng mạng là gì?",
   "options": [
@@ -4149,7 +4149,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-112",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.112",
   "q": "Tên gọi khác của một plugin không an toàn là gì?",
   "options": [
@@ -4162,7 +4162,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-113",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.113",
   "q": "Một hệ thống chữ ký số bao gồm các thuật toán điển hình nào sau đây?",
   "options": [
@@ -4175,7 +4175,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-114",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.114",
   "q": "Điều nào sau đây là ĐÚNG về SSL 3.0?",
   "options": [
@@ -4188,7 +4188,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-115",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.115",
   "q": "Có hai loại tường lửa. Chúng là gì?",
   "options": [
@@ -4201,7 +4201,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-116",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.116",
   "q": "Tồn tại phần mềm độc hại (Malware) ảnh hưởng đến cả hệ thống Windows và Linux. Đúng hay sai?",
   "options": [
@@ -4212,7 +4212,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-117",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.117",
   "q": "Chương trình nào sau đây ám chỉ các phần mềm bí mật giám sát hoạt động trên hệ thống máy tính và gửi thông tin đó đến người khác mà không có sự đồng ý của người dùng?",
   "options": [
@@ -4225,7 +4225,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-118",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.118",
   "q": "Sâu máy tính (Worm) là gì?",
   "options": [
@@ -4238,7 +4238,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-119",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.119",
   "q": "Hệ thống dựa trên Unix có thể bị tấn công bởi virus không?",
   "options": [
@@ -4251,7 +4251,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-120",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.120",
   "q": "Giao thức nào sau đây sử dụng Cổng 443 và Cổng 80 tương ứng?",
   "options": [
@@ -4264,7 +4264,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-OTP",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"OTP\" bằng tiếng Anh.",
@@ -4273,7 +4273,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-121",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.121",
   "q": "Phương tiện nào sau đây cho phép truy cập vào một chương trình máy tính hoặc toàn bộ hệ thống máy tính mà bỏ qua tất cả các cơ chế bảo mật?",
   "options": [
@@ -4286,7 +4286,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-122",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.122",
   "q": "TCP nghĩa là gì?",
   "options": [
@@ -4299,7 +4299,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-123",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.123",
   "q": "Cross-site scripting cho phép kẻ tấn công làm gì?",
   "options": [
@@ -4312,7 +4312,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-CA",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"CA\" bằng tiếng Anh.",
@@ -4321,7 +4321,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-124",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.124",
   "q": "Loại nào sau đây là tập hợp các chương trình kết nối Internet giao tiếp với các chương trình tương tự để thực hiện nhiệm vụ?",
   "options": [
@@ -4334,7 +4334,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-125",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.125",
   "q": "TLS và SSL là gì?",
   "options": [
@@ -4347,7 +4347,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-126",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.126",
   "q": "TLS được định nghĩa bởi ai?",
   "options": [
@@ -4360,7 +4360,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-127",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.127",
   "q": "Phương pháp lưu trữ mật khẩu an toàn hiện đại nên thực hiện:",
   "options": [
@@ -4373,7 +4373,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-128",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.128",
   "q": "Topology mạng là gì?",
   "options": [
@@ -4386,7 +4386,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DNS",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DNS\" bằng tiếng Anh.",
@@ -4395,7 +4395,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-129",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.129",
   "q": "Thuật ngữ chung cho phần mềm độc hại giả vờ là vô hại để người dùng tự nguyện tải xuống máy tính của mình là gì?",
   "options": [
@@ -4408,7 +4408,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-130",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.130",
   "q": "Tên khác của Internet Layer là gì?",
   "options": [
@@ -4421,7 +4421,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-131",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.131",
   "q": "Tên gọi chung cho Trojan horses, spyware và worms là gì?",
   "options": [
@@ -4434,7 +4434,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-132",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.132",
   "q": "Khi cookie được sử dụng làm định danh phiên, chúng có thể trở thành mối nguy hiểm bảo mật bằng cách nào?",
   "options": [
@@ -4447,7 +4447,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-133",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.133",
   "q": "Lỗi nào sau đây là lỗi hợp lệ của SSL 2.0?",
   "options": [
@@ -4460,7 +4460,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-134",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.134",
   "q": "Tiêu chuẩn ITU-T nào dành cho cơ sở hạ tầng khóa công khai (PKI) và Cơ sở hạ tầng Quản lý Đặc quyền (PMI)?",
   "options": [
@@ -4473,7 +4473,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-135",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.135",
   "q": "Chương trình Trojan Horse hoạt động với mục đích gì?",
   "options": [
@@ -4486,7 +4486,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-136",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.136",
   "q": "Tại sao máy ảo (virtual machine) được coi là một phương pháp sandboxing?",
   "options": [
@@ -4499,7 +4499,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-137",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.137",
   "q": "Khóa nào sau đây được sử dụng để tạo số ngẫu nhiên?",
   "options": [
@@ -4512,7 +4512,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-138",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.138",
   "q": "Điều nào sau đây là đúng về mã hóa khóa công khai?",
   "options": [
@@ -4525,7 +4525,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-139",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.139",
   "q": "Khi thiết lập một mạng máy tính dạng BUS, nhược điểm lớn nhất là gì?",
   "options": [
@@ -4538,7 +4538,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-140",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.140",
   "q": "Từ viết tắt BEAST trong cuộc tấn công BEAST có nghĩa là gì?",
   "options": [
@@ -4551,7 +4551,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-141",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.141",
   "q": "TCP được sử dụng cho ba chức năng chính nào?",
   "options": [
@@ -4564,7 +4564,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-142",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.142",
   "q": "Cookie bảo mật có đặc điểm nào?",
   "options": [
@@ -4577,7 +4577,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-143",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.143",
   "q": "Các số hiệu cổng (port) được phân loại như thế nào?",
   "options": [
@@ -4590,7 +4590,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-144",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.144",
   "q": "Loại tấn công nào sau đây có thể chủ động sửa đổi truyền thông hoặc dữ liệu?",
   "options": [
@@ -4603,7 +4603,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-145",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.145",
   "q": "Phương pháp chính mà kẻ tấn công có thể sử dụng để tiêm nhiễm cho mục tiêu là gì?",
   "options": [
@@ -4616,7 +4616,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-146",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "IV.146",
   "q": "Giao thức mã hóa nào là phiên bản kế nhiệm của Secure Sockets Layer?",
   "options": [
@@ -4629,7 +4629,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-ACL",
-  "group": "Phần IV: câu 98–146",
+  "group": "TLS, giao thức và mã độc",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"ACL\" bằng tiếng Anh.",
@@ -4638,7 +4638,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-147",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.147",
   "q": "SQL injection thường được sử dụng để tấn công vào đâu?",
   "options": [
@@ -4651,7 +4651,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-IPS",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"IPS\" bằng tiếng Anh.",
@@ -4660,7 +4660,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-148",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.148",
   "q": "Phiên bản nào của TLS dễ bị tấn công BEAST?",
   "options": [
@@ -4673,7 +4673,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-149",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.149",
   "q": "Theo OWASP, đâu là lỗ hổng web nguy hiểm nhất?",
   "options": [
@@ -4686,7 +4686,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-150",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.150",
   "q": "Sandbox làm gì đối với các chương trình máy tính?",
   "options": [
@@ -4699,7 +4699,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-151",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.151",
   "q": "Loại virus máy tính nào được coi là tiên tiến nhất?",
   "options": [
@@ -4712,7 +4712,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-152",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.152",
   "q": "Cần gì để ngăn chặn tấn công cross-site scripting bằng cookie?",
   "options": [
@@ -4725,7 +4725,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-153",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.153",
   "q": "Hai loại chính của cross-site scripting là gì?",
   "options": [
@@ -4738,7 +4738,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-154",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.154",
   "q": "Loại khóa ủy quyền nào sau đây là hợp lệ?",
   "options": [
@@ -4751,7 +4751,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-155",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.155",
   "q": "Loại khóa chữ ký số nào sau đây là hợp lệ?",
   "options": [
@@ -4764,7 +4764,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-156",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.156",
   "q": "Cookie có thể được sử dụng để giảm thiểu tấn công cross-site scripting như thế nào?",
   "options": [
@@ -4777,7 +4777,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-157",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.157",
   "q": "Giao thức nào sau đây sử dụng mật mã bất đối xứng?",
   "options": [
@@ -4790,7 +4790,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-158",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.158",
   "q": "Loại tường lửa nào sau đây không hợp lệ?",
   "options": [
@@ -4804,7 +4804,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-159",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.159",
   "q": "Chế độ mã hóa AES nào kém bảo mật hơn?",
   "options": [
@@ -4817,7 +4817,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-160",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.160",
   "q": "Sử dụng phương pháp nào chống lại cuộc tấn công Sockstress?",
   "options": [
@@ -4830,7 +4830,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-161",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.161",
   "q": "Phương thức HTTP nào sau đây được coi là kém an toàn?",
   "options": [
@@ -4843,7 +4843,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-162",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.162",
   "q": "Loại khóa nào sau đây được sinh cho mỗi lần thực thi quá trình thiết lập khóa?",
   "options": [
@@ -4856,7 +4856,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-163",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.163",
   "q": "Nhân Linux sử dụng gì để cô lập các chương trình đang chạy?",
   "options": [
@@ -4869,7 +4869,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-164",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.164",
   "q": "Loại khóa nào sau đây là khóa riêng tư của cặp khóa bất đối xứng (công khai) chỉ được sử dụng một lần để thiết lập một hoặc nhiều khóa?",
   "options": [
@@ -4882,7 +4882,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-165",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.165",
   "q": "Khóa mật mã thực hiện chức năng gì trong tầng Internet?",
   "options": [
@@ -4895,7 +4895,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-166",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.166",
   "q": "Sự khác biệt giữa worm (sâu) và virus là gì?",
   "options": [
@@ -4908,7 +4908,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-167",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.167",
   "q": "Loại khóa mật mã nào sau đây được thiết kế để sử dụng trong một thời gian dài?",
   "options": [
@@ -4921,7 +4921,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-168",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.168",
   "q": "Loại khóa tạm thời (ephemeral key) nào sau đây là hợp lệ?",
   "options": [
@@ -4934,7 +4934,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-169",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.169",
   "q": "Cơ chế nào sau đây cho phép trao đổi/chuyển dữ liệu an toàn và riêng tư trên mạng công cộng không an toàn?",
   "options": [
@@ -4947,7 +4947,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-AV",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"AV\" bằng tiếng Anh.",
@@ -4956,7 +4956,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-170",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.170",
   "q": "Loại khóa nào sau đây được sử dụng để mã hóa các khóa khác bằng thuật toán khóa đối xứng?",
   "options": [
@@ -4969,7 +4969,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-171",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.171",
   "q": "Loại chương trình máy tính độc lập nào giả mạo làm chương trình đã biết để đánh cắp dữ liệu bảo mật?",
   "options": [
@@ -4982,7 +4982,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-172",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.172",
   "q": "Trong lớp con nào của mô hình mạng TLS và SSL thực hiện mã hóa dữ liệu kết nối mạng?",
   "options": [
@@ -4995,7 +4995,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-173",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.173",
   "q": "Loại khóa nào sau đây là khóa công khai của cặp khóa bất đối xứng (khóa công khai) được sử dụng để mã hóa các khóa bằng thuật toán khóa công khai?",
   "options": [
@@ -5008,7 +5008,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-174",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.174",
   "q": "Loại khóa nào sau đây là khóa công khai của cặp khóa bất đối xứng được sử dụng để mã hóa các khóa bằng thuật toán khóa công khai?",
   "options": [
@@ -5021,7 +5021,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-UTM",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"UTM\" bằng tiếng Anh.",
@@ -5030,7 +5030,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-175",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.175",
   "q": "Hành động nào sau đây không được thực hiện khi lọc lưu lượng thư rác SMTP?",
   "options": [
@@ -5043,7 +5043,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-176",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.176",
   "q": "Loại tệp nào sau đây ít bị lây nhiễm virus hơn các đáp án khác?",
   "options": [
@@ -5056,7 +5056,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-177",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.177",
   "q": "Chức năng của MTA (Mail Transfer Agent) là gì?",
   "options": [
@@ -5069,7 +5069,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-178",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.178",
   "q": "DHA là gì?",
   "options": [
@@ -5082,7 +5082,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-179",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.179",
   "q": "Bao nhiêu khóa được yêu cầu nếu hai bên giao tiếp sử dụng Mã hóa đối xứng?",
   "options": [
@@ -5095,7 +5095,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-180",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.180",
   "q": "S/MIME là gì?",
   "options": [
@@ -5108,7 +5108,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-181",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.181",
   "q": "Biện pháp chống thư rác nào sau đây được áp dụng để giảm thư rác?",
   "options": [
@@ -5121,7 +5121,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-182",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.182",
   "q": "Đâu là cuộc tấn công worm nổi tiếng?",
   "options": [
@@ -5134,7 +5134,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-183",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.183",
   "q": "Kỹ thuật nào sau đây được sử dụng bởi spammer để tìm các địa chỉ email hợp lệ/tồn tại?",
   "options": [
@@ -5147,7 +5147,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-184",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.184",
   "q": "Đơn vị đã triển khai một giải pháp chống thư rác trong mạng của mình. Hệ thống thông báo thư rác với email không phải thư rác SMTP được gọi là:",
   "options": [
@@ -5160,7 +5160,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-185",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.185",
   "q": "Kỹ thuật nào sau đây giúp đối phó với việc giả mạo địa chỉ?",
   "options": [
@@ -5173,7 +5173,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-186",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.186",
   "q": "Loại virus nào sau đây cư trú trong phân vùng khởi động (boot sector)?",
   "options": [
@@ -5186,7 +5186,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-187",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.187",
   "q": "Thuật toán đối xứng nào sau đây được sử dụng trong mật mã học?",
   "options": [
@@ -5200,7 +5200,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-188",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.188",
   "q": "Giả sử bạn nhận được một email nói rằng bạn đã trúng thưởng 1 tỷ đông và yêu cầu bạn gửi 5 triệu đồng lệ phí để nhận giải thưởng. Loại thư rác này thuộc danh mục nào?",
   "options": [
@@ -5213,7 +5213,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-189",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.189",
   "q": "Botnet là gì?",
   "options": [
@@ -5226,7 +5226,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-190",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.190",
   "q": "Mục tiêu nào sau đây không thể đạt được với sự trợ giúp của mật mã đối xứng?",
   "options": [
@@ -5239,7 +5239,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-191",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.191",
   "q": "Trong luồng email, MUA (Mail User Agent) chuyển tiếp email đến thành phần nào khi gửi tới một máy chủ khác?",
   "options": [
@@ -5252,7 +5252,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-192",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.192",
   "q": "Độ dài khóa tối đa của AES là bao nhiêu?",
   "options": [
@@ -5265,7 +5265,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-193",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.193",
   "q": "Nhược điểm nào sau đây thuộc về Mã hóa đối xứng?",
   "options": [
@@ -5278,7 +5278,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-UDP",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"UDP\" bằng tiếng Anh.",
@@ -5287,7 +5287,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-194",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.194",
   "q": "Các biện pháp nào nên được áp dụng để bảo vệ khỏi virus tốt nhất?",
   "options": [
@@ -5300,7 +5300,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-195",
-  "group": "Phần IV: câu 147–195",
+  "group": "Khóa mật mã và email",
   "ref": "IV.195",
   "q": "Đâu là cách virus lây lan?",
   "options": [
@@ -5313,7 +5313,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-196",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.196",
   "q": "Đâu là dạng thư rác (spam mails)?",
   "options": [
@@ -5326,7 +5326,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-197",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.197",
   "q": "Khi triển khai giải pháp chống thư rác trong mạng của mình, nếu một email spam qua SMTP vẫn được chấp nhận, điều đó được gọi là:",
   "options": [
@@ -5339,7 +5339,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-198",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.198",
   "q": "Biện pháp phòng ngừa virus nào sau đây là đúng?",
   "options": [
@@ -5352,7 +5352,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-199",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.199",
   "q": "Cổng nào sau đây được sử dụng bởi IMAP?",
   "options": [
@@ -5365,7 +5365,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-200",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.200",
   "q": "Zombies là gì?",
   "options": [
@@ -5378,7 +5378,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-201",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.201",
   "q": "Cần bao nhiêu khóa nếu hai bên giao tiếp sử dụng mật mã bất đối xứng (Asymmetric Cryptography)?",
   "options": [
@@ -5391,7 +5391,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-202",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.202",
   "q": "Giả sử bạn nhận được một email tự xưng là từ ngân hàng HSBC yêu cầu cung cấp thông tin tài khoản ngân hàng trực tuyến của bạn. Email này thuộc loại thư rác nào?",
   "options": [
@@ -5404,7 +5404,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-203",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.203",
   "q": "Phishing là gì?",
   "options": [
@@ -5417,7 +5417,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-204",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.204",
   "q": "Tác hại trực tiếp nào sau đây được gây ra bởi thư rác (spam)?",
   "options": [
@@ -5430,7 +5430,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-WAF",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"WAF\" bằng tiếng Anh.",
@@ -5439,7 +5439,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-205",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.205",
   "q": "Đâu là thuật toán băm?",
   "options": [
@@ -5452,7 +5452,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-206",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.206",
   "q": "Trong PKI (Cơ sở hạ tầng khóa công khai), khóa nào được sử dụng để giải mã tin nhắn?",
   "options": [
@@ -5465,7 +5465,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-207",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.207",
   "q": "Joe Job là gì?",
   "options": [
@@ -5478,7 +5478,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-208",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.208",
   "q": "Giao thức bảo mật email nào sau đây được sử dụng?",
   "options": [
@@ -5491,7 +5491,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-209",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.209",
   "q": "Thuật toán đối xứng nào sau đây có độ dài khóa thay đổi?",
   "options": [
@@ -5504,7 +5504,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-210",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.210",
   "q": "Bản ghi Mail Exchanger (MX) là gì?",
   "options": [
@@ -5517,7 +5517,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-211",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.211",
   "q": "Các biện pháp nào sau đây nên được áp dụng để xử lý thư rác (spam mail)?",
   "options": [
@@ -5530,7 +5530,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-212",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.212",
   "q": "Những loại virus nào sau đây thuộc các danh mục khác nhau?",
   "options": [
@@ -5543,7 +5543,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-213",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.213",
   "q": "Chức năng của kỹ thuật tra cứu DNS ngược (Reverse DNS Lookup) trong việc xác định thư rác là gì?",
   "options": [
@@ -5556,7 +5556,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-214",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.214",
   "q": "IMAP là gì?",
   "options": [
@@ -5569,7 +5569,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-215",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.215",
   "q": "Các mối đe dọa nào đối với bảo mật email?",
   "options": [
@@ -5582,7 +5582,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-216",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.216",
   "q": "Thuật toán mã hóa đối xứng nào được S/MIME hỗ trợ?",
   "options": [
@@ -5595,7 +5595,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-217",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.217",
   "q": "Những bất lợi nào của việc xác minh?",
   "options": [
@@ -5608,7 +5608,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-218",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.218",
   "q": "Nên cài đặt bao nhiêu chương trình diệt virus trên một hệ thống?",
   "options": [
@@ -5621,7 +5621,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-219",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.219",
   "q": "Những tác hại gián tiếp nào do thư rác gây ra?",
   "options": [
@@ -5634,7 +5634,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-220",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.220",
   "q": "Đâu là những lợi ích cho các bên liên quan khi sử dụng các biện pháp chống thư rác?",
   "options": [
@@ -5647,7 +5647,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-221",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.221",
   "q": "\"RBL\" trong bảo mật email là viết tắt của gì?",
   "options": [
@@ -5660,7 +5660,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-222",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.222",
   "q": "Để lấy thư từ một máy chủ từ xa, có thể sử dụng giao thức nào?",
   "options": [
@@ -5673,7 +5673,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-223",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.223",
   "q": "Chương trình nào sau đây được sử dụng để gửi và nhận email?",
   "options": [
@@ -5686,7 +5686,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-224",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.224",
   "q": "Đâu là các loại phương pháp lọc thư rác?",
   "options": [
@@ -5699,7 +5699,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-3DES",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"3DES\" bằng tiếng Anh.",
@@ -5708,7 +5708,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-225",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.225",
   "q": "Phương pháp nào được sử dụng trong Tấn công thu thập thư mục (Directory Harvest Attack)?",
   "options": [
@@ -5721,7 +5721,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-226",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.226",
   "q": "Điều nào sau đây giống với tấn công Joe Job?",
   "options": [
@@ -5734,7 +5734,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-227",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.227",
   "q": "Thuật toán nào sau đây là thuật toán không đối xứng?",
   "options": [
@@ -5747,7 +5747,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-228",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.228",
   "q": "Điều nào sau đây được sử dụng để làm những kẻ gửi thư rác mắc bẫy?",
   "options": [
@@ -5760,7 +5760,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-229",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.229",
   "q": "Giao thức nào sau đây được sử dụng ở phía người gửi khi một email được gửi từ máy này sang máy khác?",
   "options": [
@@ -5773,7 +5773,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-230",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.230",
   "q": "Những kỹ thuật nào sau đây được sử dụng để nhận diện thư rác?",
   "options": [
@@ -5786,7 +5786,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-2FA",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"2FA\" bằng tiếng Anh.",
@@ -5795,7 +5795,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-231",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.231",
   "q": "Những kỹ thuật nào sau đây được sử dụng để nhận diện thư rác?",
   "options": [
@@ -5808,7 +5808,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-232",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.232",
   "q": "Những hành động nào sau đây có thể được thực hiện khi lọc thư rác POP3?",
   "options": [
@@ -5821,7 +5821,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-DH",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"DH\" bằng tiếng Anh.",
@@ -5830,7 +5830,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-233",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.233",
   "q": "Điều nào sau đây được sử dụng để kiểm soát zombie?",
   "options": [
@@ -5843,7 +5843,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-234",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.234",
   "q": "Những loại tấn công mã độc nào sau đây là phổ biến?",
   "options": [
@@ -5856,7 +5856,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-235",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.235",
   "q": "Spammer có thể thu thập thông tin cá nhân của nạn nhân từ đâu?",
   "options": [
@@ -5869,7 +5869,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-236",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.236",
   "q": "Phương pháp lọc thư rác nào sau đây có khả năng tạo ra nhiều kết quả dương tính giả nhất?",
   "options": [
@@ -5882,7 +5882,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-237",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.237",
   "q": "Tại sao người dùng không nên nhấp vào liên kết hủy đăng ký trong các tin nhắn spam?",
   "options": [
@@ -5895,7 +5895,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-238",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.238",
   "q": "Ví dụ nào sau đây là một dạng lừa đảo Phishing?",
   "options": [
@@ -5908,7 +5908,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-239",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.239",
   "q": "Malware là từ viết tắt của…",
   "options": [
@@ -5921,7 +5921,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-240",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.240",
   "q": "Đâu là cách để chủ sở hữu trang web xác nhận rằng người dùng không sử dụng tài khoản cho mục đích gửi thư rác?",
   "options": [
@@ -5934,7 +5934,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-241",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.241",
   "q": "Virus là một chương trình tự gắn hoặc thay thế nội dung của loại tệp nào sau đây?",
   "options": [
@@ -5947,7 +5947,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-242",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.242",
   "q": "Để các chương trình diệt virus hiệu quả nhất, cần phải cập nhật cái gì?",
   "options": [
@@ -5960,7 +5960,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-243",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.243",
   "q": "Chương trình nào sau đây không phải là phần mềm diệt virus nổi tiếng?",
   "options": [
@@ -5973,7 +5973,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-244",
-  "group": "Phần IV: câu 196–244",
+  "group": "Bảo mật email và thư rác",
   "ref": "IV.244",
   "q": "Captcha là gì?",
   "options": [
@@ -5986,7 +5986,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-245",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.245",
   "q": "Các loại phần mềm độc hại (malware) nào sau đây là đúng?",
   "options": [
@@ -5999,7 +5999,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-246",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.246",
   "q": "Điều gì có thể là dấu hiệu nhận biết cho một email spam?",
   "options": [
@@ -6012,7 +6012,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-247",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.247",
   "q": "Để lây nhiễm vào một hệ thống, việc nhấp vào tệp đính kèm email phải gây ra điều kiện nào sau đây?",
   "options": [
@@ -6025,7 +6025,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-248",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.248",
   "q": "Nếu không thể xóa tệp bị nhiễm phần mềm độc hại, phương pháp nào sau đây nên thử trước?",
   "options": [
@@ -6038,7 +6038,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-249",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.249",
   "q": "Đâu là một ví dụ về nạn nhân trong một cuộc tấn công phishing?",
   "options": [
@@ -6051,7 +6051,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-250",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.250",
   "q": "Keylogger là gì?",
   "options": [
@@ -6064,7 +6064,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-251",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.251",
   "q": "Virus có thể lây lan sang máy tính khác bằng cách nào?",
   "options": [
@@ -6077,7 +6077,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-252",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.252",
   "q": "Công cụ spam tự động đăng ký vào danh sách email để thực hiện nhiệm vụ nào sau đây?",
   "options": [
@@ -6090,7 +6090,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-253",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.253",
   "q": "Virus máy tính là gì?",
   "options": [
@@ -6103,7 +6103,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-254",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.254",
   "q": "Kỹ thuật nào sau đây hiệu quả trong việc giúp ngăn chặn các cuộc tấn công phishing bởi những kẻ lừa đảo?",
   "options": [
@@ -6116,7 +6116,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-255",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.255",
   "q": "Lệnh chạy nào có thể được sử dụng để kiểm tra các chương trình khởi động cùng hệ thống?",
   "options": [
@@ -6129,7 +6129,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-256",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.256",
   "q": "Một người cần sửa máy tính vì bị ransomware. Khi khởi động Windows, xuất hiện một thông báo và không thể làm gì khác. Cách tốt nhất để sửa máy tính này mà hạn chế mất dữ liệu là gì?",
   "options": [
@@ -6142,7 +6142,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-257",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.257",
   "q": "Botnet là gì?",
   "options": [
@@ -6155,7 +6155,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-258",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.258",
   "q": "Rogue security software là gì?",
   "options": [
@@ -6168,7 +6168,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-HTTP",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"HTTP\" bằng tiếng Anh.",
@@ -6177,7 +6177,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-259",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.259",
   "q": "Ví dụ nào là một trò lừa đảo \"419\"?",
   "options": [
@@ -6190,7 +6190,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-260",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.260",
   "q": "Điểm khác biệt chính giữa phần mềm gián điệp (spyware) và những phần mềm độc hại khác là gì?",
   "options": [
@@ -6203,7 +6203,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-261",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.261",
   "q": "Backdoor là gì?",
   "options": [
@@ -6216,7 +6216,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-262",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.262",
   "q": "Việc lây nhiễm virus qua tệp đính kèm email có thể được giảm thiểu bằng cách nào?",
   "options": [
@@ -6229,7 +6229,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-263",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.263",
   "q": "Để giúp ngăn chặn spam, tarpit thực hiện chức năng nào sau đây?",
   "options": [
@@ -6242,7 +6242,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-264",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.264",
   "q": "Tại sao các địa chỉ email dùng một lần lại hữu ích?",
   "options": [
@@ -6255,7 +6255,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-265",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.265",
   "q": "Ransomware là gì?",
   "options": [
@@ -6268,7 +6268,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-266",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.266",
   "q": "Địa chỉ email dùng một lần là gì?",
   "options": [
@@ -6281,7 +6281,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-267",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.267",
   "q": "Khi một spammer giả mạo địa chỉ người gửi và nhập địa chỉ người nhận không hợp lệ, cài đặt nào sau đây sẽ khiến máy chủ thư nhận tạo phản hồi không cần thiết (backscatter)?",
   "options": [
@@ -6294,7 +6294,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-268",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.268",
   "q": "Để giúp ngăn chặn spam, honeypot thực hiện chức năng nào sau đây?",
   "options": [
@@ -6307,7 +6307,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-269",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.269",
   "q": "Ví dụ nào sau đây là Captcha?",
   "options": [
@@ -6320,7 +6320,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-270",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.270",
   "q": "Bạn được nhiều bạn bè thông báo rằng bạn đã gửi email spam cho họ gần đây, nguyên nhân có thể là gì và bạn nên làm gì?",
   "options": [
@@ -6333,7 +6333,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-271",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.271",
   "q": "Công cụ nào sau đây không phải là phần mềm chống phần mềm gián điệp (anti- spyware)?",
   "options": [
@@ -6346,7 +6346,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-WPA2",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"WPA2\" bằng tiếng Anh.",
@@ -6355,7 +6355,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-272",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.272",
   "q": "Vấn đề lọc spam nào sau đây ngăn các tin nhắn hợp lệ được gửi tới?",
   "options": [
@@ -6366,7 +6366,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-SIEM",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"SIEM\" bằng tiếng Anh.",
@@ -6375,7 +6375,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-273",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.273",
   "q": "Hành vi nào sau đây có thể được coi là hoạt động tài khoản đáng ngờ và cần được xem xét kỹ hơn trên một trang thương mại điện tử?",
   "options": [
@@ -6388,7 +6388,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-274",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.274",
   "q": "Kỹ thuật nào sau đây yêu cầu đăng địa chỉ email ở nơi mà chỉ những kẻ spam mới có thể tìm thấy?",
   "options": [
@@ -6401,7 +6401,7 @@ const QUESTIONS = [
  },
  {
   "id": "abbr-VPN",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "Viết tắt",
   "type": "text",
   "q": "Viết đầy đủ từ viết tắt \"VPN\" bằng tiếng Anh.",
@@ -6410,7 +6410,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-275",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.275",
   "q": "Chương trình diệt virus tiến hành băm (hash) các tệp tin trên máy tính để phát hiện hoạt động nào sau đây?",
   "options": [
@@ -6423,7 +6423,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-276",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.276",
   "q": "Thực hiện lọc spam đầu ra mang lại lợi ích gì cho một tổ chức?",
   "options": [
@@ -6436,7 +6436,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-277",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.277",
   "q": "CryptoLocker là gì?",
   "options": [
@@ -6449,7 +6449,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-278",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.278",
   "q": "Loại phân tích nào được chương trình diệt virus thực hiện khi quan sát hoạt động của tệp trong môi trường sandbox hoặc giải mã và phân tích các lệnh của tệp?",
   "options": [
@@ -6462,7 +6462,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-279",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.279",
   "q": "Công cụ nào sau đây KHÔNG hữu ích trong việc xác định phần mềm gián điệp hoặc virus có thể được cài đặt trên máy tính của khách hàng?",
   "options": [
@@ -6475,7 +6475,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-280",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.280",
   "q": "Việc gửi email ở dạng văn bản thay vì HTML có thể giúp ngăn chặn spam bằng cách nào?",
   "options": [
@@ -6488,7 +6488,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-281",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.281",
   "q": "Giả mạo email (email spoofing) là gì?",
   "options": [
@@ -6501,7 +6501,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-282",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.282",
   "q": "Cách nào sau đây giảm spam bằng cách từ chối email từ các địa chỉ IP cụ thể?",
   "options": [
@@ -6514,7 +6514,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-283",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.283",
   "q": "Chữ ký của chương trình diệt virus được tạo ra bằng cách nào?",
   "options": [
@@ -6527,7 +6527,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-284",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.284",
   "q": "Làm cách nào có thể giúp ngăn chặn spam?",
   "options": [
@@ -6540,7 +6540,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-285",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.285",
   "q": "Đặc điểm nào sau đây phân loại một thư điện tử là spam?",
   "options": [
@@ -6553,7 +6553,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-286",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.286",
   "q": "Điều nào sau đây là đúng về virus macro?",
   "options": [
@@ -6566,7 +6566,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-287",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.287",
   "q": "Điều nào sau đây có thể ngăn chặn sự lây nhiễm virus?",
   "options": [
@@ -6579,7 +6579,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-288",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.288",
   "q": "Trong một hệ thống đã bị xâm phạm, cách nào an toàn nhất để phân tích hệ thống đó?",
   "options": [
@@ -6592,7 +6592,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-289",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.289",
   "q": "Spam thương mại có hợp pháp tại Hoa Kỳ không?",
   "options": [
@@ -6605,7 +6605,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-290",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.290",
   "q": "Điểm khác biệt nào sau đây giữa virus và sâu (worm)?",
   "options": [
@@ -6618,7 +6618,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-291",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.291",
   "q": "Kỹ thuật lọc spam nào sau đây phân tích thư điện tử theo thống kê?",
   "options": [
@@ -6631,7 +6631,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-292",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.292",
   "q": "Tường lửa giúp ngăn chặn loại phần mềm độc hại nào lây lan?",
   "options": [
@@ -6644,7 +6644,7 @@ const QUESTIONS = [
  },
  {
   "id": "p4-293",
-  "group": "Phần IV: câu 245–293",
+  "group": "Phần mềm độc hại và chống spam",
   "ref": "IV.293",
   "q": "Trên một trang WordPress, công cụ/dịch vụ mặc định nào giúp ngăn chặn spammer đăng bình luận?",
   "options": [
@@ -6657,7 +6657,7 @@ const QUESTIONS = [
  },
  {
   "id": "x37efc08f7c",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "WAF tập trung bảo vệ chủ yếu đối tượng nào?",
   "options": [
@@ -6670,7 +6670,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb6b9432e38",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Các thành phần chính của TLS Record Protocol gồm:",
   "options": [
@@ -6683,7 +6683,7 @@ const QUESTIONS = [
  },
  {
   "id": "x739079c8b2",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Một mục đích của IDS là:",
   "options": [
@@ -6696,7 +6696,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7db7dcef6b",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Sự khác biệt cơ bản giữa ISAKMP tunnel và IPSec tunnel là gì?",
   "options": [
@@ -6709,7 +6709,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf6a19cb3fb",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Chức năng nào của mật mã học giúp bảo đảm dữ liệu không bị thay đổi trong quá trình truyền tải?",
   "options": [
@@ -6722,7 +6722,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9b94db6f01",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Ví dụ về XSS thường được hacker dùng để đánh cắp cái gì?",
   "options": [
@@ -6735,7 +6735,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4836a5dc0d",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Đội ngũ làm việc từ xa cần truy cập an toàn kèm MFA, nên chọn firewall gì?",
   "options": [
@@ -6748,7 +6748,7 @@ const QUESTIONS = [
  },
  {
   "id": "xfb9ac9c0a1",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Điểm nổi bật của NGFW so với firewall truyền thống là gì?",
   "options": [
@@ -6761,7 +6761,7 @@ const QUESTIONS = [
  },
  {
   "id": "x46b2af8c5c",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "SHA-3 khác SHA-2 ở điểm nào?",
   "options": [
@@ -6774,7 +6774,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2497420c9d",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "RC4 từng được sử dụng trong WEP, WPA và TLS cũ, nhưng hiện nay không còn an toàn do:",
   "options": [
@@ -6787,7 +6787,7 @@ const QUESTIONS = [
  },
  {
   "id": "x72e76e8daf",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Thành phần chính của Kerberos là:",
   "options": [
@@ -6800,7 +6800,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf7a2dcb246",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "ChaCha20-Poly1305 trong TLS được dùng để:",
   "options": [
@@ -6813,7 +6813,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3eb366d0bc",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Trong lớp Xác thực (Authentication) của IPSec, phương thức Pre-Shared Key (PSK) có nhược điểm chính nào?",
   "options": [
@@ -6826,7 +6826,7 @@ const QUESTIONS = [
  },
  {
   "id": "x82044d9584",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Một xu hướng mới trong tấn công mạng là?",
   "options": [
@@ -6839,7 +6839,7 @@ const QUESTIONS = [
  },
  {
   "id": "x54fe5ff96c",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Lucky 13 attack nhắm vào:",
   "options": [
@@ -6852,7 +6852,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe5e28a11a4",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Tấn công DDoS nhằm mục đích gì?",
   "options": [
@@ -6865,7 +6865,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1243836772",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Mã độc có thể được phát hiện bằng?",
   "options": [
@@ -6878,7 +6878,7 @@ const QUESTIONS = [
  },
  {
   "id": "xef704d0a37",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Hacker mũ đen là ai?",
   "options": [
@@ -6891,7 +6891,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7d34d06090",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Zone segmentation giúp ngăn chặn điều gì?",
   "options": [
@@ -6904,7 +6904,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8c80ac1fe0",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Một người thường xuyên sử dụng Wi-Fi công cộng ở quán café thì lợi ích lớn nhất khi dùng VPN thương mại là gì?",
   "options": [
@@ -6917,7 +6917,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdb41750c93",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "NAC ngăn chặn được:",
   "options": [
@@ -6930,7 +6930,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe4917a5fe2",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Rules (ưu tiên từ trên xuống dưới):1. Allow TCP từ 10.0.0.0/24 → 172.16.1.1 port 4432. Deny TCP từ 10.0.0.50 → 172.16.1.1 port 443 3. Allow ICMP từ any → 172.16.1.1Firewall sẽ xử lí sao với gói tin sau: Source 10.0.0.5, Destination 172.16.1.1, Protocol TCP, Port: 443.",
   "options": [
@@ -6943,7 +6943,7 @@ const QUESTIONS = [
  },
  {
   "id": "x0f522e67c9",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "OSSEC là giải pháp nào?",
   "options": [
@@ -6956,7 +6956,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4bd7abe014",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "WPA dùng cơ chế mã hóa:",
   "options": [
@@ -6969,7 +6969,7 @@ const QUESTIONS = [
  },
  {
   "id": "x29a3d79fa3",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Điểm không đúng khi nói về WAF là gì?",
   "options": [
@@ -6982,7 +6982,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9bc5533d91",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Tấn công mạng có thể gây ra hậu quả nào sau đây?",
   "options": [
@@ -6995,7 +6995,7 @@ const QUESTIONS = [
  },
  {
   "id": "xaa6b79cb43",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Phishing email thường giả mạo ai để lừa người dùng?",
   "options": [
@@ -7008,7 +7008,7 @@ const QUESTIONS = [
  },
  {
   "id": "x70eb76bad3",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Các thuật toán RC4, Salsa20 và ChaCha20 thuộc loại mã hóa đối xứng nào?",
   "options": [
@@ -7021,7 +7021,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd87d82b306",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Mục tiêu của IKE Phase 1 trong quá trình thiết lập IPSec là gì?",
   "options": [
@@ -7034,7 +7034,7 @@ const QUESTIONS = [
  },
  {
   "id": "xca587d7912",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Một lợi ích của NAC là:",
   "options": [
@@ -7047,7 +7047,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdf4aad6969",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Khi nào phù hợp hơn để dùng IDS thay vì IPS?",
   "options": [
@@ -7060,7 +7060,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5561c95e3f",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Nhược điểm thường gặp của Proxy/Application firewall là gì?",
   "options": [
@@ -7073,7 +7073,7 @@ const QUESTIONS = [
  },
  {
   "id": "x284fa31c8b",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "TLS Record Protocol làm việc trực tiếp với:",
   "options": [
@@ -7086,7 +7086,7 @@ const QUESTIONS = [
  },
  {
   "id": "x91ab7ce5a9",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Mô hình Site-to-Site VPN của một công ty bao gồm một trụ sở chính và ba chi nhánh con. Số VPN tunnel tối đa có thể là bao nhiêu?",
   "options": [
@@ -7099,7 +7099,7 @@ const QUESTIONS = [
  },
  {
   "id": "x0fcaf43a00",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Aggressive Mode trong IKE Phase 1 có ưu điểm nào?",
   "options": [
@@ -7112,7 +7112,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbec70be224",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Host-based IDS (HIDS) giám sát cái gì?",
   "options": [
@@ -7125,7 +7125,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6d943ae1da",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "Rule/ACL trong firewall dùng để:",
   "options": [
@@ -7138,7 +7138,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf6f4200a3c",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "IDS/IPS đóng vai trò gì trong kiến trúc an ninh mạng?",
   "options": [
@@ -7151,7 +7151,7 @@ const QUESTIONS = [
  },
  {
   "id": "x53a5bed62d",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "DNSSEC giúp phòng chống loại tấn công nào?",
   "options": [
@@ -7164,7 +7164,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd2c150e083",
-  "group": "Kiểm tra lần 2: câu 1–40",
+  "group": "Ôn kiểm tra lần 2",
   "ref": "bổ sung",
   "q": "DTLS 1.3 tương thích về cơ bản với:",
   "options": [
@@ -7177,7 +7177,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe3150b496f",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các bước kiểm tra của chứ ký điện tử",
   "options": [
@@ -7190,7 +7190,7 @@ const QUESTIONS = [
  },
  {
   "id": "x962bc365b4",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "X800 là một",
   "options": [
@@ -7203,7 +7203,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf5d6259e03",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Lớp (layer) nào dưới đây không thuộc SSH",
   "options": [
@@ -7217,7 +7217,7 @@ const QUESTIONS = [
  },
  {
   "id": "x56b066f114",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các máy chủ Web, Mail thường được đặt trong vùng nào dưới đây",
   "options": [
@@ -7231,7 +7231,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd38ef2b9c4",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Tường lửa loại Packet Filter được đặt ở lớp nào",
   "options": [
@@ -7245,7 +7245,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa8358f5625",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Thông tin đi kèm theo dữ liệu nhằm mục đích xác nhận người chủ của dữ liệu đó gọi là?",
   "options": [
@@ -7259,7 +7259,7 @@ const QUESTIONS = [
  },
  {
   "id": "x67274c50a8",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Bộ đệm một lần",
   "options": [
@@ -7272,7 +7272,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2512a87976",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Cơ cấu bảo mật nào sau đây được sử dụng với chuẩn không dây WAP?",
   "options": [
@@ -7285,7 +7285,7 @@ const QUESTIONS = [
  },
  {
   "id": "x27bddd9e9d",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Phương pháp điều khiển truy cập có hiệu quả và an toàn nhất đối với mạng không dây là",
   "options": [
@@ -7298,7 +7298,7 @@ const QUESTIONS = [
  },
  {
   "id": "xfc1de0194e",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Bộ lọc địa chỉ MAC được định nghĩa như",
   "options": [
@@ -7311,7 +7311,7 @@ const QUESTIONS = [
  },
  {
   "id": "x79c72f0871",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Cơ cấu bảo mật mạng không dây nào sau đây là ít an toàn nhất?",
   "options": [
@@ -7324,7 +7324,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1032763203",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Mức mã hóa WEP nào nên được thiết lập trên một mạng 802.11b?",
   "options": [
@@ -7337,7 +7337,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6bd0762adc",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Bạn là người quản trị mạng cho một công ty. Công ty bạn có sử dụng 3 NetID khác nhau, trên đó có triển khai dịch vụ Routing and Remote Access, muốn xác định được đường đi của một NetID này sang NetID khác bạn làm cách nào?",
   "options": [
@@ -7350,7 +7350,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc69751c27a",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Bạn là người quản trị mạng cho một công ty, công ty bạn muốn triển khai 2 NetID khác nhau cho hai phòng ban, bạn làm thế nào để trên mạng không bị trùng IP và 2 NetID này ít traffic nhất.",
   "options": [
@@ -7363,7 +7363,7 @@ const QUESTIONS = [
  },
  {
   "id": "xca502164ba",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Khi xây dựng hệ thống mail cho doanh nghiệp mà công ty không thuê host mail, và không mua domain thì:",
   "options": [
@@ -7376,7 +7376,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5f97b392d1",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Điểm khác biệt cơ bản giữa mail online và mail offline là:",
   "options": [
@@ -7389,7 +7389,7 @@ const QUESTIONS = [
  },
  {
   "id": "x91f4932e9f",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Trên DHCP server bạn cấp phát một dãy địa chỉ IP thuộc class C từ 192.168.12.25/24 đến 192.168.12.254. Công ty bạn muốn triển khai thêm một máy file server, và bạn muốn máy file server này sử dụng địa chỉ IP tĩnh. Bạn cần cấu hình trên máy file server thế nào để các máy khác trong mạng nội bộ cũng như mạng ngoài có thể truy cập được máy file server này?",
   "options": [
@@ -7402,7 +7402,7 @@ const QUESTIONS = [
  },
  {
   "id": "x0fc9a22a2a",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Phát biểu nào sau đây đúng nhất về mail online:",
   "options": [
@@ -7415,7 +7415,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa67c60b495",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Khi công ty mua 1 domain name (tên miền) có dạng: tencongty.com thì địa chỉ email có dạng:",
   "options": [
@@ -7428,7 +7428,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3939a6bab8",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Công ty bạn có 2 văn phòng sử dụng 2 NetID khác nhau, bạn sử dụng máy tính xách tay sử dụng hệ điều hành Windows XP, bạn thường di chuyển qua lại giữa hai văn phòng này, bạn cấu hình địa chỉ IP trên máy tính xách tay như thế nào để mỗi lần qua lại giữa hai trụ sở này mà không cần phải cấu hình lại địa chỉ IP?",
   "options": [
@@ -7441,7 +7441,7 @@ const QUESTIONS = [
  },
  {
   "id": "x20a5a9d845",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Là người quản trị mạng cho một công ty, công ty bạn có 1 chi nhánh ở cách xa trụ sở chính và kết nối với trụ sở chính qua mạng internet. Trên hệ thống mạng của chi nhánh, bạn cài đặt và cấu hình DNS server. Bạn cần cấu hình DNS như thế nào để DNS server tại trụ sở chính có thể phân giải tên cho DNS server tại chi nhánh và việc kết nối giữa hai nơi ít traffic nhất.",
   "options": [
@@ -7454,7 +7454,7 @@ const QUESTIONS = [
  },
  {
   "id": "x733110bd08",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Giao thức thường được sử dụng với mạng riêng ảo (VPN)",
   "options": [
@@ -7468,7 +7468,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2211aec1f9",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Phương pháp tấn công DoS có các gói tin gửi từ attacker có các thông số rất khó hiểu để chia ra các phần (fragment) là?",
   "options": [
@@ -7482,7 +7482,7 @@ const QUESTIONS = [
  },
  {
   "id": "x578fd8c433",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các kỹ thuật nào không phải là cơ bản của virus máy tính?",
   "options": [
@@ -7495,7 +7495,7 @@ const QUESTIONS = [
  },
  {
   "id": "x591ad16dac",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Giao thức dùng để xác thực trên các mạng không an toàn là?",
   "options": [
@@ -7510,7 +7510,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2b17e4dba8",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Việc sử dụng đội quân zombie tấn công trên mạng là hình thức?",
   "options": [
@@ -7524,7 +7524,7 @@ const QUESTIONS = [
  },
  {
   "id": "x012b7fb182",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Máy chủ cấp vé trong giao thức Kerberos là?",
   "options": [
@@ -7537,7 +7537,7 @@ const QUESTIONS = [
  },
  {
   "id": "x037e67736b",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Loại nào sau đây được xem như là một tường lửa lai?",
   "options": [
@@ -7551,7 +7551,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd2776fc4d2",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Hình thức nào sau đây không phải là hình thức tấn công DoS?",
   "options": [
@@ -7566,7 +7566,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe914525eba",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Kỹ thuật sử dụng các gói tin giả mạo chiếm đoạt kết nối giữa máy tính nạn nhân với máy đích?",
   "options": [
@@ -7581,7 +7581,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa9a8f4fa66",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các quy tắc (rule) của firewall được xác định bởi?",
   "options": [
@@ -7595,7 +7595,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd05acf34fd",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Tường lửa (firewall) không có tác dụng với?",
   "options": [
@@ -7609,7 +7609,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9110410041",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các phương pháp chứng thực được sử dụng phổ biến hiện nay:",
   "options": [
@@ -7622,7 +7622,7 @@ const QUESTIONS = [
  },
  {
   "id": "xfff1ce17f8",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Bạn cần cấm việc dò quét từ mạng khác theo giao thức ICMP. Bạn phải set lệnh deny ICMP với tham số nào?",
   "options": [
@@ -7635,7 +7635,7 @@ const QUESTIONS = [
  },
  {
   "id": "x41f03a2c48",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các thuật tóan nào sau đây là thuật toán mã hóa đối xứng",
   "options": [
@@ -7648,7 +7648,7 @@ const QUESTIONS = [
  },
  {
   "id": "x008123d9e9",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các phát biểu sau đây phát biểu nào đúng",
   "options": [
@@ -7661,7 +7661,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3a21f5c914",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Hoạt động của virus có 4 giai đoạn",
   "options": [
@@ -7674,7 +7674,7 @@ const QUESTIONS = [
  },
  {
   "id": "x25a9fbf528",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các dạng sau đây, dạng nào là của virus",
   "options": [
@@ -7687,7 +7687,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8959cfc5cf",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Virus Macro chỉ có khả năng tấn công vào các file",
   "options": [
@@ -7700,7 +7700,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbbdc704ea9",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Các giao thức được dùng để bảo mật thư điện tử là",
   "options": [
@@ -7713,7 +7713,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc59928ad85",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Việc xác thực người dùng khi đăng cập vào hệ thống Window XP, 2000 hoặc 2003 sử dụng giải thuật",
   "options": [
@@ -7726,7 +7726,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbdaa7326c5",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Để thực hiện tấn công bằng Trojan, kẻ tấn công chỉ cần",
   "options": [
@@ -7739,7 +7739,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf211a4c42f",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Giao thức bảo mật IPSec họat động ở tầng",
   "options": [
@@ -7752,7 +7752,7 @@ const QUESTIONS = [
  },
  {
   "id": "x357b100bf4",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Dịch vụ Active Directory thực hiện các chức năng sau",
   "options": [
@@ -7765,7 +7765,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa1bc014457",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Giai đoạn đầu của hacking là gì?",
   "options": [
@@ -7778,7 +7778,7 @@ const QUESTIONS = [
  },
  {
   "id": "x708ed7daf8",
-  "group": "Bổ sung A: câu 1–46",
+  "group": "Đề cương tổng hợp 1",
   "ref": "bổ sung",
   "q": "Công cụ nào sau đây đúng là một công cụ để thực hiện footprinting không bị phát hiện?",
   "options": [
@@ -7791,7 +7791,7 @@ const QUESTIONS = [
  },
  {
   "id": "x0bd268ed1d",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Bước tiếp theo sẽ được thực hiện sau khi footprinting là gì?",
   "options": [
@@ -7804,7 +7804,7 @@ const QUESTIONS = [
  },
  {
   "id": "x60ea05b3fa",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Footprinting là gì?",
   "options": [
@@ -7817,7 +7817,7 @@ const QUESTIONS = [
  },
  {
   "id": "x15b5072f92",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Trojan Horse là gì?",
   "options": [
@@ -7830,7 +7830,7 @@ const QUESTIONS = [
  },
  {
   "id": "x00f523e63e",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "John muốn cài đặt một ứng dụng mới vào máy chủ của Windows 2000.  Ông muốn đảm bảo rằng các ứng dụng bất kỳ ông sử dụng chưa được cài Trojan.  Ông có thể làm gì để giúp đảm bảo điều này?",
   "options": [
@@ -7843,7 +7843,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6ee47911e5",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Khi thực hiện triển khai HIDS khó khăn gặp là",
   "options": [
@@ -7856,7 +7856,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4e6ab5c9d3",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Timestamp trong message",
   "options": [
@@ -7869,7 +7869,7 @@ const QUESTIONS = [
  },
  {
   "id": "x622d14d246",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Tích của 2 phép thế :",
   "options": [
@@ -7882,7 +7882,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdcba893390",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Mã khóa công khai",
   "options": [
@@ -7895,7 +7895,7 @@ const QUESTIONS = [
  },
  {
   "id": "x322378c404",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Trong các thư mục tấn công RSA được lưu ý, không có :",
   "options": [
@@ -7908,7 +7908,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6594219f7f",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Chỉ phát biểu sai. Mã đường cong elip",
   "options": [
@@ -7921,7 +7921,7 @@ const QUESTIONS = [
  },
  {
   "id": "x669c97992d",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "X=Ek(Y). Bản mã là",
   "options": [
@@ -7934,7 +7934,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe290585c45",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Phát biểu nào là sai? Hàm hash",
   "options": [
@@ -7947,7 +7947,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5a6b95f8dc",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Trong giải thuật SHA 512, 80 từ :",
   "options": [
@@ -7960,7 +7960,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdbfcf52002",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Trong mô hình ma trận truy cập ,\"namesalary\"....",
   "options": [
@@ -7973,7 +7973,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc6fe98a2e7",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Chứng nhận chứa :",
   "options": [
@@ -7986,7 +7986,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdc13fa0577",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Thám mã khi không biết khoá",
   "options": [
@@ -7999,7 +7999,7 @@ const QUESTIONS = [
  },
  {
   "id": "xefaf17d3d9",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Mã Ceaser của party là",
   "options": [
@@ -8012,7 +8012,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc17e8d5be1",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Phát biểu sai? Kerberos",
   "options": [
@@ -8025,7 +8025,7 @@ const QUESTIONS = [
  },
  {
   "id": "x621bacfbfb",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "DAC trong DBMS có mấy mức",
   "options": [
@@ -8038,7 +8038,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4a71efc65d",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Mã cổ điển là mã :",
   "options": [
@@ -8051,7 +8051,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9d74915d18",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Nên cài mức truy cập mặc định là mức nào sau đây?",
   "options": [
@@ -8064,7 +8064,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc87bb08921",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Quyền truy cập nào cho phép ta lưu giữ một tập tin?",
   "options": [
@@ -8077,7 +8077,7 @@ const QUESTIONS = [
  },
  {
   "id": "xed6e4c320b",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Quyền truy cập nào cho phép ta hiệu chỉnh thuộc tính của một tập tin?",
   "options": [
@@ -8090,7 +8090,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3ad46da14c",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Chính sách tài khoản nào nên được thiết lập để ngăn chặn các cuộc tấn công ác ý vào tài khoản của user?",
   "options": [
@@ -8103,7 +8103,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbf79532786",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Chiều dài tối thiểu của mật khẩu cần phải là :",
   "options": [
@@ -8116,7 +8116,7 @@ const QUESTIONS = [
  },
  {
   "id": "xccbfe7eae4",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các loại khoá mật mã nào sau đây dễ bị crack nhất ?",
   "options": [
@@ -8129,7 +8129,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc72cd33a28",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Cách nào sau đây là tốt nhất để chống lại điểm yếu bảo mật trong phần mềm HĐH ?",
   "options": [
@@ -8142,7 +8142,7 @@ const QUESTIONS = [
  },
  {
   "id": "x348516dd47",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các mật khẩu nào sau đây là khó phá nhất đối với một hacker ?",
   "options": [
@@ -8155,7 +8155,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2c89fc84d0",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các tập tin nào sau đây có khả năng chứa virus nhất ?",
   "options": [
@@ -8168,7 +8168,7 @@ const QUESTIONS = [
  },
  {
   "id": "x64ec13ade3",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Loại mã nguồn độc hại nào có thể được cài đặt song không gây tác hại cho đến khi một hoạt động nào đó được kích hoạt ?",
   "options": [
@@ -8181,7 +8181,7 @@ const QUESTIONS = [
  },
  {
   "id": "x14b8536715",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Trong suốt quá trình kiểm định một bản ghi hệ thống máy chủ, các mục nào sau đây có thể được xem như là một khả năng đe dọa bảo mật ?",
   "options": [
@@ -8194,7 +8194,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5a82c13f58",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Phương pháp thông tin truy cập từ xa nào được xem như kết nối điển hình đến Internet mọi lúc,nó làm gia tăng rủi ro bảo mật do luôn mở đối với mọi cuộc tấn công ?",
   "options": [
@@ -8207,7 +8207,7 @@ const QUESTIONS = [
  },
  {
   "id": "x475cbe67e9",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Tính năng bảo mật nào có thể được sử dụng đối với một máy trạm quay số truy cập từ xa sử dụng một username và mật khẩu ?",
   "options": [
@@ -8220,7 +8220,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7752402597",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Tiện ích nào sau đây là một phương thức bảo mật truy cập từ xa tốt hơn telnet ?",
   "options": [
@@ -8233,7 +8233,7 @@ const QUESTIONS = [
  },
  {
   "id": "x26cf049863",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các giao thức xác thực nào sau đây là được sử dụng trong các mạng không dây ?",
   "options": [
@@ -8247,7 +8247,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5eff1daa72",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "LAC ( L2TP Access Control) và LNS ( L2TP Network Server) là các thành phần của giao  thức đường hầm nào ?",
   "options": [
@@ -8260,7 +8260,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb103ee77ce",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Giao thức được sử dụng rộng rãi nhất để truy cập kiểu quay số đến một máy chủ từ xa là",
   "options": [
@@ -8273,7 +8273,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1aa6c6fe8b",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các thiết bị nào sau đây có thể sử dụng được trên mạng không dây ?",
   "options": [
@@ -8286,7 +8286,7 @@ const QUESTIONS = [
  },
  {
   "id": "x807d218127",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Thiết bị nào được sử dụng để cho phép các máy trạm không dây truy cập vào một mạng LAN rộng ?",
   "options": [
@@ -8300,7 +8300,7 @@ const QUESTIONS = [
  },
  {
   "id": "x882fc5fdfc",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các chuẩn giao thức mạng không dây nào sau đây phân phối nội dung Wireless Markup Language (WML) đến các ứng dụng Web trên các thiết bị cầm tay (PDA)?",
   "options": [
@@ -8313,7 +8313,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4ab31314ba",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Các chuẩn giao thức mạng không dây IEEE nào sau đây là phổ biến nhất ?",
   "options": [
@@ -8326,7 +8326,7 @@ const QUESTIONS = [
  },
  {
   "id": "x989ad876e7",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Thiết bị nào sử dụng bộ lọc gói và các quy tắc truy cập để kiểm soát truy cập đến các mạng riêng từ các mạng công cộng , như là Internet ?",
   "options": [
@@ -8339,7 +8339,7 @@ const QUESTIONS = [
  },
  {
   "id": "xda0fd9f2ec",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Thiết bị nào cho phép ta kết nối đến một mạng LAN của công ty qua Internet thông qua một kênh được mã hóa an toàn ?",
   "options": [
@@ -8352,7 +8352,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb4d648b740",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Cần phải làm gì để bảo vệ dữ liệu trên một máy tính xách tay nếu nó bị lấy cắp ?",
   "options": [
@@ -8365,7 +8365,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8db580e319",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Mục đích của giao thức TLS là ?",
   "options": [
@@ -8376,7 +8376,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd6b1ce4c16",
-  "group": "Bổ sung A: câu 47–92",
+  "group": "Đề cương tổng hợp 2",
   "ref": "bổ sung",
   "q": "Việc Trudy sử dụng một mạng lưới máy tính (botnet) để gửi các truy vấn HTTP vào một máy chủ web là hình thức tấn công?",
   "options": [
@@ -8387,7 +8387,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8ec28e21eb",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Vius có thể viết lại chính nó, gia tăng việc khó nhận diện, thay đổi hành vi và sự xuất hiện",
   "options": [
@@ -8398,7 +8398,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa0655b94bf",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Cơ chế nào không chỉ rõ việc sử dụng cho giao thức trên tầng nào hoặc dịch vụ an ninh cụ thể",
   "options": [
@@ -8410,7 +8410,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5cf29fd329",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "\"Sửa đổi thông tin, thay đổi tình trạng hoặc hoạt động của hệ thống\" liên quan đến:",
   "options": [
@@ -8423,7 +8423,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8c505915e7",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Thuật ngữ \"accounting\" trong AAA liên quan đến:",
   "options": [
@@ -8436,7 +8436,7 @@ const QUESTIONS = [
  },
  {
   "id": "xca5db83aed",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Polymorphic virus là loại virus:",
   "options": [
@@ -8449,7 +8449,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4129c70403",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Demilitarized zone (DMZ) là thuật ngữ liên quan đến:",
   "options": [
@@ -8462,7 +8462,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7bf3f32550",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Gói tin Gratuitous ARP",
   "options": [
@@ -8473,7 +8473,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8ccd607b5c",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Thuật ngữ AAA bao gồm:",
   "options": [
@@ -8486,7 +8486,7 @@ const QUESTIONS = [
  },
  {
   "id": "x893ec4dac6",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Thuật ngữ \"threat actor\" liên quan đến:",
   "options": [
@@ -8499,7 +8499,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8113228bd2",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "ARP Spoofing là kiểu tấn công mà trong đó:",
   "options": [
@@ -8511,7 +8511,7 @@ const QUESTIONS = [
  },
  {
   "id": "xac0fed5e5d",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Chương trình nào có các gia đoạn như virus và có khả năng copy tới hệ thống từ xa và kích hoạt bản copy",
   "options": [
@@ -8524,7 +8524,7 @@ const QUESTIONS = [
  },
  {
   "id": "xfbd988a024",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Tự hủy\" là một trong các giai đoạn của virus",
   "options": [
@@ -8535,7 +8535,7 @@ const QUESTIONS = [
  },
  {
   "id": "x404ae92065",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Kiểu chương trình nào sau đây có khả năng tự nhân bản không cần can thiệp của người sử dụng hay chương trình khác",
   "options": [
@@ -8548,7 +8548,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7368e6992c",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Các công cụ ứng dụng như Trust exploitation và Man-in-the-middle được sử dụng trong kiểu tấn công nào?",
   "options": [
@@ -8561,7 +8561,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa7cd245ec5",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Tính chất Non-repudiation có nghĩa là:",
   "options": [
@@ -8574,7 +8574,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9d7d1f0371",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Thứ tự một số giai đoạn của Virus là:",
   "options": [
@@ -8587,7 +8587,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdd826bfae3",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Giao thức nào dùng riêng cho thiết bị CISO.",
   "options": [
@@ -8601,7 +8601,7 @@ const QUESTIONS = [
  },
  {
   "id": "x81b358cfaa",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Câu lệnh \"interface range\" dùng để:",
   "options": [
@@ -8614,7 +8614,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5c99105a42",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Để tìm ra các thông tin chung như cấu trúc mạng, dải địa chỉ sử dụng trong mạng, hệ điều hành mạng, .... ta sử dụng:",
   "options": [
@@ -8627,7 +8627,7 @@ const QUESTIONS = [
  },
  {
   "id": "x939095ceb3",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Tấn công từ chối dịch vụ:",
   "options": [
@@ -8640,7 +8640,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1052dca671",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Theo kiến trúc an ninh X800, tính \"XÁC THỰC\" liên quan đến:",
   "options": [
@@ -8653,7 +8653,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc5757274e6",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Theo tài liệu tham khảo, các gia đoạn của Virus bao gồm:",
   "options": [
@@ -8666,7 +8666,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa2cc644f31",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Nhằm truy cập trái phép vào hệ thống hoặc dữ liệu của người dùng, sử dụng kiểu tấn công:",
   "options": [
@@ -8679,7 +8679,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3980f96cdc",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Mục đích giả mạo, thay đổi nội dung gói tin hay từ chối dịch vụ liên quan đến loại tấn công nào:",
   "options": [
@@ -8691,7 +8691,7 @@ const QUESTIONS = [
  },
  {
   "id": "xce9e1df0fc",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Nguyên nhân nào có thể dẫn đến các nguy cơ mất an toàn mạng:",
   "options": [
@@ -8704,7 +8704,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe3719846a3",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Kiểu tấn công DHCP Starvation",
   "options": [
@@ -8716,7 +8716,7 @@ const QUESTIONS = [
  },
  {
   "id": "xba3f672728",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Giao thức nào dùng để chứng thực dựa trên mã hóa công khai:",
   "options": [
@@ -8729,7 +8729,7 @@ const QUESTIONS = [
  },
  {
   "id": "xeaa799aff8",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Firewall được dùng để lọc:",
   "options": [
@@ -8742,7 +8742,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbd83fb3252",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Đặc tính nào của hệ thống bảo mật ngăn chặn vấn đề Masquerade:",
   "options": [
@@ -8755,7 +8755,7 @@ const QUESTIONS = [
  },
  {
   "id": "x940d8d42ed",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Đặc tính nào ngăn chặn vấn đề Release of Message Content",
   "options": [
@@ -8768,7 +8768,7 @@ const QUESTIONS = [
  },
  {
   "id": "xad70420037",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "\"Nghe trộm gói tin trên đường truyền\" liên quan đến:",
   "options": [
@@ -8782,7 +8782,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd15fe5feb8",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Giao thức nào dùng để chứng thực dựa trên mã hóa đối xứng:",
   "options": [
@@ -8795,7 +8795,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2e03448d37",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Hành động \"Phát lại thông điệp\", liên quan đến:",
   "options": [
@@ -8807,7 +8807,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4aea11a678",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Giao thức nào dùng để bảo mật thư điện tử email:",
   "options": [
@@ -8820,7 +8820,7 @@ const QUESTIONS = [
  },
  {
   "id": "xfbe81435e8",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Tất công từ chối dịch vụ sẽ liên quan đến kiểu chương trình:",
   "options": [
@@ -8833,7 +8833,7 @@ const QUESTIONS = [
  },
  {
   "id": "x51131a25c7",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Thế hệ antivirus First generation liên quan đến:",
   "options": [
@@ -8846,7 +8846,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa0f4247bfc",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Backdoor là:",
   "options": [
@@ -8858,7 +8858,7 @@ const QUESTIONS = [
  },
  {
   "id": "x449901b30c",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Cơ chế nào được cái đặt trong một giao thức của tầng chuyển vận: mã hóa, chữ ký điện tử, quyền truy cập, ...",
   "options": [
@@ -8870,7 +8870,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc1a40dc8fd",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Giao thức nào có thể dùng cho cả thiết bị của CISCO và các thiết bị của nhà cung cấp khác.",
   "options": [
@@ -8882,7 +8882,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3facb94e36",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Giao thức nào dùng phổ biến trong Web và thương mại điện tử:",
   "options": [
@@ -8895,7 +8895,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9017ba35b0",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Theo kiến trúc an ninh X800, \"TOÀN VẸN DỮ LIỆU\" liên quan đến:",
   "options": [
@@ -8909,7 +8909,7 @@ const QUESTIONS = [
  },
  {
   "id": "x507d364b8b",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Kiểu tấn công DHCP Spoofing",
   "options": [
@@ -8921,7 +8921,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9d2e6282f2",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Phát biểu nào sau đây là sai",
   "options": [
@@ -8934,7 +8934,7 @@ const QUESTIONS = [
  },
  {
   "id": "x442d55f32a",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Hub là thiết bị hoạt động ở tầng nào của mô hình OSI",
   "options": [
@@ -8947,7 +8947,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd1c4e1dc80",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Để phân giải địa chỉ IP thành địa chỉ MAC, sử dụng giao thức",
   "options": [
@@ -8960,7 +8960,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb5e119d487",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Chữ ký điện tử (digital signature) sử dụng thuật toán nào sau",
   "options": [
@@ -8973,7 +8973,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd3876f5abf",
-  "group": "Bổ sung B: câu 1–47",
+  "group": "Đề cương tổng hợp 3",
   "ref": "bổ sung",
   "q": "Lựa chọn phát biểu chính xác.",
   "options": [
@@ -8988,7 +8988,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa6fabb09fc",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các bước mã hóa của chữ ký điện tử",
   "options": [
@@ -9001,7 +9001,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb2b6e128e5",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Chế độ cấu hình nào cho phép bộ điều khiển của mạng có dây hoặc không dây chuyển toàn bộ lưu lượng mang nó nhận được lên bộ xử lý (CPU) thay vì chỉ chuyển các khung dữ liệu mà bộ điều khiển mong muốn nhận được",
   "options": [
@@ -9015,7 +9015,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4f76989e12",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Đâu không phải là nguyên nhân khiến hệ thống camera an ninh (CCTV) bị xem trộm",
   "options": [
@@ -9030,7 +9030,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1be945ca24",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Hai cơ chế chính của hệ thống IDS Trigger để phát hiện khi có một kẻ xâm nhập tấn công mạng là:",
   "options": [
@@ -9043,7 +9043,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8c7ec4bd6d",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Đâu là giải pháp để chống lại hình thức tấn công nghe lén (Eavesdrop Attack)?",
   "options": [
@@ -9057,7 +9057,7 @@ const QUESTIONS = [
  },
  {
   "id": "x866798920b",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Cho biết thuật toán nào sau đây không được sử dụng để mã hóa (encrypt) dữ liệu trước khi truyền đi trong các giao thức VPN",
   "options": [
@@ -9072,7 +9072,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbc0fc50073",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Đầu vào và đầu ra của thuật toán MD5 là dạng ánh xạ nào?",
   "options": [
@@ -9085,7 +9085,7 @@ const QUESTIONS = [
  },
  {
   "id": "x054c7e9d5d",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Ai là người tham gia vào việc phát triển đầu tiên hệ thống mà hóa khóa công khai",
   "options": [
@@ -9098,7 +9098,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3f93dba412",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Đâu là kiểu tấn công nhắm vào tính sẵn sàng (Availabily) của hệ thống",
   "options": [
@@ -9111,7 +9111,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1f1bb77617",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Công cụ cơ chế bảo mật cho mạng không dây là",
   "options": [
@@ -9124,7 +9124,7 @@ const QUESTIONS = [
  },
  {
   "id": "x868e11fa12",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Dữ liệu sẽ truyền như thế nào trong mô hình OSI",
   "options": [
@@ -9138,7 +9138,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7916bc3484",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Ứng dụng nào sau đây có thể sử dụng như một hệ thống phát hiện xâm nhập (Intrusion Detection Systems - IDS)",
   "options": [
@@ -9149,7 +9149,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe295cb6407",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Nếu một chuỗi ký tự \"%3Cscripf%3Ealer||wubble'):%3C/scripf%3E được tìm thấy khi thực hiện phân tích gói tin. Loại hình lẫn công nào có khả năng đang được thực hiện",
   "options": [
@@ -9163,7 +9163,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4667734ea3",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Một nhóm hacker thu thập được tên tài khoản và mặt khẩu đăng nhập dịch vụ Internet banking của 100000 khách hàng. Tuy nhiên để đăng nhập được vào dịch vụ này cần thêm một mật khẩu OTP gồm có 6 chữ số nên nhóm hacker trên đã xây dựng một kịch bản lấn công bằng cách nhập ngẫu nhiên mã OTP này. Giả thiết rằng mỗi tài khoản nhóm trên chỉ thực hiện thử việc đăng nhập một lần hỏi xác suất nhóm trên truy cập được vào ít nhất một tài khoản lợi",
   "options": [
@@ -9176,7 +9176,7 @@ const QUESTIONS = [
  },
  {
   "id": "x87f5094dd7",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các giao thức nào sau đây làm việc trên lớp IP để bảo vệ thông tin IP trên mạng",
   "options": [
@@ -9189,7 +9189,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6e087ba7ef",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Hình thức lấn công từ chối dịch vụ (DOS) gây tác động đến tính chất nào sau đây?.",
   "options": [
@@ -9204,7 +9204,7 @@ const QUESTIONS = [
  },
  {
   "id": "x815520a1f6",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Cho biết đâu không phải là một công cụ dùng để phục vụ cho cuộc tấn công thăm dò",
   "options": [
@@ -9217,7 +9217,7 @@ const QUESTIONS = [
  },
  {
   "id": "xaaf7e184b7",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Nội dung văn bản sau khi được ký có nguy cơ bị thay đổi hay không?",
   "options": [
@@ -9228,7 +9228,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8735b5363a",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Việc Bob thu lại bản tin điều khiển mở của nhà Alice rồi sử dụng bản tin đó để mở cửa đột nhập vào nhà Alice là hình thức tấn công",
   "options": [
@@ -9241,7 +9241,7 @@ const QUESTIONS = [
  },
  {
   "id": "xfa87113f2b",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Lựa chọn phát biểu chính xác về \"SQL Injectione",
   "options": [
@@ -9254,7 +9254,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1bd57d246f",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Đầu là tên viết tắt của AAA",
   "options": [
@@ -9268,7 +9268,7 @@ const QUESTIONS = [
  },
  {
   "id": "x710c39883b",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Đầu là mục tiêu của SYN Flood",
   "options": [
@@ -9281,7 +9281,7 @@ const QUESTIONS = [
  },
  {
   "id": "xca6df1fd5b",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Cho biết đầu là công dụng “Private VLAN”?",
   "options": [
@@ -9295,7 +9295,7 @@ const QUESTIONS = [
  },
  {
   "id": "x564b92283c",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Ứng dụng mạng nào có thể được sử dụng để phân tích và kiểm tra lưu lượng mạng ?",
   "options": [
@@ -9308,7 +9308,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6351358791",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Keberos là dịch vụ ủy thác",
   "options": [
@@ -9321,7 +9321,7 @@ const QUESTIONS = [
  },
  {
   "id": "x702fb9a43f",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "PGP là giao thức để xác thực",
   "options": [
@@ -9334,7 +9334,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7f1682d8a0",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Giao thứ SSL và TSL hoạt động ở tầng nào của mô hình OSI",
   "options": [
@@ -9347,7 +9347,7 @@ const QUESTIONS = [
  },
  {
   "id": "x43a9f92df3",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Chức năng chính của Virus là",
   "options": [
@@ -9360,7 +9360,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6f2af03aa9",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Giao thức SSL dùng để",
   "options": [
@@ -9373,7 +9373,7 @@ const QUESTIONS = [
  },
  {
   "id": "x1f4a7c429b",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các giao thức bảo mật trên Internet như SSL, TLS và SSH hoạt động ở tầng nào trên mô hình OSI",
   "options": [
@@ -9386,7 +9386,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9bca20fc1c",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Kỹ thuật tấn công phổ biến trên Web là",
   "options": [
@@ -9399,7 +9399,7 @@ const QUESTIONS = [
  },
  {
   "id": "x85ca27b179",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các lỗ hổng bảo mật trên hệ thống là do",
   "options": [
@@ -9412,7 +9412,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc7393cccd3",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Cho biết câu nào đúng trong các câu sau",
   "options": [
@@ -9425,7 +9425,7 @@ const QUESTIONS = [
  },
  {
   "id": "x240e83bc88",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Loại Firewall nào sau đây cho phép hoạt động ở lớp phiên ( session) của mô hình OSI",
   "options": [
@@ -9438,7 +9438,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe204acf7ce",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Khi thuê một giải pháp VPN, những loại tấn công nào bạn cần phải xét đến ?",
   "options": [
@@ -9451,7 +9451,7 @@ const QUESTIONS = [
  },
  {
   "id": "xab6b9e7a9d",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các phát biểu sau đây phát biểu là là đúng nhất",
   "options": [
@@ -9464,7 +9464,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe2326ad359",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Bảo mật thư điện tử là nhằm đảm bảo",
   "options": [
@@ -9477,7 +9477,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe5e748d5e4",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Chữ ký điện tử là",
   "options": [
@@ -9489,7 +9489,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6da9ae247e",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các bước mã hóa của chứ ký điện tử",
   "options": [
@@ -9502,7 +9502,7 @@ const QUESTIONS = [
  },
  {
   "id": "x918c45d4f0",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Thuật tóan thực hiện trong cơ chế bảo mật IP (IP Sec) ở Window sử dụng là",
   "options": [
@@ -9515,7 +9515,7 @@ const QUESTIONS = [
  },
  {
   "id": "x15ac7f1ca1",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Hai giao thức sử dụng trong IPSec (IPSec Protocol) gồm",
   "options": [
@@ -9528,7 +9528,7 @@ const QUESTIONS = [
  },
  {
   "id": "xcc43a1b435",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các điểm khác nhau cơ bản giữa dịch vụ X.509 và Kerberos là",
   "options": [
@@ -9541,7 +9541,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd76f9a9f13",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các chức năng cơ bản của kỹ thuật tấn công Sniffer",
   "options": [
@@ -9554,7 +9554,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe8b0707e33",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Các bước tấn công của Web Server theo trình tự sau :",
   "options": [
@@ -9567,7 +9567,7 @@ const QUESTIONS = [
  },
  {
   "id": "x866d8182c9",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Mã hóa nào sau đây là một tiêu chuẩn dùng để phát triển cho việc tạo ra thông điệp an toàn?",
   "options": [
@@ -9580,7 +9580,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe864fc82ef",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Nếu kẻ tấn công lấy trộm một tệp mật khẩu có chứa các mật khẩu mã hóa một chiều, Kẻ tấn công sẽ thực hiện việc tìm kiếm mật khẩu bị mã hóa theo cách thức nào?",
   "options": [
@@ -9593,7 +9593,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7863734e95",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Những gì được sử dụng để tạo ra một chữ ký điện tử?",
   "options": [
@@ -9607,7 +9607,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe3c8573e35",
-  "group": "Bổ sung B: câu 48–95",
+  "group": "Đề cương tổng hợp 4",
   "ref": "bổ sung",
   "q": "Phương thức nào sau đây là tốt nhất mô tả một chữ ký điện tử?",
   "options": [
@@ -9620,7 +9620,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdebece3a41",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Sử dụng nhiêu bit với  DES để có hiệu quả",
   "options": [
@@ -9633,7 +9633,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb03e2b1de5",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các yếu tố ảnh hưởng đến quá trình mã hóa",
   "options": [
@@ -9646,7 +9646,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8df5b5d9eb",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Đối với Firewall lọc gói, hình thức tấn công nào sau đây được thực hiện",
   "options": [
@@ -9659,7 +9659,7 @@ const QUESTIONS = [
  },
  {
   "id": "x53f4513296",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "DES là viết tắt của từ nào",
   "options": [
@@ -9672,7 +9672,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9bd4512332",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các phát biểu sau đây, phát biểu nào  tốt nhất mô tả một hacker mũ trắng",
   "options": [
@@ -9685,7 +9685,7 @@ const QUESTIONS = [
  },
  {
   "id": "x23f6dbeaa0",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Khi một hacker cố gắng tấn công một máy chủ qua Internet nó được gọi là loại tấn công?",
   "options": [
@@ -9698,7 +9698,7 @@ const QUESTIONS = [
  },
  {
   "id": "x88e0f842e8",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Lý do tốt nhất để thực hiện một chính sách bảo mật là gì?",
   "options": [
@@ -9711,7 +9711,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6cb13b3535",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "FTP sử dụng cổng gì ?",
   "options": [
@@ -9724,7 +9724,7 @@ const QUESTIONS = [
  },
  {
   "id": "x544a66e443",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Yêu cầu để đảm bảo sử dụng mã hóa đối xứng là",
   "options": [
@@ -9737,7 +9737,7 @@ const QUESTIONS = [
  },
  {
   "id": "x21b4755f4e",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các giao thức đường hầm nào sau đây chỉ làm việc trên các mạng IP?",
   "options": [
@@ -9750,7 +9750,7 @@ const QUESTIONS = [
  },
  {
   "id": "x22fd21fed1",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Một đường truyền thông giữa thiết bị quản lý và các thiết bị được quản lý được gọi là......., nghĩa rằng tất cả các luồng truyền thông trong một mạng được phân tách ra khỏi mạng chung",
   "options": [
@@ -9764,7 +9764,7 @@ const QUESTIONS = [
  },
  {
   "id": "x502ee8c1dc",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Trong DAC, mô hình nào dung cấu trúc đồ thị tĩnh và đồ thị động",
   "options": [
@@ -9777,7 +9777,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6e428d5f35",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Chiến lược nào giúp ngăn chặn tấn công:",
   "options": [
@@ -9790,7 +9790,7 @@ const QUESTIONS = [
  },
  {
   "id": "x14c8c9c9ba",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Phần mềm ngăn chặn hành vi:",
   "options": [
@@ -9803,7 +9803,7 @@ const QUESTIONS = [
  },
  {
   "id": "xed4ac6f264",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Đâu là không phải là mô tả cho hỗ trợ cài đặt kỹ thuật trong bảo mật đăng nhập?",
   "options": [
@@ -9817,7 +9817,7 @@ const QUESTIONS = [
  },
  {
   "id": "x586df02bb6",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Mục đích của một máy chủ RADIUS là:",
   "options": [
@@ -9830,7 +9830,7 @@ const QUESTIONS = [
  },
  {
   "id": "x65ee1f8979",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Thuật toán thực hiện trong quá trình xác thực (authentication) của giao thức IPSec ở Window sử dụng là",
   "options": [
@@ -9843,7 +9843,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3d983c3f68",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Câu lệnh nào sẽ hiển thị một danh sách tất cả các người dùng AAA địa phương bị thoát ra?",
   "options": [
@@ -9857,7 +9857,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc246108306",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Cơ chế bảo mật SSL hoạt động trên tầng",
   "options": [
@@ -9870,7 +9870,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5b49b38e67",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Kỹ thuật nào được sử dụng để bảo đảm thông tin liên lạc qua một mạng mà không được bảo mật?",
   "options": [
@@ -9884,7 +9884,7 @@ const QUESTIONS = [
  },
  {
   "id": "x9f134742e7",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Để ngăn tấn công DoS, một quản trị mạng chặn nguồn IP với tường lửa, nhưng tấn công vẫn tiếp diễn. Điều gì có khả năng xảy ra nhất",
   "options": [
@@ -9897,7 +9897,7 @@ const QUESTIONS = [
  },
  {
   "id": "x240a30303b",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Đâu là thành phần của bộ 3 C-I-A?",
   "options": [
@@ -9910,7 +9910,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa743ad28c4",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Cổng nào được HTTPS sử dụng?",
   "options": [
@@ -9923,7 +9923,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc3b93861ea",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Có thể tồn tại 2 chuỗi ký tự đi qua hàm băm MD5 cho ra cùng một kết quả hay không?",
   "options": [
@@ -9934,7 +9934,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa3b921f64a",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "X.800 là một",
   "options": [
@@ -9947,7 +9947,7 @@ const QUESTIONS = [
  },
  {
   "id": "xdc4ff4c282",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Chữ ký điện tử là",
   "options": [
@@ -9960,7 +9960,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc0caac03be",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Audit (kiểm tra, kiểm toán) dùng trong an toàn CSDL nhằm:",
   "options": [
@@ -9973,7 +9973,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc945d043ad",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Kích thước khối được sử dụng trong DES là?",
   "options": [
@@ -9986,7 +9986,7 @@ const QUESTIONS = [
  },
  {
   "id": "x460674401c",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Một trong hai cách tiếp cận tấn công mã đối xứng",
   "options": [
@@ -9999,7 +9999,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb94ad43cf6",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các loại mục tiêu của chiến tranh thông tin",
   "options": [
@@ -10012,7 +10012,7 @@ const QUESTIONS = [
  },
  {
   "id": "x369c51768d",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các phát biểu sau đây phát biểu là là đúng nhất về Firewall",
   "options": [
@@ -10025,7 +10025,7 @@ const QUESTIONS = [
  },
  {
   "id": "xab850361d1",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Phòng chống tấn công Tấn công từ chối dịch vụ phân bố (DDOS)",
   "options": [
@@ -10038,7 +10038,7 @@ const QUESTIONS = [
  },
  {
   "id": "x8dda53abcc",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "RSA là giải thuật",
   "options": [
@@ -10051,7 +10051,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb2a46168bd",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Chính sách bảo mật là",
   "options": [
@@ -10064,7 +10064,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb01734d464",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các bước kiểm tra của chứ ký điện tử",
   "options": [
@@ -10077,7 +10077,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3708cf7f71",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Những gì được dùng để kiểm tra một chữ ký điện tử?",
   "options": [
@@ -10090,7 +10090,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb397c2781b",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Một IP flood theo các host phát tán trực tiếp đến một Web server là một ví dụ của loại tấn công gì ?",
   "options": [
@@ -10103,7 +10103,7 @@ const QUESTIONS = [
  },
  {
   "id": "xcd705e3fc4",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Đâu là định nghĩa đúng nhất cho tính toàn vẹn của lá chắn bảo vệ",
   "options": [
@@ -10117,7 +10117,7 @@ const QUESTIONS = [
  },
  {
   "id": "x6b73fdd9d5",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Trojan Horse là gì?",
   "options": [
@@ -10130,7 +10130,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe447a27fdd",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Khoá riêng có đặc điểm",
   "options": [
@@ -10143,7 +10143,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe63c9a90d5",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các giao thức được để bảo mật thư điện tử là",
   "options": [
@@ -10156,7 +10156,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3cec30f5e3",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Mã khóa công khai",
   "options": [
@@ -10169,7 +10169,7 @@ const QUESTIONS = [
  },
  {
   "id": "xa99ecd6154",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "DAC trong DBMS có mấy mức",
   "options": [
@@ -10182,7 +10182,7 @@ const QUESTIONS = [
  },
  {
   "id": "xccf4918ea4",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Điều gì có khả năng xảy ra nhất ?",
   "options": [
@@ -10195,7 +10195,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe64e0f6e85",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Phương pháp thông tin truy cập từ xa nào được xem như kết nối điển hình đến Internet mọi lúc,nó làm",
   "options": [
@@ -10208,7 +10208,7 @@ const QUESTIONS = [
  },
  {
   "id": "x401baeedf9",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Các chuẩn giao thức mạng không dây nào sau đây phân phối nội dung Wireless Markup Language",
   "options": [
@@ -10221,7 +10221,7 @@ const QUESTIONS = [
  },
  {
   "id": "x130899c684",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Đặc tính nào của hệ thống bảo mật ngăn chặn vấn đề Replay",
   "options": [
@@ -10235,7 +10235,7 @@ const QUESTIONS = [
  },
  {
   "id": "x312ca3c7fc",
-  "group": "Bổ sung B: câu 96–143",
+  "group": "Đề cương tổng hợp 5",
   "ref": "bổ sung",
   "q": "Lấy nội dung bản tin hoặc theo dõi luồng truyền tin là loại tấn công nào:",
   "options": [
@@ -10248,7 +10248,7 @@ const QUESTIONS = [
  },
  {
   "id": "x51cbdbbd52",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security aging time # với chế đô Inactivity",
   "options": [
@@ -10259,7 +10259,7 @@ const QUESTIONS = [
  },
  {
   "id": "xbf79d690b3",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh: switchport port-security maximum",
   "options": [
@@ -10271,7 +10271,7 @@ const QUESTIONS = [
  },
  {
   "id": "x11382d1278",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Shutdown có phải là một chế độ trong switchport port-security violation không?",
   "options": [
@@ -10283,7 +10283,7 @@ const QUESTIONS = [
  },
  {
   "id": "xee1cb8e39d",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Kiểu tấn công nào có mục tiêu nhằm tìm ra thông tin cấu trúc mạng, các cổng và dịch vụ, hệ điều hành mạng, các lỗ hổng bảo mật có thể có trên mạng?",
   "options": [
@@ -10296,7 +10296,7 @@ const QUESTIONS = [
  },
  {
   "id": "xca7619e0b5",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security aging time # với chế đô Absolute",
   "options": [
@@ -10308,7 +10308,7 @@ const QUESTIONS = [
  },
  {
   "id": "x629eb81cc3",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security mac-address sticky",
   "options": [
@@ -10320,7 +10320,7 @@ const QUESTIONS = [
  },
  {
   "id": "xb80db208ad",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh: spanning-tree portfast bpduguard default có tác dụng:",
   "options": [
@@ -10332,7 +10332,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf4bd87bcef",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "ARP Spoofing là kiểu tấn công mà",
   "options": [
@@ -10344,7 +10344,7 @@ const QUESTIONS = [
  },
  {
   "id": "x648fc2dd48",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Loại chương trình nào dưới đây nhân bản bằng cách tự chèn (copy) vào chương trình khác?",
   "options": [
@@ -10357,7 +10357,7 @@ const QUESTIONS = [
  },
  {
   "id": "xd63073a7e9",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Portfast trong spanning-tree portfast {default} có nghĩa là:",
   "options": [
@@ -10370,7 +10370,7 @@ const QUESTIONS = [
  },
  {
   "id": "x658b09e2f6",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "no edp enable",
   "options": [
@@ -10382,7 +10382,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5f73ba0301",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security maximum",
   "options": [
@@ -10395,7 +10395,7 @@ const QUESTIONS = [
  },
  {
   "id": "x5eb3719095",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Loại chương trình nào dưới đây là một chương trình độc lập, gây tác hại cho các chương trình khác và không cần sự can thiệp của người dùng hay chương trình khác để nhân bản?",
   "options": [
@@ -10408,7 +10408,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf5336788da",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security",
   "options": [
@@ -10421,7 +10421,7 @@ const QUESTIONS = [
  },
  {
   "id": "x7bed60ee7f",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh switchport mode access|trunk có tác dụng để:",
   "options": [
@@ -10434,7 +10434,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe277e5d599",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Gratuitous ARP",
   "options": [
@@ -10446,7 +10446,7 @@ const QUESTIONS = [
  },
  {
   "id": "xcc756333a8",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Tấn công DoS sẽ gây gián đoạn kết nối và gây mất tài nguyên thời gian và tiền bạc. Đúng hay sai?",
   "options": [
@@ -10459,7 +10459,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4a8636a9fa",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Trong thuật ngữ authentication, authorization and accounting (AAA) thì authorization liên quan đến:",
   "options": [
@@ -10472,7 +10472,7 @@ const QUESTIONS = [
  },
  {
   "id": "x486df585fa",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh: switchport port-security mac-address là chế độ cấu hình nào:",
   "options": [
@@ -10485,7 +10485,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc0b2be3b5b",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "show switchport port-security hoạt động với chế độ nào:",
   "options": [
@@ -10498,7 +10498,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe08e48f1ef",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "ip arp inspection validate",
   "options": [
@@ -10510,7 +10510,7 @@ const QUESTIONS = [
  },
  {
   "id": "x3748290428",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Cisco Discovery Protocol (CDP)",
   "options": [
@@ -10524,7 +10524,7 @@ const QUESTIONS = [
  },
  {
   "id": "xde8feb1b9f",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security violation có mấy chế độ",
   "options": [
@@ -10537,7 +10537,7 @@ const QUESTIONS = [
  },
  {
   "id": "xf39d6ea9c1",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "DHCP Spoofing",
   "options": [
@@ -10549,7 +10549,7 @@ const QUESTIONS = [
  },
  {
   "id": "x79d2675a25",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh switchport nonegotiatate dùng để",
   "options": [
@@ -10562,7 +10562,7 @@ const QUESTIONS = [
  },
  {
   "id": "x76c997fe24",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh service password-encryption dùng để:",
   "options": [
@@ -10575,7 +10575,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2a19242f8b",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Defense-in-depth",
   "options": [
@@ -10589,7 +10589,7 @@ const QUESTIONS = [
  },
  {
   "id": "x16eddca519",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "interface range",
   "options": [
@@ -10602,7 +10602,7 @@ const QUESTIONS = [
  },
  {
   "id": "x2a00eb8753",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "ip dhcp snooping",
   "options": [
@@ -10616,7 +10616,7 @@ const QUESTIONS = [
  },
  {
   "id": "xc894b2764f",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Các công cụ ứng dụng như nslookup và whois được sử dụng trong kiểu tấn công nào?",
   "options": [
@@ -10629,7 +10629,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4f8ae4d6cc",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "ip dhcp snooping vlan #",
   "options": [
@@ -10642,7 +10642,7 @@ const QUESTIONS = [
  },
  {
   "id": "x107a090e2c",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security aging type",
   "options": [
@@ -10655,7 +10655,7 @@ const QUESTIONS = [
  },
  {
   "id": "x02f534cbc2",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "switchport port-security mac-address sticky",
   "options": [
@@ -10668,7 +10668,7 @@ const QUESTIONS = [
  },
  {
   "id": "xe7abf442bf",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Câu lệnh security password min-length có ý nghĩa:",
   "options": [
@@ -10682,7 +10682,7 @@ const QUESTIONS = [
  },
  {
   "id": "x4bf3c57800",
-  "group": "Thiết bị Cisco: câu 1–35",
+  "group": "Cấu hình bảo mật thiết bị Cisco",
   "ref": "bổ sung",
   "q": "Bpduguard trong spanning-tree bpduguard enable có nghĩa là:",
   "options": [
