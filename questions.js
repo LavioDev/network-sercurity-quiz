@@ -6654,5 +6654,4043 @@ const QUESTIONS = [
    "SpamAssassin"
   ],
   "answer": 1
+ },
+ {
+  "id": "x37efc08f7c",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "WAF tập trung bảo vệ chủ yếu đối tượng nào?",
+  "options": [
+   "Hệ thống VoIP nội bộ",
+   "Ứng dụng web",
+   "Kết nối MPLS",
+   "Mạng WAN tốc độ cao"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xb6b9432e38",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Các thành phần chính của TLS Record Protocol gồm:",
+  "options": [
+   "Handshake, Heartbeat, Session",
+   "Nén, Mã hóa, VPN",
+   "DNS, TCP, IP",
+   "Fragmentation, Compression, Encryption, MAC"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x739079c8b2",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Một mục đích của IDS là:",
+  "options": [
+   "Nén dữ liệu mạng",
+   "Đảm bảo tính toàn vẹn dữ liệu",
+   "Tìm kiếm dấu hiệu xâm nhập bất thường",
+   "Tăng tốc độ truyền tải"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x7db7dcef6b",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Sự khác biệt cơ bản giữa ISAKMP tunnel và IPSec tunnel là gì?",
+  "options": [
+   "ISAKMP tunnel bảo vệ dữ liệu thực, còn IPSec tunnel bảo vệ gói IKE",
+   "ISAKMP tunnel dùng cho thương lượng, IPSec tunnel dùng để truyền dữ liệu thực",
+   "ISAKMP tunnel mã hóa payload, IPSec tunnel chỉ mã hóa header",
+   "Cả hai đều chỉ hoạt động trong LAN nội bộ"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xf6a19cb3fb",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Chức năng nào của mật mã học giúp bảo đảm dữ liệu không bị thay đổi trong quá trình truyền tải?",
+  "options": [
+   "Bảo mật (Confidentiality)",
+   "Chống chối bỏ (Non-repudiation)",
+   "Xác thực (Authentication)",
+   "Toàn vẹn dữ liệu (Integrity)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x9b94db6f01",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Ví dụ về XSS thường được hacker dùng để đánh cắp cái gì?",
+  "options": [
+   "Hình ảnh",
+   "File PDF",
+   "Session cookie",
+   "CSS template"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x4836a5dc0d",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Đội ngũ làm việc từ xa cần truy cập an toàn kèm MFA, nên chọn firewall gì?",
+  "options": [
+   "Chỉ proxy HTTP",
+   "Packet Filtering + NAT",
+   "NGFW hỗ trợ SSL VPN/IPsec + MFA",
+   "WAF + Telnet"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xfb9ac9c0a1",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Điểm nổi bật của NGFW so với firewall truyền thống là gì?",
+  "options": [
+   "Chỉ cho phép TCP",
+   "Không cần rule/ACL",
+   "App-ID, User-ID và DPI để nhận diện ứng dụng/người dùng",
+   "Hỗ trợ Telnet mặc định"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x46b2af8c5c",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "SHA-3 khác SHA-2 ở điểm nào?",
+  "options": [
+   "Không dùng cho chữ ký số",
+   "Dựa trên nguyên lý thiết kế mới, kháng các tấn công hiện đại",
+   "Không có tính xác định",
+   "Có độ dài băm ngắn hơn"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x2497420c9d",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "RC4 từng được sử dụng trong WEP, WPA và TLS cũ, nhưng hiện nay không còn an toàn do:",
+  "options": [
+   "Nhiều lỗ hổng bảo mật trong thiết kế và keystream, dễ bị tấn công",
+   "Không tạo được keystream dài",
+   "Tốc độ quá chậm",
+   "Khóa bí mật khó trao đổi"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x72e76e8daf",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Thành phần chính của Kerberos là:",
+  "options": [
+   "Tất cả các đáp án khác",
+   "Authentication Server (AS)",
+   "Ticket Granting Server (TGS)",
+   "Client và Service"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xf7a2dcb246",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "ChaCha20-Poly1305 trong TLS được dùng để:",
+  "options": [
+   "Nén dữ liệu",
+   "Sinh khóa",
+   "Thay thế chứng chỉ",
+   "Mã hóa và xác thực hiệu quả trên thiết bị di động"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x3eb366d0bc",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Trong lớp Xác thực (Authentication) của IPSec, phương thức Pre-Shared Key (PSK) có nhược điểm chính nào?",
+  "options": [
+   "Chỉ dùng trong mạng LAN nội bộ",
+   "Không hoạt động với IKEv2",
+   "Tốc độ chậm hơn RSA",
+   "Khó quản lý khi có nhiều người dùng và rủi ro nếu khóa bị lộ"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x82044d9584",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Một xu hướng mới trong tấn công mạng là?",
+  "options": [
+   "Tấn công bằng phần cứng",
+   "Tấn công bằng phần mềm diệt virus",
+   "Tấn công bằng mạng LAN",
+   "Tấn công bằng AI"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x54fe5ff96c",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Lucky 13 attack nhắm vào:",
+  "options": [
+   "AES-GCM",
+   "RSA",
+   "HMAC-SHA1",
+   "CBC padding trong TLS"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xe5e28a11a4",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Tấn công DDoS nhằm mục đích gì?",
+  "options": [
+   "Tăng tốc độ mạng",
+   "Làm gián đoạn dịch vụ",
+   "Truy cập trái phép dữ liệu",
+   "Mã hóa dữ liệu"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x1243836772",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Mã độc có thể được phát hiện bằng?",
+  "options": [
+   "Tất cả các đáp án khác",
+   "Phần mềm antivirus",
+   "Phân tích hành vi",
+   "Hệ thống IDS"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xef704d0a37",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Hacker mũ đen là ai?",
+  "options": [
+   "Người phát triển phần mềm",
+   "Người quản trị mạng",
+   "Người tấn công hệ thống trái phép",
+   "Người kiểm tra bảo mật"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x7d34d06090",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Zone segmentation giúp ngăn chặn điều gì?",
+  "options": [
+   "NAT loop",
+   "Lateral movement (di chuyển ngang trong mạng)",
+   "Telnet truy cập trái phép",
+   "Cập nhật firmware firewall"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x8c80ac1fe0",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Một người thường xuyên sử dụng Wi-Fi công cộng ở quán café thì lợi ích lớn nhất khi dùng VPN thương mại là gì?",
+  "options": [
+   "Cho phép cấu hình router tự động",
+   "Tăng tốc độ mạng LAN trong công ty",
+   "Bảo vệ quyền riêng tư, ngăn chặn nghe lén dữ liệu",
+   "Giảm chi phí bản quyền phần mềm"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xdb41750c93",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "NAC ngăn chặn được:",
+  "options": [
+   "Lỗi phần cứng",
+   "Tấn công từ chối dịch vụ",
+   "Thiết bị trái phép kết nối vào mạng",
+   "Phát tán virus qua email"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe4917a5fe2",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Rules (ưu tiên từ trên xuống dưới):1. Allow TCP từ 10.0.0.0/24 → 172.16.1.1 port 4432. Deny TCP từ 10.0.0.50 → 172.16.1.1 port 443 3. Allow ICMP từ any → 172.16.1.1Firewall sẽ xử lí sao với gói tin sau: Source 10.0.0.5, Destination 172.16.1.1, Protocol TCP, Port: 443.",
+  "options": [
+   "Deny do sai protocol",
+   "Allow do match rule 1",
+   "Allow do match rule 3",
+   "Allow do match rule 2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x0f522e67c9",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "OSSEC là giải pháp nào?",
+  "options": [
+   "NIDS thương mại",
+   "HIDS mã nguồn mở",
+   "Tường lửa ứng dụng web",
+   "Firewall"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x4bd7abe014",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "WPA dùng cơ chế mã hóa:",
+  "options": [
+   "AES",
+   "TKIP",
+   "DES",
+   "RSA"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x29a3d79fa3",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Điểm không đúng khi nói về WAF là gì?",
+  "options": [
+   "Thường đặt trước web/app public",
+   "Có thể chạy dạng reverse proxy",
+   "Cần tinh chỉnh rule theo ứng dụng",
+   "Thay thế hoàn toàn NGFW ở lớp mạng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x9bc5533d91",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Tấn công mạng có thể gây ra hậu quả nào sau đây?",
+  "options": [
+   "Thiệt hại tài chính",
+   "Ảnh hưởng uy tín tổ chức",
+   "Tất cả các đáp án khác",
+   "Mất dữ liệu"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xaa6b79cb43",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Phishing email thường giả mạo ai để lừa người dùng?",
+  "options": [
+   "Các tổ chức, dịch vụ uy tín (ngân hàng, công ty lớn…)",
+   "Người thân trong gia đình",
+   "Nhà cung cấp Internet địa phương bất kỳ",
+   "Người bán hàng online nhỏ lẻ"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x70eb76bad3",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Các thuật toán RC4, Salsa20 và ChaCha20 thuộc loại mã hóa đối xứng nào?",
+  "options": [
+   "Mã hóa khối",
+   "RC4 thuộc mã hóa dòng, Salsa20 và Chacha20 thuộc mã hóa khối",
+   "Chỉ RC4 thuộc mã hóa dòng",
+   "Mã hóa dòng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xd87d82b306",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Mục tiêu của IKE Phase 1 trong quá trình thiết lập IPSec là gì?",
+  "options": [
+   "Truyền dữ liệu thực tế giữa hai bên",
+   "Thiết lập kênh bảo mật ban đầu ISAKMP tunnel",
+   "Gán địa chỉ IP cho client",
+   "Chia sẻ file cấu hình VPN"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xca587d7912",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Một lợi ích của NAC là:",
+  "options": [
+   "Đảm bảo chỉ thiết bị hợp lệ được truy cập",
+   "Tăng tốc CPU máy chủ",
+   "Giảm chi phí điện năng",
+   "Bảo trì hệ thống"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xdf4aad6969",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Khi nào phù hợp hơn để dùng IDS thay vì IPS?",
+  "options": [
+   "Khi cần chặn lưu lượng inline",
+   "Khi cần mã hóa dữ liệu",
+   "Khi hệ thống yêu cầu quan sát thụ động, tránh ảnh hưởng hiệu năng",
+   "Khi thay thế hoàn toàn firewall"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x5561c95e3f",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Nhược điểm thường gặp của Proxy/Application firewall là gì?",
+  "options": [
+   "Không hỗ trợ ghi log",
+   "Tăng độ trễ, cần cấu hình theo từng ứng dụng, tốn tài nguyên",
+   "Không hỗ trợ HTTP",
+   "Không hỗ trợ DNS"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x284fa31c8b",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "TLS Record Protocol làm việc trực tiếp với:",
+  "options": [
+   "IP",
+   "TCP",
+   "DNS",
+   "HTTP"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x91ab7ce5a9",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Mô hình Site-to-Site VPN của một công ty bao gồm một trụ sở chính và ba chi nhánh con. Số VPN tunnel tối đa có thể là bao nhiêu?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "Không xác định được"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x0fcaf43a00",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Aggressive Mode trong IKE Phase 1 có ưu điểm nào?",
+  "options": [
+   "Không yêu cầu xác thực",
+   "Hỗ trợ PFS mặc định",
+   "Bảo mật cao hơn Main Mode",
+   "Nhanh hơn, chỉ cần 3 message để thiết lập"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xbec70be224",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Host-based IDS (HIDS) giám sát cái gì?",
+  "options": [
+   "Lưu lượng mạng toàn hệ thống",
+   "Tường lửa bên ngoài",
+   "Các kết nối WAN",
+   "Hoạt động trên một máy chủ hoặc thiết bị riêng lẻ"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x6d943ae1da",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "Rule/ACL trong firewall dùng để:",
+  "options": [
+   "Quyết định cho phép hoặc chặn lưu lượng",
+   "Lưu trữ nhật ký hệ thống",
+   "Mã hóa dữ liệu trước khi truyền",
+   "Định tuyến gói tin"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xf6f4200a3c",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "IDS/IPS đóng vai trò gì trong kiến trúc an ninh mạng?",
+  "options": [
+   "Lớp bảo vệ bổ sung",
+   "Thay thế hệ thống giám sát",
+   "Thay thế tường lửa hoàn toàn",
+   "Cải thiện tốc độ mạng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x53a5bed62d",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "DNSSEC giúp phòng chống loại tấn công nào?",
+  "options": [
+   "Brute-force",
+   "SQL Injection",
+   "DDoS Attack",
+   "DNS Spoofing / Cache Poisoning"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xd2c150e083",
+  "group": "Kiểm tra lần 2: câu 1–40",
+  "ref": "bổ sung",
+  "q": "DTLS 1.3 tương thích về cơ bản với:",
+  "options": [
+   "TLS 1.0",
+   "SSL 3.0",
+   "TLS 1.3",
+   "TLS 2.0"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe3150b496f",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các bước kiểm tra của chứ ký điện tử",
+  "options": [
+   "Gồm các bước B1.Dùng public key của người gửi (khóa này được thông báo đến mọi người) để giải mã chữ ký số của message,B2.Dùng giải thuật (MD5 hoặc SHA) băm message đính kèm, So sánh kết quả thu được ở bước 1 và 2. B3.Nếu trùng nhau, ta kết luận message này không bị thay đổi trong quá trình truyền và message này là của người gửi.",
+   "Chỉ có bước 1 và 2",
+   "Gồm các bước     1.Dùng public key của người gửi (khóa này được thông báo đến   mọi người) để giải mã chữ ký số của message,     2.Dùng giải thuật (MD5 hoặc SHA) băm message đính kèm, So sánh   kết quả thu được ở bước 1 và 2.     3.Nén dữ liệu rồi gởi đi",
+   "Không có bước nào ở trên là đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x962bc365b4",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "X800 là một",
+  "options": [
+   "Dịch vụ an toàn",
+   "Cơ chế an toàn",
+   "Là một tiêu chuẩn",
+   "Một dịch vụ không đáp ứng yêu cầu không thể từ chối (non-reputation)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xf5d6259e03",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Lớp (layer) nào dưới đây không thuộc SSH",
+  "options": [
+   "Data Link",
+   "Connection",
+   "User Authentication",
+   "Transport",
+   "Đáp án khác"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x56b066f114",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các máy chủ Web, Mail thường được đặt trong vùng nào dưới đây",
+  "options": [
+   "Demilitarized Zones (DMZ)",
+   "Single-Homed Bastion Host System",
+   "Dual-Homed Bastion Host System",
+   "Screened Subnets",
+   "PGP"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xd38ef2b9c4",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Tường lửa loại Packet Filter được đặt ở lớp nào",
+  "options": [
+   "Transport",
+   "Physical",
+   "Data Link",
+   "Network",
+   "Application"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xa8358f5625",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Thông tin đi kèm theo dữ liệu nhằm mục đích xác nhận người chủ của dữ liệu đó gọi là?",
+  "options": [
+   "Digital Signature",
+   "Secure mail",
+   "Biometric",
+   "Digital Certificate",
+   "Đáp án khác"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x67274c50a8",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Bộ đệm một lần",
+  "options": [
+   "Khóa chỉ xài 1 lần",
+   "Có thể không an toàn do phân phối",
+   "Sinh khóa ngẫu nhiên",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x2512a87976",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Cơ cấu bảo mật nào sau đây được sử dụng với chuẩn không dây WAP?",
+  "options": [
+   "WTLS",
+   "SSL",
+   "HTTPS",
+   "Mã hóa WEP"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x27bddd9e9d",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Phương pháp điều khiển truy cập có hiệu quả và an toàn nhất đối với mạng không dây là",
+  "options": [
+   "Mã hóa WEP 40 bit",
+   "VPN",
+   "Nhận dạng bảo mật mạng",
+   "Mã hóa WEP 128 bit"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xfc1de0194e",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Bộ lọc địa chỉ MAC được định nghĩa như",
+  "options": [
+   "Tường lửa cá nhân",
+   "Ngăn chặn truy cập từ một địa chỉ MAC nhất định",
+   "Được phép truy cập đến một địa chỉ MAC nhất định",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x79c72f0871",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Cơ cấu bảo mật mạng không dây nào sau đây là ít an toàn nhất?",
+  "options": [
+   "VPN",
+   "Mã hóa WEP 40 bit",
+   "Bảo mật định danh mạng",
+   "Mã hóa WEP 128 bit"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x1032763203",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Mức mã hóa WEP nào nên được thiết lập trên một mạng 802.11b?",
+  "options": [
+   "128 bit",
+   "40 bit",
+   "28 bit",
+   "16 bit"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x6bd0762adc",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Bạn là người quản trị mạng cho một công ty. Công ty bạn có sử dụng 3 NetID khác nhau, trên đó có triển khai dịch vụ Routing and Remote Access, muốn xác định được đường đi của một NetID này sang NetID khác bạn làm cách nào?",
+  "options": [
+   "Xem thông tin trong Shortest Path First (SPF)",
+   "Xem thông tin trong Internet Protocol (IP) routing table",
+   "Xem thông tin trong Link State Database (LSDB)",
+   "Xem thông tin trong OSPF routing table"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xc69751c27a",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Bạn là người quản trị mạng cho một công ty, công ty bạn muốn triển khai 2 NetID khác nhau cho hai phòng ban, bạn làm thế nào để trên mạng không bị trùng IP và 2 NetID này ít traffic nhất.",
+  "options": [
+   "Sử dụng IP tĩnh trên mỗi nhánh mạng",
+   "Cài đặt và cấu hình DHCP Server trên mỗi nhánh mạng",
+   "Một nhánh mạng dựng DHCP Server nhánh còn lại sử dụng IP tĩnh",
+   "Cấu hình DHCP relay Agent cho hai nhánh mạng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xca502164ba",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Khi xây dựng hệ thống mail cho doanh nghiệp mà công ty không thuê host mail, và không mua domain thì:",
+  "options": [
+   "Không thể xây dựng hệ thống mail như vậy được",
+   "Xây dựng được hệ thống mail như vậy",
+   "Tùy thuộc vào hệ thống mạng công ty",
+   "Câu A và C đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x5f97b392d1",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Điểm khác biệt cơ bản giữa mail online và mail offline là:",
+  "options": [
+   "Mail online nhanh hơn mail offline",
+   "Mail online chậm hơn mail offline",
+   "Mail offline phòng chống spam và virus tốt hơn mail online",
+   "Mail online không thuê host của nhà cung cấp dịch vụ"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x91f4932e9f",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Trên DHCP server bạn cấp phát một dãy địa chỉ IP thuộc class C từ 192.168.12.25/24 đến 192.168.12.254. Công ty bạn muốn triển khai thêm một máy file server, và bạn muốn máy file server này sử dụng địa chỉ IP tĩnh. Bạn cần cấu hình trên máy file server thế nào để các máy khác trong mạng nội bộ cũng như mạng ngoài có thể truy cập được máy file server này?",
+  "options": [
+   "Trên máy File Server nhập địa chỉ IP là 192.168.12.25, subnet mask là 255.255.255.0, và default gateway là 192.168.12.22",
+   "Trên máy File Server nhập địa chỉ IP là 192.168.12.22, subnet mask là 255.255.0.0, và default gateway là 192.168.12.20",
+   "Trên máy File Server nhập địa chỉ IP là 192.168.12.23, subnet mask là 255.255.255.0, và default gateway là      192.168.12.24",
+   "Trên máy File Server nhập địa chỉ IP là 192.168.12.24, subnet mask là 255.255.0.0, và default gateway là 192.168.12.20"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x0fc9a22a2a",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Phát biểu nào sau đây đúng nhất về mail online:",
+  "options": [
+   "Không thuê host của nhà cung cấp dịch vụ",
+   "Phải thuê host của nhà cung cấp dịch vụ",
+   "Spam,virus email nhiều",
+   "Không câu nào đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xa67c60b495",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Khi công ty mua 1 domain name (tên miền) có dạng: tencongty.com thì địa chỉ email có dạng:",
+  "options": [
+   "tennhanvien@tencongty.com.vn",
+   "tennhanvien@tencongty.net",
+   "tennhanvien@tencongty.com",
+   "Tất cả đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x3939a6bab8",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Công ty bạn có 2 văn phòng sử dụng 2 NetID khác nhau, bạn sử dụng máy tính xách tay sử dụng hệ điều hành Windows XP, bạn thường di chuyển qua lại giữa hai văn phòng này, bạn cấu hình địa chỉ IP trên máy tính xách tay như thế nào để mỗi lần qua lại giữa hai trụ sở này mà không cần phải cấu hình lại địa chỉ IP?",
+  "options": [
+   "Cấu hình địa chỉ IP tĩnh trên máy tính xách tay",
+   "Cấu hình DHCP address reservations trên máy tính xách tay",
+   "Sử dụng Automatic Private IP Addressing (APIPA) trên máy tính xách tay",
+   "Cấu hình Alternate Configuration trên máy tính xách tay"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x20a5a9d845",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Là người quản trị mạng cho một công ty, công ty bạn có 1 chi nhánh ở cách xa trụ sở chính và kết nối với trụ sở chính qua mạng internet. Trên hệ thống mạng của chi nhánh, bạn cài đặt và cấu hình DNS server. Bạn cần cấu hình DNS như thế nào để DNS server tại trụ sở chính có thể phân giải tên cho DNS server tại chi nhánh và việc kết nối giữa hai nơi ít traffic nhất.",
+  "options": [
+   "Cấu hình DNS server tại chi nhánh là một slave server của DNS server tại trụ sở chính",
+   "Cấu hình DNS server tại chi nhánh là primary zone của DNS server tại trụ sở chính",
+   "Cấu hình DNS server tại chi nhánh là một caching-only server",
+   "Cấu hình DNS server tại tại trụ sở chính một secondary zone và delegation đến chi nhánh"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x733110bd08",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Giao thức thường được sử dụng với mạng riêng ảo (VPN)",
+  "options": [
+   "IPSec",
+   "SSH",
+   "SSL/TLS",
+   "Kerberos",
+   "PGP"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x2211aec1f9",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Phương pháp tấn công DoS có các gói tin gửi từ attacker có các thông số rất khó hiểu để chia ra các phần (fragment) là?",
+  "options": [
+   "Smurf",
+   "ARP spoofing",
+   "Ping of death",
+   "Teardrop",
+   "SYN attack"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x578fd8c433",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các kỹ thuật nào không phải là cơ bản của virus máy tính?",
+  "options": [
+   "Đa hình",
+   "Lây nhiễm",
+   "Thường trú",
+   "Mã hóa"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x591ad16dac",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Giao thức dùng để xác thực trên các mạng không an toàn là?",
+  "options": [
+   "SSL",
+   "PGP",
+   "S/MIME",
+   "SSH",
+   "Keberos"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: Kerberos."
+ },
+ {
+  "id": "x2b17e4dba8",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Việc sử dụng đội quân zombie tấn công trên mạng là hình thức?",
+  "options": [
+   "DDoS",
+   "Dos",
+   "Repudiation",
+   "Instruction",
+   "Buffer Overlow"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x012b7fb182",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Máy chủ cấp vé trong giao thức Kerberos là?",
+  "options": [
+   "TSS",
+   "AS",
+   "SS",
+   "TGS"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x037e67736b",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Loại nào sau đây được xem như là một tường lửa lai?",
+  "options": [
+   "Dynamic packet filter",
+   "Packet filter",
+   "Circuit gateway",
+   "Application gateway",
+   "Packet Filter và Circuit Gateway"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xd2776fc4d2",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Hình thức nào sau đây không phải là hình thức tấn công DoS?",
+  "options": [
+   "Teardrop",
+   "SYN attack",
+   "Smurf",
+   "ARP spoofing",
+   "Ping of death"
+  ],
+  "answer": 4,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: Ping of death là một kiểu DoS, nên đây không thể là đáp án."
+ },
+ {
+  "id": "xe914525eba",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Kỹ thuật sử dụng các gói tin giả mạo chiếm đoạt kết nối giữa máy tính nạn nhân với máy đích?",
+  "options": [
+   "TCP Hijacking",
+   "Eavesdropping",
+   "SYN Flooding",
+   "Message replays",
+   "Đáp án khác"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: TCP session hijacking."
+ },
+ {
+  "id": "xa9a8f4fa66",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các quy tắc (rule) của firewall được xác định bởi?",
+  "options": [
+   "Tên rule",
+   "Hành động",
+   "Giao thức",
+   "Điều kiện",
+   "Tất cả đều đúng"
+  ],
+  "answer": 4
+ },
+ {
+  "id": "xd05acf34fd",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Tường lửa (firewall) không có tác dụng với?",
+  "options": [
+   "Social Engineering",
+   "Bảo vệ các lớp bên trong",
+   "Cấm hoặc cho phép gói tin",
+   "Kiểm soát luồng dữ liệu đi qua",
+   "Virus"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x9110410041",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các phương pháp chứng thực được sử dụng phổ biến hiện nay:",
+  "options": [
+   "Password",
+   "Fingerprint",
+   "E-Token",
+   "Tất cả các phương pháp trên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xfff1ce17f8",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Bạn cần cấm việc dò quét từ mạng khác theo giao thức ICMP. Bạn phải set lệnh deny ICMP với tham số nào?",
+  "options": [
+   "Type = 3, Code = 1",
+   "Type = 3, Code = 6",
+   "Type = 3, Code = 7",
+   "Type = 3, Code = 0"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x41f03a2c48",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các thuật tóan nào sau đây là thuật toán mã hóa đối xứng",
+  "options": [
+   "Triple –DES, RC4, RC5, Blowfish",
+   "Triple –DES, RC4, RC5, IDEA",
+   "RC4, RC5, IDEA, Blowfish",
+   "IDEA, Blowfish, AES, Elliptic Cure"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x008123d9e9",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các phát biểu sau đây phát biểu nào đúng",
+  "options": [
+   "Hầu hết các thuật tóan mã hóa đối xứng đều dựa trên cấu trúc thuật tóan Feistel",
+   "Tấn công thông điệp thì thời gian giải mã tỷ lệ với kích thước khóa",
+   "Hầu hết các thuật tóan mã hóa khối đều đối xứng",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x3a21f5c914",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Hoạt động của virus có 4 giai đoạn",
+  "options": [
+   "Nằm im, lây nhiễm, tàn phá và tự hủy",
+   "Lây nhiễm, tấn công, hủy diệt và tự hủy",
+   "Nằm im, lây nhiễm, khởi sự và tàn phá",
+   "Lây nhiễm, khởi sự, tàn phát, kích họat lại"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x25a9fbf528",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các dạng sau đây, dạng nào là của virus",
+  "options": [
+   "sealth, cư trú bộ nhớ, macro, đa hình, file",
+   "stealth, cư trú bộ nhớ, macro, lưỡng tính, file",
+   "virus ký sinh, file, boot secctor, stealth, cư trú bộ nhớ, macro",
+   "virus ký sinh, cư trú bộ nhớ, boot secctor, Stealth, đa hình, macro"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x8959cfc5cf",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Virus Macro chỉ có khả năng tấn công vào các file",
+  "options": [
+   "MS.Excel, MS Word, MS.Outlook Mail",
+   "MS.Excel, MS Word, MS.Power Point",
+   "MS.Excel, MS Word,Yahoo Mail",
+   "Tất cả các loại file"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xbbdc704ea9",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Các giao thức được dùng để bảo mật thư điện tử là",
+  "options": [
+   "GPG, S/MINE",
+   "SHA-1, S/MINE",
+   "CAST-128 / IDEA/3DES",
+   "Keboros, X.509"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xc59928ad85",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Việc xác thực người dùng khi đăng cập vào hệ thống Window XP, 2000 hoặc 2003 sử dụng giải thuật",
+  "options": [
+   "RSA",
+   "MD5",
+   "SHA",
+   "Keboros"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xbdaa7326c5",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Để thực hiện tấn công bằng Trojan, kẻ tấn công chỉ cần",
+  "options": [
+   "Tạo 1 file chạy (*.exe, *.com) vận hành trên máy nạn nhân là đủ",
+   "Cho máy nạn nhân lây nhiễm một loại virus bất kỳ nào đó.",
+   "Thực hiện đồng thời 2 file, một file vận hành trên máy nạn nhân, file còn lại họat động điều khiển trên máy kẻ tấn công.",
+   "Không có điều nào đúng."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xf211a4c42f",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Giao thức bảo mật IPSec họat động ở tầng",
+  "options": [
+   "Chỉ ở tầng transport ở mô hình OSI",
+   "Từ tầng 4 tới tầng 7 ở mô hình OSI",
+   "Network Layer ở mô hình OSI",
+   "Tất cả đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x357b100bf4",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Dịch vụ Active Directory thực hiện các chức năng sau",
+  "options": [
+   "Tổ chức và xây dựng các domain; xác thực và cấp quyền cho các đối tượng",
+   "Duy các hoạt động của các dịch vụ bảo mật cho Window Server và xác thực, cấp quyền cho các đối tượng",
+   "Chỉ thực hiện việc xác thực và cấp các quyền cho users và groups",
+   "Quản lý tài nguyên và người dùng; xác thực và cấp các quyền cho users và groups; giám sát họat động của các user"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xa1bc014457",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Giai đoạn đầu của hacking là gì?",
+  "options": [
+   "Duy trì truy cập",
+   "Gaining truy cập",
+   "Trinh sát",
+   "Dò tìm (Scanning)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x708ed7daf8",
+  "group": "Bổ sung A: câu 1–46",
+  "ref": "bổ sung",
+  "q": "Công cụ nào sau đây đúng là một công cụ để thực hiện footprinting không bị phát hiện?",
+  "options": [
+   "Whois search",
+   "Traceroute",
+   "Ping sweep",
+   "Host scanning"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x0bd268ed1d",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Bước tiếp theo sẽ được thực hiện sau khi footprinting là gì?",
+  "options": [
+   "Scanning",
+   "Enumeration",
+   "System hacking",
+   "Active information gathering"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x60ea05b3fa",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Footprinting là gì?",
+  "options": [
+   "đo dấu vết của một hacker có đạo đức",
+   "tích luỹ dữ liệu bằng cách thu thập thông tin về một mục tiêu",
+   "quét một mạng lưới mục tiêu để phát hiện hệ điều hành các loại",
+   "sơ đồ bố trí vật lý của một mạng của mục tiêu"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x15b5072f92",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Trojan Horse là gì?",
+  "options": [
+   "Một chương trình độc hại mà lấy cắp tên người dùng và mật khẩu của bạn",
+   "Gây hại như mã giả mạo hoặc thay thế mã hợp pháp",
+   "Một người sử dụng trái phép những người thu truy cập vào cơ sở dữ liệu người dùng của bạn và cho biết thêm mình như một người sử dụng",
+   "Một máy chủ đó là phải hy sinh cho tất cả các hacking nỗ lực để đăng nhập và giám sát các hoạt động hacking"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x00f523e63e",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "John muốn cài đặt một ứng dụng mới vào máy chủ của Windows 2000.  Ông muốn đảm bảo rằng các ứng dụng bất kỳ ông sử dụng chưa được cài Trojan.  Ông có thể làm gì để giúp đảm bảo điều này?",
+  "options": [
+   "So sánh chữ ký MD5 của tập tin với một trong những công bố trên các phương tiện truyền thông phân tán",
+   "Xin các ứng dụng thông qua SSL",
+   "So sánh chữ ký virus của file với một trong những công bố trên các phương tiện truyền thông",
+   "Cài đặt các ứng dụng từ đĩa CD-ROM"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x6ee47911e5",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Khi thực hiện triển khai HIDS khó khăn gặp là",
+  "options": [
+   "Chi phí lắp đặt cao, khó bảo quản và duy trì",
+   "Giới hạn tầm nhìn mạng, phải xử lí với nhiều hệ điều hành khác trên mạng.",
+   "Thường xuyên phải cập nhật bảng vá lỗi",
+   "Thường xuyên cài đặt lại phải khi hệ thống mạng thay đổi hệ điều hành"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x4e6ab5c9d3",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Timestamp trong message",
+  "options": [
+   "Dùng để ghi nhận số lần trao đổi",
+   "Dùng để xác định thời gian hết hạn",
+   "Dùng để cho phép giao dịch",
+   "Tất cả đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x622d14d246",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Tích của 2 phép thế :",
+  "options": [
+   "Tương đương với 2 phép hoán vị",
+   "Cho ta 1 phép thế phức tạp hơn",
+   "Thường dung trong mã hiện đại",
+   "Là một phép thế"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xdcba893390",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Mã khóa công khai",
+  "options": [
+   "Dùng 1 khóa để mã hóa và 1 khóa để giải mã",
+   "Có thể dung khóa public để mã hóa",
+   "Cả 2 đều đúng",
+   "Cả 2 đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x322378c404",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Trong các thư mục tấn công RSA được lưu ý, không có :",
+  "options": [
+   "Tấn công tính toán thời gian",
+   "Tấn công toán học",
+   "Tấn công bản rõ",
+   "Tấn công brute force"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x6594219f7f",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Chỉ phát biểu sai. Mã đường cong elip",
+  "options": [
+   "Ít tốn vùng nhớ do xử lý ít hơn RSA",
+   "Dùng khóa công cộng và khóa riêng để tính toán khóa phiên",
+   "Các tính toán là tương đương",
+   "Độ an toàn ít hơn RSA"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x669c97992d",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "X=Ek(Y). Bản mã là",
+  "options": [
+   "Y",
+   "D",
+   "K",
+   "X"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xe290585c45",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Phát biểu nào là sai? Hàm hash",
+  "options": [
+   "Thường dung với lý do là thời gian mã hóa",
+   "Kết quả phụ thuộc mẫu tin",
+   "Thường dung để tạo chữ ký điện tử",
+   "Kích thước kết quả có độ dài phụ thuộc vào mẫu tin"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x5a6b95f8dc",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Trong giải thuật SHA 512, 80 từ :",
+  "options": [
+   "Được tạo ra mặc định",
+   "Được tạo ra từ toàn bộ messenger",
+   "Được tạo a từ một phần của messenger",
+   "Tất cả đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xdbfcf52002",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Trong mô hình ma trận truy cập ,\"namesalary\"....",
+  "options": [
+   "Time-Dependent",
+   "Date-Dependent",
+   "Context-Dependent",
+   "History-Dependent"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xc6fe98a2e7",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Chứng nhận chứa :",
+  "options": [
+   "Chữ ký",
+   "Thông tin thuật toán tạo mã khoá",
+   "Thuật toán tạo chữ ký",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xdc13fa0577",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Thám mã khi không biết khoá",
+  "options": [
+   "Bài toán dễ",
+   "Bài toán khó",
+   "Tất cả đều sai vì phụ thuộc vào khoá",
+   "Tất cả đều sai vì phụ thuộc vào giải thuật"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xefaf17d3d9",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Mã Ceaser của party là",
+  "options": [
+   "Sduwb",
+   "Tduwb",
+   "Teuwb",
+   "Tất cả đều có thể phụ thuộc vào"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xc17e8d5be1",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Phát biểu sai? Kerberos",
+  "options": [
+   "Đáp ứng yêu cầu không chối cãi",
+   "Có thể bị tấn công",
+   "Có thể bị tấn công Password",
+   "Tất cả đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x621bacfbfb",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "DAC trong DBMS có mấy mức",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x4a71efc65d",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Mã cổ điển là mã :",
+  "options": [
+   "Mã đối xứng",
+   "Mã thay thế",
+   "Mã có hai khoá là khoá",
+   "Hoán vị"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x9d74915d18",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Nên cài mức truy cập mặc định là mức nào sau đây?",
+  "options": [
+   "Full access",
+   "No access",
+   "Read access",
+   "Write access"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xc87bb08921",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Quyền truy cập nào cho phép ta lưu giữ một tập tin?",
+  "options": [
+   "Đọc",
+   "Sao chép",
+   "Hiệu chỉnh",
+   "Ghi"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xed6e4c320b",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Quyền truy cập nào cho phép ta hiệu chỉnh thuộc tính của một tập tin?",
+  "options": [
+   "Hiệu chỉnh (Modify)",
+   "Sao chép (Copy)",
+   "Thay đổi (Change)",
+   "Biên tập ( Edit)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x3ad46da14c",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Chính sách tài khoản nào nên được thiết lập để ngăn chặn các cuộc tấn công ác ý vào tài khoản của user?",
+  "options": [
+   "Hạn chế thời gian",
+   "Ngày hết hạn tài khoản",
+   "Giới hạn số lần logon",
+   "Disable tài khoản không dùng đến"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xbf79532786",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Chiều dài tối thiểu của mật khẩu cần phải là :",
+  "options": [
+   "12 đến 15 ký tự",
+   "3 đến 5 ký tự",
+   "8 kí tự",
+   "1 đến 3 kí tự"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xccbfe7eae4",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các loại khoá mật mã nào sau đây dễ bị crack nhất ?",
+  "options": [
+   "128 bit",
+   "40 bit",
+   "256 bit",
+   "56 bit"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xc72cd33a28",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Cách nào sau đây là tốt nhất để chống lại điểm yếu bảo mật trong phần mềm HĐH ?",
+  "options": [
+   "Cài đặt bản service pack mới nhất",
+   "Cài đặt lại HĐH thông dụng",
+   "Sao lưu hệ thống thường xuyên",
+   "Shut down hệ thống khi không sử dụng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x348516dd47",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các mật khẩu nào sau đây là khó phá nhất đối với một hacker ?",
+  "options": [
+   "password83",
+   "reception",
+   "!$aLtNb83",
+   "LaT3r"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x2c89fc84d0",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các tập tin nào sau đây có khả năng chứa virus nhất ?",
+  "options": [
+   "database.dat",
+   "bigpic.jpeg",
+   "note.txt",
+   "picture.gif.exe"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x64ec13ade3",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Loại mã nguồn độc hại nào có thể được cài đặt song không gây tác hại cho đến khi một hoạt động nào đó được kích hoạt ?",
+  "options": [
+   "Sâu",
+   "Trojan Horse",
+   "Logic bomb",
+   "Stealth virus"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x14b8536715",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Trong suốt quá trình kiểm định một bản ghi hệ thống máy chủ, các mục nào sau đây có thể được xem như là một khả năng đe dọa bảo mật ?",
+  "options": [
+   "Năm lần nổ lực login thất bại trên tài khoản \"jsmith\"",
+   "Hai lần login thành công với tài khoản Administrator",
+   "Năm trăm ngàn công việc in được gởi đến một máy in",
+   "Ba tập tin mới được lưu trong tài khoản thư mục bởi người sử dụng là \"finance\""
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x5a82c13f58",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Phương pháp thông tin truy cập từ xa nào được xem như kết nối điển hình đến Internet mọi lúc,nó làm gia tăng rủi ro bảo mật do luôn mở đối với mọi cuộc tấn công ?",
+  "options": [
+   "Cable modem & DSL",
+   "Dial-up",
+   "Wireless",
+   "SSH"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x475cbe67e9",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Tính năng bảo mật nào có thể được sử dụng đối với một máy trạm quay số truy cập từ xa sử dụng một username và mật khẩu ?",
+  "options": [
+   "Mã hóa số điện thoại",
+   "Kiểm tra chuỗi modem",
+   "Hiển thị gọi",
+   "Call back"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x7752402597",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Tiện ích nào sau đây là một phương thức bảo mật truy cập từ xa tốt hơn telnet ?",
+  "options": [
+   "SSL",
+   "SSH",
+   "IPSec",
+   "VPN"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x26cf049863",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các giao thức xác thực nào sau đây là được sử dụng trong các mạng không dây ?",
+  "options": [
+   "802.1X",
+   "802.11a",
+   "802.11b",
+   "803.1"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: 802.1X."
+ },
+ {
+  "id": "x5eff1daa72",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "LAC ( L2TP Access Control) và LNS ( L2TP Network Server) là các thành phần của giao  thức đường hầm nào ?",
+  "options": [
+   "IPSec",
+   "PPP",
+   "PPTP",
+   "L2TP"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xb103ee77ce",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Giao thức được sử dụng rộng rãi nhất để truy cập kiểu quay số đến một máy chủ từ xa là",
+  "options": [
+   "SLIP",
+   "PPP",
+   "Tất cả đều sai",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x1aa6c6fe8b",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các thiết bị nào sau đây có thể sử dụng được trên mạng không dây ?",
+  "options": [
+   "Máy vi tính để bàn",
+   "Máy tính xách tay",
+   "PDA",
+   "Tất cả thiết bị trên"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x807d218127",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Thiết bị nào được sử dụng để cho phép các máy trạm không dây truy cập vào một mạng LAN rộng ?",
+  "options": [
+   "802.11b",
+   "Tường lửa",
+   "Điểm truy cập không dây",
+   "VPN"
+  ],
+  "answer": 3,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: Access Point."
+ },
+ {
+  "id": "x882fc5fdfc",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các chuẩn giao thức mạng không dây nào sau đây phân phối nội dung Wireless Markup Language (WML) đến các ứng dụng Web trên các thiết bị cầm tay (PDA)?",
+  "options": [
+   "WAP",
+   "WEP",
+   "802.11g",
+   "SSL"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x4ab31314ba",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Các chuẩn giao thức mạng không dây IEEE nào sau đây là phổ biến nhất ?",
+  "options": [
+   "802.11b",
+   "802.11a",
+   "802.11g",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x989ad876e7",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Thiết bị nào sử dụng bộ lọc gói và các quy tắc truy cập để kiểm soát truy cập đến các mạng riêng từ các mạng công cộng , như là Internet ?",
+  "options": [
+   "Điểm truy cập không dây",
+   "Router",
+   "Tường lửa",
+   "Switch"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xda0fd9f2ec",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Thiết bị nào cho phép ta kết nối đến một mạng LAN của công ty qua Internet thông qua một kênh được mã hóa an toàn ?",
+  "options": [
+   "VPN",
+   "WEP",
+   "Modem",
+   "Telnet"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xb4d648b740",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Cần phải làm gì để bảo vệ dữ liệu trên một máy tính xách tay nếu nó bị lấy cắp ?",
+  "options": [
+   "Khóa đĩa mềm",
+   "Enable khi login và tạo mật khẩu trên HĐH",
+   "Lưu trữ đều đặn trên CD-ROM",
+   "Mã hóa dữ liệu"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x8db580e319",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Mục đích của giao thức TLS là ?",
+  "options": [
+   "Mã hóa",
+   "Giải mã"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xd6b1ce4c16",
+  "group": "Bổ sung A: câu 47–92",
+  "ref": "bổ sung",
+  "q": "Việc Trudy sử dụng một mạng lưới máy tính (botnet) để gửi các truy vấn HTTP vào một máy chủ web là hình thức tấn công?",
+  "options": [
+   "Từ chối dịch vụ phân tán (DDOS)",
+   "Từ chối dịch vụ"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x8ec28e21eb",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Vius có thể viết lại chính nó, gia tăng việc khó nhận diện, thay đổi hành vi và sự xuất hiện",
+  "options": [
+   "Sai",
+   "Đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xa0655b94bf",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Cơ chế nào không chỉ rõ việc sử dụng cho giao thức trên tầng nào hoặc dịch vụ an ninh cụ thể",
+  "options": [
+   "Cơ chế an toàn thông dụng",
+   "Cơ chế an toàn chuyên dụng",
+   "Cả hai cơ chế"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x5cf29fd329",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "\"Sửa đổi thông tin, thay đổi tình trạng hoặc hoạt động của hệ thống\" liên quan đến:",
+  "options": [
+   "Hiểm họa cố ý",
+   "Hiểm họa thụ động",
+   "Hiểm họa chủ động",
+   "Hiểm họa vô tình"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x8c505915e7",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Thuật ngữ \"accounting\" trong AAA liên quan đến:",
+  "options": [
+   "Trong AAA không có \"accounting\"",
+   "Hành động nào mà người dùng (là người truy cập hợp pháp) được thực hiện",
+   "Người nào được quyền truy cập vào network",
+   "Ghi lại những tác vụ, công việc mà người dùng (truy cập hợp pháp) thực hiện trên mạng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xca5db83aed",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Polymorphic virus là loại virus:",
+  "options": [
+   "Có thể viết lại chính nó",
+   "Tất cả đều sai.",
+   "Là một chương trình độc lập",
+   "Thay đổi cách nhiễm"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x4129c70403",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Demilitarized zone (DMZ) là thuật ngữ liên quan đến:",
+  "options": [
+   "Vùng network (network area) mà chỉ có người dùng bên trong mạng (so với firewall: inside firewall) được truy cập",
+   "Vùng network (network area) mà người dùng không được làm gì",
+   "Vùng network (network area) mà người dùng bên ngoài mạng (so với firewall: outside firewall) được truy cập",
+   "Vùng network (network area) chỉ có quản trị viên được truy cập"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x7bf3f32550",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Gói tin Gratuitous ARP",
+  "options": [
+   "Là gói tin ARP Request gửi bởi client",
+   "Là gói tin ARP Reply gửi bởi client"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x8ccd607b5c",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Thuật ngữ AAA bao gồm:",
+  "options": [
+   "authentication, authorization, và access",
+   "authentication, attack, and access",
+   "admin, authorization, and accounting",
+   "Tất cả đều sai"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x893ec4dac6",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Thuật ngữ \"threat actor\" liên quan đến:",
+  "options": [
+   "Chỉ phần mềm được cài đặt bất hợp pháp vào mạng.",
+   "Chỉ người có quyền truy cập vào mạng để ngăn chặt các truy cập bất hợp pháp.",
+   "Chỉ phần mềm trong mạng bị chỉnh sửa bất hợp pháp.",
+   "Chỉ người có quyền truy cập bất hợp pháp vào mạng bằng cách chỉnh sửa hoặc lợi dụng lỗ hổng bảo mật."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x8113228bd2",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "ARP Spoofing là kiểu tấn công mà trong đó:",
+  "options": [
+   "Người tấn công sửa địa chỉ MAC (trong gói tin) tất cả các máy thành địa chỉ MAC máy của mình để bảng cập nhật ARP bị lỗi",
+   "Người tấn công sửa địa chỉ MAC (trong gói tin) máy của mình để khớp với địa chỉ MAC của máy muốn tấn công để gói tin chuyển cho máy nạn nhân được chuyển về máy của mình",
+   "Người tấn công xóa bảng ARP của thiết bị quản lý."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xac0fed5e5d",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Chương trình nào có các gia đoạn như virus và có khả năng copy tới hệ thống từ xa và kích hoạt bản copy",
+  "options": [
+   "Worm",
+   "Zombie",
+   "Trojan"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: Worm."
+ },
+ {
+  "id": "xfbd988a024",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Tự hủy\" là một trong các giai đoạn của virus",
+  "options": [
+   "Đúng",
+   "Sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x404ae92065",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Kiểu chương trình nào sau đây có khả năng tự nhân bản không cần can thiệp của người sử dụng hay chương trình khác",
+  "options": [
+   "Virus",
+   "Zombie",
+   "Trojan",
+   "Worm"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x7368e6992c",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Các công cụ ứng dụng như Trust exploitation và Man-in-the-middle được sử dụng trong kiểu tấn công nào?",
+  "options": [
+   "Denial of service",
+   "Replay attack",
+   "Reconnaissance attacks",
+   "Access attacks"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xa7cd245ec5",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Tính chất Non-repudiation có nghĩa là:",
+  "options": [
+   "Người nhận không thể phủ nhận là mình chưa nhận được thông tin",
+   "Người gửi không phủ nhận được là tôi đã gửi thông tin và Người nhận không thể phủ nhận là mình chưa nhận được thông tin",
+   "Người gửi không phủ nhận được là tôi đã gửi thông tin",
+   "Người nhận không thể phủ nhận là mình chưa nhận được thông tin hoặc Người gửi không phủ nhận được là tôi đã gửi thông tin"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x9d7d1f0371",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Thứ tự một số giai đoạn của Virus là:",
+  "options": [
+   "Nằm im - Lan truyền - Kích hoạt",
+   "Kích hoạt - Nằm im - Lan truyền",
+   "Tất cả đều sai",
+   "Lan truyền - Nằm im - Kích hoạt"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xdd826bfae3",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Giao thức nào dùng riêng cho thiết bị CISO.",
+  "options": [
+   "Không có giao thức nào",
+   "BGP",
+   "LDP",
+   "STP"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: CDP."
+ },
+ {
+  "id": "x81b358cfaa",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Câu lệnh \"interface range\" dùng để:",
+  "options": [
+   "Tất cả đều sai",
+   "Dùng đặt tên cổng là range",
+   "Sử dụng khi cấu hình chung cho một nhóm cổng",
+   "Dùng truy xuất nhóm cổng có tên là range"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x5c99105a42",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Để tìm ra các thông tin chung như cấu trúc mạng, dải địa chỉ sử dụng trong mạng, hệ điều hành mạng, .... ta sử dụng:",
+  "options": [
+   "Man-in-the-middle",
+   "Access attacks",
+   "Denial of service",
+   "Reconnaissance attacks"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x939095ceb3",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Tấn công từ chối dịch vụ:",
+  "options": [
+   "Gây cho các Client không thể kết nối vào server bằng cách sử dụng hết tài nguyên trên server.",
+   "Không gây khó khăn kết nối nhưng xóa dữ liệu trên máy chủ, làm máy khách không truy cập được",
+   "Không gây khó khăn kết nối nhưng khiến yêu cầu của máy khách bị chuyển đến địa chỉ khác.",
+   "Tất cả đều sai."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x1052dca671",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Theo kiến trúc an ninh X800, tính \"XÁC THỰC\" liên quan đến:",
+  "options": [
+   "Tất cả các tính chất trên.",
+   "Dữ liệu trao đổi được xác định là an toàn.",
+   "Quyền của thực thể là xác định.",
+   "Tin tưởng thực thể đang trao đổi thông tin đúng như là thực thể đã tuyên bố."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xc5757274e6",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Theo tài liệu tham khảo, các gia đoạn của Virus bao gồm:",
+  "options": [
+   "Lan truyền, Nằm Im, Thực hiện bộ tải, Kích hoạt",
+   "Lan truyền, Nằm Im, Kích hoạt, Đóng",
+   "Nằm Im, Kích hoạt, Lan Truyền, Đóng",
+   "Nằm im, Lan truyền, Thực hiện bộ tải"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xa2cc644f31",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Nhằm truy cập trái phép vào hệ thống hoặc dữ liệu của người dùng, sử dụng kiểu tấn công:",
+  "options": [
+   "Access attacks",
+   "Replay attack",
+   "Reconnaissance attacks",
+   "Denial of service"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x3980f96cdc",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Mục đích giả mạo, thay đổi nội dung gói tin hay từ chối dịch vụ liên quan đến loại tấn công nào:",
+  "options": [
+   "Bị động",
+   "Chủ động",
+   "Cả hai loại tấn công"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xce9e1df0fc",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Nguyên nhân nào có thể dẫn đến các nguy cơ mất an toàn mạng:",
+  "options": [
+   "Chính sách liên quan đến bảo mật an toàn thông tin.",
+   "Từ phía người sử dụng.",
+   "Tất cả các lựa chọn.",
+   "Bản thân hệ thống thông tin (kiến trúc, tổ chức kỹ thuật, ...)."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe3719846a3",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Kiểu tấn công DHCP Starvation",
+  "options": [
+   "Là kiểu tấn công trong đó DHCP server bị thay đổi giải địa chỉ",
+   "Là kiểu tấn công trong đó có một server DHCP giả được nối vào mạng và cung cấp địa chỉ IP sai cho client",
+   "Là kiểu tấn công tạo ra một DoS đến các clients đang kết nối"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xba3f672728",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Giao thức nào dùng để chứng thực dựa trên mã hóa công khai:",
+  "options": [
+   "Keberos",
+   "Secure Socket Layer (SSL)",
+   "PGB và S/MIME",
+   "X509"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xeaa799aff8",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Firewall được dùng để lọc:",
+  "options": [
+   "Các ứng dụng (Application)",
+   "Tất cả đều đúng",
+   "Các gói tin (packet)",
+   "Các URL"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xbd83fb3252",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Đặc tính nào của hệ thống bảo mật ngăn chặn vấn đề Masquerade:",
+  "options": [
+   "Confidentiality",
+   "Norepudiation",
+   "Security",
+   "Authentication"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x940d8d42ed",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Đặc tính nào ngăn chặn vấn đề Release of Message Content",
+  "options": [
+   "Authentication",
+   "Not at all",
+   "Confidentiality",
+   "Norepudiation"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xad70420037",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "\"Nghe trộm gói tin trên đường truyền\" liên quan đến:",
+  "options": [
+   "Hiểm họa cố ý",
+   "Hiểm họa vô tình",
+   "Hiểm họa chủ động",
+   "Hiểm họa thụ động"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: hiểm họa thụ động."
+ },
+ {
+  "id": "xd15fe5feb8",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Giao thức nào dùng để chứng thực dựa trên mã hóa đối xứng:",
+  "options": [
+   "Secure Socket Layer (SSL)",
+   "PGB và S/MIME",
+   "Keberos",
+   "X509"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x2e03448d37",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Hành động \"Phát lại thông điệp\", liên quan đến:",
+  "options": [
+   "Chỉnh sửa nội dung, và gửi lại thông điệp.",
+   "Tất cả đều sai.",
+   "Gửi lại thông điệp mà không chỉnh sửa nội dung."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x4aea11a678",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Giao thức nào dùng để bảo mật thư điện tử email:",
+  "options": [
+   "Keberos",
+   "Secure Socket Layer (SSL)",
+   "X509",
+   "S/MIME"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xfbe81435e8",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Tất công từ chối dịch vụ sẽ liên quan đến kiểu chương trình:",
+  "options": [
+   "Bomlogic",
+   "Tất cả đều sai",
+   "Trojan",
+   "Zombie"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x51131a25c7",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Thế hệ antivirus First generation liên quan đến:",
+  "options": [
+   "Simple scanners",
+   "Heuristic scanners",
+   "Aitivity traps",
+   "Full-featured protection."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xa0f4247bfc",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Backdoor là:",
+  "options": [
+   "Tất cả các ý đều đúng",
+   "Mục đích dùng để phát triển và kiểm tra chương trình",
+   "Điểm vào chương trình bí mật, cho phép truy cập mà không qua các thủ tục thông thường"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x449901b30c",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Cơ chế nào được cái đặt trong một giao thức của tầng chuyển vận: mã hóa, chữ ký điện tử, quyền truy cập, ...",
+  "options": [
+   "Cơ chế an toàn thông dụng",
+   "Cả hai cơ chế",
+   "Cơ chế an toàn chuyên dụng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xc1a40dc8fd",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Giao thức nào có thể dùng cho cả thiết bị của CISCO và các thiết bị của nhà cung cấp khác.",
+  "options": [
+   "LLDP",
+   "Tất cả đều sai",
+   "CDP"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x3facb94e36",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Giao thức nào dùng phổ biến trong Web và thương mại điện tử:",
+  "options": [
+   "X509",
+   "Secure Socket Layer (SSL)",
+   "Keberos",
+   "PGB và S/MIME"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x9017ba35b0",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Theo kiến trúc an ninh X800, \"TOÀN VẸN DỮ LIỆU\" liên quan đến:",
+  "options": [
+   "Dữ liệu không bị thay đổi quá mức cho phép.",
+   "Dữ liệu không bị khám phá, đọc bởi người không có quyền.",
+   "Tất cả các tính chất trên.",
+   "Nếu dữ liệu có thay đổi như trì hoãn về thời gian, sửa đổi thông tin thì xác thực sẽ cho cách kiểm tra nhận biết có các hiện tượng đó."
+  ],
+  "answer": 1,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: dữ liệu không bị sửa đổi trái phép."
+ },
+ {
+  "id": "x507d364b8b",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Kiểu tấn công DHCP Spoofing",
+  "options": [
+   "Là một kiểu tấn công dịch vụ DDOS",
+   "Là kiểu tấn công tạo ra một DoS đến các clients đang kết nối",
+   "Là kiểu tấn công trong đó có một server DHCP giả được nối vào mạng và cung cấp địa chỉ IP sai cho client"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x9d2e6282f2",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Phát biểu nào sau đây là sai",
+  "options": [
+   "Thông lượng (throughput) qua giao thức TCP tăng nếu Round-trip fime (RTT) tăng.",
+   "Thông lượng (throughput) qua giao thức TCP không bị ảnh hưởng bởi số hiệu cổng.",
+   "Thông lượng (throughput) qua giao thức TCP giảm nếu kích thước cửa sổ (window size) giảm.",
+   "Thông lượng (throughput) qua giao thức TCP giảm nều tỷ lệ lỗi gói tăng."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x442d55f32a",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Hub là thiết bị hoạt động ở tầng nào của mô hình OSI",
+  "options": [
+   "Tầng vận chuyển",
+   "Tầng vật lý",
+   "Tầng liên kết dữ liệu",
+   "Tầng mạng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xd1c4e1dc80",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Để phân giải địa chỉ IP thành địa chỉ MAC, sử dụng giao thức",
+  "options": [
+   "DHCP",
+   "ARP",
+   "RARP",
+   "ICMP"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xb5e119d487",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Chữ ký điện tử (digital signature) sử dụng thuật toán nào sau",
+  "options": [
+   "MD5, SHA RSA",
+   "Không dùng thuật toán nào nêu trên",
+   "RSA,MD5",
+   "RSA,MD5, Kerberos"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xd3876f5abf",
+  "group": "Bổ sung B: câu 1–47",
+  "ref": "bổ sung",
+  "q": "Lựa chọn phát biểu chính xác.",
+  "options": [
+   "Việc nghe lén (eavesdrop) chỉ có thể thực hiện khi có sự tiếp cận về mặt vật lý với đường truyền.",
+   "Việc nghe lén (eavesdrop) có thể thực hiện được kể cả khi kẻ tấn công không ở trong mạng nội bộ.",
+   "Việc nghe lén (eavesdrop) không thể thực hiện được nếu các thiết bị được kết nối thông qua switch.",
+   "Việc nghe lén (eavesdrop )chỉ có thể thực hiện được trên kênh truyền vô tuyến",
+   "Việc nghe lén (eavesdrop) không thể thực hiện được hiểu các thiết bị được kết nối thông qua router",
+   "Việc nghe lén (eavesdrop) không thể thực hiện được trên đường truyền sử dụng cáp quang"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xa6fabb09fc",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các bước mã hóa của chữ ký điện tử",
+  "options": [
+   "Dùng giải thuật băm để thay đổi thông điệp cần truyền đi, sử dụng khóa private key của người gửi để mã hóa message digest thu được ở bước trên, sau đó gặp digital signature vào message ban đầu và nén dữ liệu gởi đi.",
+   "Tất cả đều đúng",
+   "Chỉ sử dụng giải thuật bầm để thay đổi thông điệp cần truyền đi và sử dụng khóa private key của người gửi để mà hóa message digest thu được ở bước trên.",
+   "Dùng giải thuật băm để thay đổi thông điệp cần truyền đi, sử dụng khỏa private key của người gửi để mã hóa message digest thu được ở bước lên, sau đó gộpdigital signature vào message ban đầu"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xb2b6e128e5",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Chế độ cấu hình nào cho phép bộ điều khiển của mạng có dây hoặc không dây chuyển toàn bộ lưu lượng mang nó nhận được lên bộ xử lý (CPU) thay vì chỉ chuyển các khung dữ liệu mà bộ điều khiển mong muốn nhận được",
+  "options": [
+   "Uni-cast made",
+   "Promiscuous mode",
+   "WEM",
+   "Multi-cast mode",
+   "Port forwarding"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x4f76989e12",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Đâu không phải là nguyên nhân khiến hệ thống camera an ninh (CCTV) bị xem trộm",
+  "options": [
+   "Để lộ mật khẩu và người cùng để truy cập vào hệ thống.",
+   "Chưa thay đổi mật khẩu của tài khoản mặc định.",
+   "Do hệ thống tồn tại lỗ hổng.",
+   "Do đường dây tín hiệu đã xuống cấp.",
+   "Do mật khải thiết lập quá đơn giản.",
+   "Do đường dây tín hiệuđặt tại nơi dễ tiếp cận được."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x1be945ca24",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Hai cơ chế chính của hệ thống IDS Trigger để phát hiện khi có một kẻ xâm nhập tấn công mạng là:",
+  "options": [
+   "Phát hiện biểu hiện không bình thường, phát hiện sử dụng không đúng",
+   "Phát hiện thay đổi, phát hiện sử dụng bất bình thường",
+   "Phát hiện hiện tượng trùng lập, phát hiện không bình thường",
+   "Tất cả đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x8c7ec4bd6d",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Đâu là giải pháp để chống lại hình thức tấn công nghe lén (Eavesdrop Attack)?",
+  "options": [
+   "Sử dụng kênh truyền thông qua cáp quang.",
+   "Sử dụng chữ ký số đính kèm với dữ liệu khi truyền đi.",
+   "Sử dụng kênh truyền vô tuyến,",
+   "Mã hóa (encrypt) dữ liệu trước khi truyền,",
+   "Truyền dữ liệu trên kênh truyền có tốc độ cao."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x866798920b",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Cho biết thuật toán nào sau đây không được sử dụng để mã hóa (encrypt) dữ liệu trước khi truyền đi trong các giao thức VPN",
+  "options": [
+   "3DES",
+   "AES-128",
+   "DES",
+   "SHA-1",
+   "AES-256",
+   "AES"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xbc0fc50073",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Đầu vào và đầu ra của thuật toán MD5 là dạng ánh xạ nào?",
+  "options": [
+   "1-N",
+   "N-N",
+   "1-1",
+   "N-1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x054c7e9d5d",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Ai là người tham gia vào việc phát triển đầu tiên hệ thống mà hóa khóa công khai",
+  "options": [
+   "Ross Anderson",
+   "Martin Hellman",
+   "Adi Shami",
+   "Bruce Schneler"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x3f93dba412",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Đâu là kiểu tấn công nhắm vào tính sẵn sàng (Availabily) của hệ thống",
+  "options": [
+   "Làm tràn bộ đệm (Buffer overflow)",
+   "Tấn công từ chối dịch vụ (Denial-of Service - Dos)",
+   "Leo thang đặc quyền (Privilege escalation)",
+   "lừa đảo (Phishing)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x1f1bb77617",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Công cụ cơ chế bảo mật cho mạng không dây là",
+  "options": [
+   "TLS",
+   "SSL",
+   "PGP",
+   "WEP"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x868e11fa12",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Dữ liệu sẽ truyền như thế nào trong mô hình OSI",
+  "options": [
+   "Application, Presentation, Network, Transport, DataLink, Session, Physical",
+   "Application, Transport, Network Datalink, Session, Presentation, Physical",
+   "Application, Network, Presentation, Sesstion, Transport, DataLink, Physical",
+   "Application, Presentation, Session Transport, Network, Datalink, Physical",
+   "Application, Presentation, Session. Network, Datalink Transport, Physical"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x7916bc3484",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Ứng dụng nào sau đây có thể sử dụng như một hệ thống phát hiện xâm nhập (Intrusion Detection Systems - IDS)",
+  "options": [
+   "iptables",
+   "snort"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xe295cb6407",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Nếu một chuỗi ký tự \"%3Cscripf%3Ealer||wubble'):%3C/scripf%3E được tìm thấy khi thực hiện phân tích gói tin. Loại hình lẫn công nào có khả năng đang được thực hiện",
+  "options": [
+   "Buffer overflow",
+   "Command Injection",
+   "SQL Injection",
+   "Cross-site scripting (XSS)",
+   "Denial-of-Service (DoS)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x4667734ea3",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Một nhóm hacker thu thập được tên tài khoản và mặt khẩu đăng nhập dịch vụ Internet banking của 100000 khách hàng. Tuy nhiên để đăng nhập được vào dịch vụ này cần thêm một mật khẩu OTP gồm có 6 chữ số nên nhóm hacker trên đã xây dựng một kịch bản lấn công bằng cách nhập ngẫu nhiên mã OTP này. Giả thiết rằng mỗi tài khoản nhóm trên chỉ thực hiện thử việc đăng nhập một lần hỏi xác suất nhóm trên truy cập được vào ít nhất một tài khoản lợi",
+  "options": [
+   "0.000001",
+   "0.904837",
+   "0.095163",
+   "0.184837"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x87f5094dd7",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các giao thức nào sau đây làm việc trên lớp IP để bảo vệ thông tin IP trên mạng",
+  "options": [
+   "IPSec",
+   "SSH",
+   "IPX",
+   "TACACS+."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x6e087ba7ef",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Hình thức lấn công từ chối dịch vụ (DOS) gây tác động đến tính chất nào sau đây?.",
+  "options": [
+   "Tính toàn vẹn (Integrity)",
+   "Tính không từ chối (Nonrepudiation)",
+   "Phân quyền (Authorization)",
+   "Tính chứng thực (Authentication)",
+   "Sự tin cậy (Confidentialfy)",
+   "Sẵn dùng (Avalabllfy)"
+  ],
+  "answer": 5
+ },
+ {
+  "id": "x815520a1f6",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Cho biết đâu không phải là một công cụ dùng để phục vụ cho cuộc tấn công thăm dò",
+  "options": [
+   "ping",
+   "arping",
+   "nmap",
+   "SSLStrip"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xaaf7e184b7",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Nội dung văn bản sau khi được ký có nguy cơ bị thay đổi hay không?",
+  "options": [
+   "Có",
+   "Không"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x8735b5363a",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Việc Bob thu lại bản tin điều khiển mở của nhà Alice rồi sử dụng bản tin đó để mở cửa đột nhập vào nhà Alice là hình thức tấn công",
+  "options": [
+   "Xem trộm thông tin (Release of Message Content)",
+   "Phát lại thông điệp (Reply)",
+   "Thay đổi thông điệp (Modification of Messdge)",
+   "Mạo danh (Masquerade)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xfa87113f2b",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Lựa chọn phát biểu chính xác về \"SQL Injectione",
+  "options": [
+   "Là dạng lần công thay đổi mã của chương trình,",
+   "Là một hình thức tấn công từ chối dịch vụ (DOS)",
+   "Là hình thức tấn công MITM giữa “SQL server” và” Web app Sever”",
+   "Là dạng tấn công để có quyền truy cập trái phép vào cơ sở dữ liệu"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x1bd57d246f",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Đầu là tên viết tắt của AAA",
+  "options": [
+   "Administration, access, accounting",
+   "Authorization, accounting administration",
+   "Accounting, access, administration",
+   "Authentication, authorization, accounting",
+   "Access, accountability, administration"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x710c39883b",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Đầu là mục tiêu của SYN Flood",
+  "options": [
+   "Làm đầy bộ đệm kết nối ở web server.",
+   "Làm đây bộ đệm kết nối ở lớp ứng dụng.",
+   "Làm đầy bộ đệm kết nối cho UDF.",
+   "Làm đầy bộ đệm kết nối ở hệ điều hành."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xca6df1fd5b",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Cho biết đầu là công dụng “Private VLAN”?",
+  "options": [
+   "Cho phép tạo ra một mạng riêng thông qua mạng Intemet",
+   "Cho phép tạo ra một VLAN không kết nối được đến các VLAN khác.",
+   "Cho phép tạo ra một mạng riêng độc lập hoàn toàn với các mạng khác mà chỉ cần sử dụng một bộ chuyển mạch (swich).",
+   "Cho phép tạo ra các VLAN trên bộ định tuyến (router).",
+   "Cho phép tạo ra một mạng với các thiết bị chỉ có thể truy cập được với một số thiết bị quy định trước."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x564b92283c",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Ứng dụng mạng nào có thể được sử dụng để phân tích và kiểm tra lưu lượng mạng ?",
+  "options": [
+   "FTP",
+   "Router",
+   "Sniffer",
+   "IDS"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x6351358791",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Keberos là dịch vụ ủy thác",
+  "options": [
+   "Xác thực X.509",
+   "Xác thực trên Web",
+   "Xác thực trên các máy trạm với nhau",
+   "Xác thực trên Server"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x702fb9a43f",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "PGP là giao thức để xác thực",
+  "options": [
+   "Quyền đăng cập vào hệ thống máy chủ Window",
+   "Bảo mật cho thư điện tử",
+   "Địa chỉ của máy trạm khi kết nối vào Internet",
+   "Thực hiện mã hóa thông điệp theo thuật tóan RSA"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x7f1682d8a0",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Giao thứ SSL và TSL hoạt động ở tầng nào của mô hình OSI",
+  "options": [
+   "Từ tầng Trasport trở lên",
+   "Network",
+   "Transport",
+   "Session"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x43a9f92df3",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Chức năng chính của Virus là",
+  "options": [
+   "Sống ký sinh và lây nhiễm",
+   "Lây nhiễm và sinh sản",
+   "Tự phát triển độc lập và lây nhiễm",
+   "Tất cả đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x6f2af03aa9",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Giao thức SSL dùng để",
+  "options": [
+   "Cung cấp bảo mật cho thư điện tử",
+   "Cung cấp bảo mật cho Web",
+   "Cung cấp bảo mật cho dữ liệu lưu thông trên dịch vụ HTTP",
+   "Cung cấp bảo mật cho xác thực người dùng vào các hệ thống vận hành trên Flatform Window"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x1f4a7c429b",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các giao thức bảo mật trên Internet như SSL, TLS và SSH hoạt động ở tầng nào trên mô hình OSI",
+  "options": [
+   "Tầng Session",
+   "Tầng Network",
+   "Tầng Transport",
+   "Từ tầng Transport trở lên đến tầng 7"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x9bca20fc1c",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Kỹ thuật tấn công phổ biến trên Web là",
+  "options": [
+   "Chiếm hữu phiên làm việc.",
+   "Từ chối dịch vụ (DoS)",
+   "Tràn bộ đệm.",
+   "Chèn câu truy vấn SQL."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x85ca27b179",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các lỗ hổng bảo mật trên hệ thống là do",
+  "options": [
+   "Con người tạo ra",
+   "Bản thân hệ điều hành",
+   "Dịch vụ cung cấp",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xc7393cccd3",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Cho biết câu nào đúng trong các câu sau",
+  "options": [
+   "Hệ thống Firewall thường bao gồm cả phần cứng lẫn phần mềm",
+   "Chức năng chính của Firewall là kiểm sóat luồng thông tin giữa mạng cần bảo vệ và Internet thông qua các chính sách truy nhập đã được thiết lập",
+   "Tất cả Firewall đều có chung thuộc tính là cho phép phân biệt hay đối xử khả năng từ chối hay truy nhập dựa vào địa chỉ nguồn",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x240e83bc88",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Loại Firewall nào sau đây cho phép hoạt động ở lớp phiên ( session) của mô hình OSI",
+  "options": [
+   "Application level firewall",
+   "Packet filtering firewall",
+   "Circuit level firewall",
+   "Stateful multilayer inspection firewall"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe204acf7ce",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Khi thuê một giải pháp VPN, những loại tấn công nào bạn cần phải xét đến ?",
+  "options": [
+   "Network mapping, Internet Viruses.",
+   "Distributed Denial of Service (DDoS) attacks.",
+   "Denial of Service (DoS) attacks, Internet Viruses..",
+   "Data confidentiality, IP Spoofing."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xab6b9e7a9d",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các phát biểu sau đây phát biểu là là đúng nhất",
+  "options": [
+   "Firewall là một vành đai phòng thủ cho máy tính hoặc hệ thống trước những tấn công",
+   "Là một điểm chặn của trong quá trình điều khiển và giám sát.",
+   "Là một phần mềm hoặc phần ứng có khả năng ngăn chặn tấn công từ bên trong và bên ngoài vào hệ thống.",
+   "Là một giải pháp giúp hệ thống phát hiện và ngăn chặn các truy cập trái phép"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xe2326ad359",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Bảo mật thư điện tử là nhằm đảm bảo",
+  "options": [
+   "Tính tin cẩn (confidentiality), Tính xác nhận, Toàn vẹn thông điệp (integrity), Sự thối thác ban đầu (non-repudiation of origin)",
+   "Tính xác nhận,Toàn vẹn thông điệp(integrity), Sự thối thác ban đầu (non-repudiation of origin), tính bền vững",
+   "Sự thối thác ban đầu (non-repudiation of origin), tính bền vững, tính ổn khi gởi và nhận",
+   "Tất cả đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xe5e748d5e4",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Chữ ký điện tử là",
+  "options": [
+   "Đoạn dữ liệu ngắn đính kèm với văn bản gốc để chứng thực tác giả của văn bản và giúp người nhận kiểm tra tính toàn vẹn của nội dung văn bản gốc.",
+   "Là một chuỗi đã được mã hóa theo thuật tóan băm và đính kèm với văn bản gốc trước khi gởi.",
+   "Tất cả cả đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x6da9ae247e",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các bước mã hóa của chứ ký điện tử",
+  "options": [
+   "Dùng giải thuật băm để thay đổi thông điệp cần truyền đi, Sử dụng khóa private key của người gửi để mã hóa message digest thu được ở bước trên, sau đó gộp digital signature vào message ban đầu",
+   "Dùng giải thuật băm để thay đổi thông điệp cần truyền đi, sử dụng khóa private key của người gửi để mã hóa message digest thu được ở bước trên, sau đó gộp digital signature vào message ban đầu và nén dữ liệu gởi đi.",
+   "Chỉ sử dụng  giải thuật băm để thay đổi thông điệp cần truyền đi và sử dụng khóa private key của người gửi để mã hóa message digest thu được ở bước trên.",
+   "Tất cả đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x918c45d4f0",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Thuật tóan thực hiện trong cơ chế bảo mật IP (IP Sec) ở Window sử dụng là",
+  "options": [
+   "Kerberos và DES",
+   "MD5 và SHA1",
+   "DES hoặc 3DES (triple DES).",
+   "Tất cả đều sai"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x15ac7f1ca1",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Hai giao thức sử dụng trong IPSec (IPSec Protocol) gồm",
+  "options": [
+   "IP Authentication Header, TCP/IP",
+   "TCP/IP, IP Encapsulating Security Payload",
+   "IP Authentication Header, IP Encapsulating Security Payload",
+   "Tất cả đều đúng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xcc43a1b435",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các điểm khác nhau cơ bản giữa dịch vụ X.509 và Kerberos là",
+  "options": [
+   "Được sử dụng trong dịch vụ mail",
+   "Xác thực nhiều chiều",
+   "Dựa trên mã hóa đối xứng",
+   "Tất cả đều đúng"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xd76f9a9f13",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các chức năng cơ bản của kỹ thuật tấn công Sniffer",
+  "options": [
+   "Bắt gói tin trên đường truyền, mã hóa vag giải mã dữ liệu",
+   "Tự động chụp các tên người sử dụng (Username) và mật khẩu không được mã hoá, Chuyển đổi dữ liệu trên đường truyền, phân tích những lỗi đang mắc phải trên hệ thống lưu lượng của mạng.",
+   "Bắt gói tin trên đường truyền, phân tích lỗi và giải mã gói tin",
+   "Tất cả đều đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xe8b0707e33",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Các bước tấn công của Web Server theo trình tự sau :",
+  "options": [
+   "Thăm dò, Scan, Duy trì truy cập, Giành quyền truy cập, Xóa vết",
+   "Scan, Thăm dò, Giành quyền truy cập, Duy trì truy cập, Xóa vết",
+   "Thăm dò, Scan, Giành quyền truy cập, Duy trì truy cập, Xóa vết",
+   "Giành quyền truy cập, Duy trì truy cập, Scan, Thăm dò"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x866d8182c9",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Mã hóa nào sau đây là một tiêu chuẩn dùng để phát triển cho việc tạo ra thông điệp an toàn?",
+  "options": [
+   "Secure Hash Algorithm Secure Hash Algorithm",
+   "Digital Signature Standard Digital Signature Standard",
+   "Data Encryption Standard Data Encryption Standard",
+   "Data Signature Standard"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe864fc82ef",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Nếu kẻ tấn công lấy trộm một tệp mật khẩu có chứa các mật khẩu mã hóa một chiều, Kẻ tấn công sẽ thực hiện việc tìm kiếm mật khẩu bị mã hóa theo cách thức nào?",
+  "options": [
+   "Tấn công Denial of Service",
+   "Tấn công Birthday",
+   "Tấn công Man-in-the-middle",
+   "Tấn công thư mục (Dictionary attack)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x7863734e95",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Những gì được sử dụng để tạo ra một chữ ký điện tử?",
+  "options": [
+   "Khóa công khai của người nhận",
+   "Khóa riêng của người gửi",
+   "Khóa bí mật của người nhận",
+   "Khóa công khai của người gửi"
+  ],
+  "answer": 3,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: khóa riêng của người gửi."
+ },
+ {
+  "id": "xe3c8573e35",
+  "group": "Bổ sung B: câu 48–95",
+  "ref": "bổ sung",
+  "q": "Phương thức nào sau đây là tốt nhất mô tả một chữ ký điện tử?",
+  "options": [
+   "Phương pháp mã hóa thông tin bí mật",
+   "Phương thức chuyển chữ ký viết tay vào lên tài liệu điện tử",
+   "Phương pháp để cho những người nhận tin nhắn chứng minh nguồn gốc và sự toàn vẹn của một tin nhắn",
+   "Phương pháp để cung cấp một chữ ký điện tử và mã hóa"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xdebece3a41",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Sử dụng nhiêu bit với  DES để có hiệu quả",
+  "options": [
+   "16",
+   "32",
+   "56",
+   "65"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xb03e2b1de5",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các yếu tố ảnh hưởng đến quá trình mã hóa",
+  "options": [
+   "Thực hiện mã hóa khối, mở rộng số bít xử lý",
+   "Thời gian thực hiện mã hóa và giải mã",
+   "Thuật toán mã hóa, giải mã, và tính an toàn của kênh truyền",
+   "Tất cả đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x8df5b5d9eb",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Đối với Firewall lọc gói, hình thức tấn công nào sau đây được thực hiện",
+  "options": [
+   "Giả địa chỉ IP, tấn công vượt firewall, tấn công đường đi nguồn",
+   "Giả địa chỉ IP, tấn công vượt firewall,tấn công từng mẫu nhỏ",
+   "Giả địa chỉ IP, tấn công đường đi nguồn, tấn công từng mẫu nhỏ",
+   "Giả địa chỉ IP, tấn công giữa, tấn công biên"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x53f4513296",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "DES là viết tắt của từ nào",
+  "options": [
+   "Giả địa chỉ IP, tấn công đường đi nguồn, tấn công từng mẫu nhỏ",
+   "Data encoding standard",
+   "Data encryption signature",
+   "Data encryption standard"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x9bd4512332",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các phát biểu sau đây, phát biểu nào  tốt nhất mô tả một hacker mũ trắng",
+  "options": [
+   "Hacker hiểm độc",
+   "Cựu Hacker mũ đen",
+   "Cựu Hacker mũ xám",
+   "Chuyên gia bảo mật"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x23f6dbeaa0",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Khi một hacker cố gắng tấn công một máy chủ qua Internet nó được gọi là loại tấn công?",
+  "options": [
+   "Đếm",
+   "Dò tìm",
+   "Tấn công hệ thống",
+   "Tổng hợp thông tin đang hữu dụng"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x88e0f842e8",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Lý do tốt nhất để thực hiện một chính sách bảo mật là gì?",
+  "options": [
+   "Giảm bớt vấn đề an ninh.",
+   "Nó làm cho khó hơn việc thi hành bảo mật.",
+   "Hạn chế quyền hạn của nhân viên",
+   "Tăng an ninh."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x6cb13b3535",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "FTP sử dụng cổng gì ?",
+  "options": [
+   "21",
+   "23",
+   "25",
+   "80"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x544a66e443",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Yêu cầu để đảm bảo sử dụng mã hóa đối xứng là",
+  "options": [
+   "Có thuật tóan encryption tốt và có một khóa bí mật được biết bởi người nhận/gởi",
+   "Có thuật tóan encryption tốt, có một khóa bí mật được biết bởi người nhận/gởi và kênh truyền bí mật để phân phát key",
+   "Có một kênh truyền phù hợp và một khóa bí mật được biết bởi người nhận/gởi",
+   "Tất cả đều đúng"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x21b4755f4e",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các giao thức đường hầm nào sau đây chỉ làm việc trên các mạng IP?",
+  "options": [
+   "PPTP",
+   "L2TP",
+   "IPX",
+   "SSH"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x22fd21fed1",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Một đường truyền thông giữa thiết bị quản lý và các thiết bị được quản lý được gọi là......., nghĩa rằng tất cả các luồng truyền thông trong một mạng được phân tách ra khỏi mạng chung",
+  "options": [
+   "in-band",
+   "out of band",
+   "inter-vlan",
+   "private",
+   "intranet"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x502ee8c1dc",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Trong DAC, mô hình nào dung cấu trúc đồ thị tĩnh và đồ thị động",
+  "options": [
+   "Mô hình truy cập CSDL đa mức",
+   "Mô hình Take-grant",
+   "Mô hình ma trận truy cập",
+   "Mô hình Acten (Action. Entity)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x6e428d5f35",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Chiến lược nào giúp ngăn chặn tấn công:",
+  "options": [
+   "Tất cả các chiến lược trên.",
+   "Cài đặt phần mềm Hệ thống bảo vệ xâm nhập máy chủ (HIPS) trên máy chủ bên trong.",
+   "Cài đặt tường lửa hoặc IPS có thể kiểm tra lưu lượng truy cập trong nước để đảm bảo rằng nó tuân thủ giao thức, chặn lưu lượng truy cập, và cũng cảnh báo cho người quản lý.",
+   "Sử dụng ACL trên tường lửa IOS."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x14c8c9c9ba",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Phần mềm ngăn chặn hành vi:",
+  "options": [
+   "Tất cả đều đúng an toàn",
+   "Theo dõi các tham số của hệ thống",
+   "Phát hiện code có hại trước khi chúng thực hiện",
+   "Theo dõi các hành vi trong thời gian thực của hệ thống"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xed4ac6f264",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Đâu là không phải là mô tả cho hỗ trợ cài đặt kỹ thuật trong bảo mật đăng nhập?",
+  "options": [
+   "Đâu là \"critical events\" trong nhật ký?",
+   "Đâu là nhật ký quan trọng nhất?",
+   "Không đáp án nào đúng",
+   "Làm thế nào để đảm bảo tính an toàn của nhật ký đăng nhập cũng như nhật ký thông điệp giao tiếp?",
+   "Làm thế nào để kiểm tra các sự kiện ở nhiều thiết bị từ một trung tâm"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x586df02bb6",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Mục đích của một máy chủ RADIUS là:",
+  "options": [
+   "Xác thực",
+   "Mã hóa",
+   "Thỏa thuận tốc độ kết nối",
+   "Packet Sniffing"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x65ee1f8979",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Thuật toán thực hiện trong quá trình xác thực (authentication) của giao thức IPSec ở Window sử dụng là",
+  "options": [
+   "MD5 và SHA1",
+   "Tất cả đều sai",
+   "DES hoặc 3DES (triple DES).",
+   "Kerberos và DES"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x3d983c3f68",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Câu lệnh nào sẽ hiển thị một danh sách tất cả các người dùng AAA địa phương bị thoát ra?",
+  "options": [
+   "show aaa local lockout",
+   "show aaa sessions",
+   "show aaa user all",
+   "Không có đáp án nào đúng",
+   "show aaa local user lockout"
+  ],
+  "answer": 4
+ },
+ {
+  "id": "xc246108306",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Cơ chế bảo mật SSL hoạt động trên tầng",
+  "options": [
+   "Network, Transport",
+   "Network, Session",
+   "Application, Session",
+   "Tất cả đều sai"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x5b49b38e67",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Kỹ thuật nào được sử dụng để bảo đảm thông tin liên lạc qua một mạng mà không được bảo mật?",
+  "options": [
+   "VPN",
+   "PPP",
+   "Telnet",
+   "SLIP"
+  ],
+  "answer": 2,
+  "note": "Đáp án theo tài liệu, nhưng có vẻ sai. Theo kiến thức chung: SSH hoặc VPN."
+ },
+ {
+  "id": "x9f134742e7",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Để ngăn tấn công DoS, một quản trị mạng chặn nguồn IP với tường lửa, nhưng tấn công vẫn tiếp diễn. Điều gì có khả năng xảy ra nhất",
+  "options": [
+   "Sâu DoS đã lây nhiễm cục bộ hoặc phần mềm Antivirus cần được cài đặt trên máy chủ đích",
+   "Sâu DoS đã lây nhiễm cục bộ",
+   "Không có Sâu DoS đã lây nhiễm cục bộ và phần mềm Antivirus không cần cài đặt trên máy chủ đích",
+   "Phần mềm Antivirus cần được cài đặt trên máy chủ đích"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x240a30303b",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Đâu là thành phần của bộ 3 C-I-A?",
+  "options": [
+   "bảo mật, toàn vẹn, khả dụng",
+   "rối loạn, tác động, đối nghịch",
+   "thống nhất, tích hợp, xác thực",
+   "không đáp án nào đúng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xa743ad28c4",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Cổng nào được HTTPS sử dụng?",
+  "options": [
+   "443",
+   "21",
+   "53",
+   "80"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xc3b93861ea",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Có thể tồn tại 2 chuỗi ký tự đi qua hàm băm MD5 cho ra cùng một kết quả hay không?",
+  "options": [
+   "Có",
+   "Không"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xa3b921f64a",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "X.800 là một",
+  "options": [
+   "Một dịch vụ không đáp ứng yêu cầu không thể từ chối (non-reputation)",
+   "Một tiêu chuẩn",
+   "Dịch vụ an toàn",
+   "Cơ chế an toàn"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xdc4ff4c282",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Chữ ký điện tử là",
+  "options": [
+   "Đoạn dữ liệu ngắn đính kèm với văn bản gốc để chứng thực tác giả của văn bản và giúp người nhận kiểm tra tính toàn vẹn của nội dung văn bản gốc.",
+   "Là hình ảnh của chữ ký trên giấy được số hóa",
+   "Là một chuỗi đã được mã hóa theo thuật toán băm và đính kèm với văn bản gốc trước khi gửi.",
+   "Tất cả đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xc0caac03be",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Audit (kiểm tra, kiểm toán) dùng trong an toàn CSDL nhằm:",
+  "options": [
+   "Tất cả các mục",
+   "Xác thực đó là ai (authetication)?",
+   "Ai đã làm gì?",
+   "Cấp quyền ai có thể làm gì (authorization)?"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xc945d043ad",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Kích thước khối được sử dụng trong DES là?",
+  "options": [
+   "56",
+   "64",
+   "16",
+   "32"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x460674401c",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Một trong hai cách tiếp cận tấn công mã đối xứng",
+  "options": [
+   "Tất cả đều sai",
+   "Tấn công tìm bản rõ",
+   "Tấn công duyệt toàn bộ",
+   "Tấn công tìm khóa"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xb94ad43cf6",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các loại mục tiêu của chiến tranh thông tin",
+  "options": [
+   "ISP, Email server",
+   "Internet Relay Chat (IRC), Domain Name System (DNS)",
+   "Tất cả đều đúng",
+   "Website, E-commerce server"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x369c51768d",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các phát biểu sau đây phát biểu là là đúng nhất về Firewall",
+  "options": [
+   "Là một giải pháp giúp hệ thống phát hiện và ngăn chặn các truy cập trái phép",
+   "Là một điểm chặn của trong quá trình điều khiển và giám sát",
+   "Là một phần mềm hoặc phần ứng có khả năng ngăn chặn tấn công từ bên trong và bên ngoài vào hệ thống",
+   "Là một vành đai phòng thủ cho máy tính hoặc hệ thống trước những tấn công"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xab850361d1",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Phòng chống tấn công Tấn công từ chối dịch vụ phân bố (DDOS)",
+  "options": [
+   "Hiện nay đã có cách phòng chống hiệu quả",
+   "Có thể hạn chế trong bằng cách lập trình",
+   "Cách hiệu quả duy nhất là lưu trữ và phục hồi (backup và restore)",
+   "Chỉ có thể dùng tường lửa"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x8dda53abcc",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "RSA là giải thuật",
+  "options": [
+   "Mã công khai",
+   "Tất cả đều sai",
+   "Mã khóa riêng",
+   "Mã hóa đối xứng"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xb2a46168bd",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Chính sách bảo mật là",
+  "options": [
+   "Các tập luật được xây dựng nhằm bảo vệ các tấn công bất hợp pháp từ bên ngoài",
+   "Phương thức xác định các hành vi “phù hợp” của các đối tượng tương tác với hệ thống",
+   "Tất cả đều đúng",
+   "Cơ chế mặc định của hệ điều hành"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xb01734d464",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các bước kiểm tra của chứ ký điện tử",
+  "options": [
+   "Không có câu trả lời nào đúng",
+   "Gồm các bước:1.Dùng public key của người gửi (khóa này được thông báo đến mọi người) để giải mã chữ ký số của message,2.Dùng giải thuật (MD5 hoặc SHA) băm message đính kèm, So sánh kết quả thu được ở bước 1 và 2.3.Nếu trùng nhau, ta kết luận message này không bị thay đổi trong quá trình truyền và message này là của người gửi.",
+   "Gồm các bước:1.Dùng public key của người gửi (khóa này được thông báo đến mọi người) để giải mã chữ ký số của message,2.Dùng giải thuật (MD5 hoặc SHA) băm message đính kèm, So sánh kết quả thu được ở bước 1 và 2.3.Nén dữ liệu rồi gởi đi",
+   "Gồm các bước:1.Dùng public key của người gửi (khóa này được thông báo đến mọi người) để giải mã chữ ký số của message,2.Dùng giải thuật (MD5 hoặc SHA) băm message đính kèm, So sánh kết quả thu được ở bước 1 và 2."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x3708cf7f71",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Những gì được dùng để kiểm tra một chữ ký điện tử?",
+  "options": [
+   "Khóa công khai của người gửi",
+   "Khóa riêng của người gửi",
+   "Khóa bí mật của người nhận",
+   "Khóa công khai của người nhận"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xb397c2781b",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Một IP flood theo các host phát tán trực tiếp đến một Web server là một ví dụ của loại tấn công gì ?",
+  "options": [
+   "Tấn công IP",
+   "Trojan Horse",
+   "Tấn công IP, DoS phân tán (DDoS)",
+   "DoS phân tán (DDoS)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xcd705e3fc4",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Đâu là định nghĩa đúng nhất cho tính toàn vẹn của lá chắn bảo vệ",
+  "options": [
+   "đảm bảo rằng chỉ có người dùng hợp pháp có thể truy cập vào các chủ thể mạng để điều khiển ToD",
+   "đảm bảo chỉ các người dùng được xác thực có thế truy cập vào các dữ liệu nhạy cảm",
+   "đảm bảo các dữ liệu, hệ thống mà được cấp quyền truy cập giữ hiệu lực cho các người dùng được xác thực",
+   "đảm bảo chỉ các thực thể được xác thực có thể thay đổi các dữ liệu nhạy cảm",
+   "cấu hình danh sách điều khiển truy cập ví dụ như chỉ một số các giao thức cụ thể được phép thông qua đường bao"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "x6b73fdd9d5",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Trojan Horse là gì?",
+  "options": [
+   "Người sử dụng trái phép thu truy cập vào cơ sở dữ liệu",
+   "Một máy chủ đó tận hiến giám sát các hoạt động hacking",
+   "Gây hại như mã giả mạo hoặc thay thế mã hợp pháp",
+   "Chương trình độc hại lấy cắp tên người dùng và mật khẩu"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "xe447a27fdd",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Khoá riêng có đặc điểm",
+  "options": [
+   "Được thay thế bằng khoá công khai",
+   "Thời gian thực hiện chậm",
+   "Không an toàn",
+   "Thời gian thực hiện nhanh"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe63c9a90d5",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các giao thức được để bảo mật thư điện tử là",
+  "options": [
+   "GPG, S/MINE",
+   "SHA-1, S/MINE",
+   "CAST-128 / IDEA/3DES",
+   "Keboros, X.509"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x3cec30f5e3",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Mã khóa công khai",
+  "options": [
+   "Dùng 1 khóa để mã hóa và 1 khóa để giải mã",
+   "Có thể dung khóa public để mã hóa",
+   "A và B đều đúng",
+   "A và B đều sai"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xa99ecd6154",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "DAC trong DBMS có mấy mức",
+  "options": [
+   "1 mức",
+   "2 mức",
+   "3 mức",
+   "5 mức"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "xccf4918ea4",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Điều gì có khả năng xảy ra nhất ?",
+  "options": [
+   "Sâu DoS đã lây nhiễm cục bộ",
+   "Phần mềm Antivirus cần được cài đặt trên máy chủ đích",
+   "A và B đều có thể xảy ra",
+   "A và B đều không thể xảy ra"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "xe64e0f6e85",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Phương pháp thông tin truy cập từ xa nào được xem như kết nối điển hình đến Internet mọi lúc,nó làm",
+  "options": [
+   "Cable modem & DSL",
+   "Dial-up",
+   "Wireless",
+   "SSH"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "x401baeedf9",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Các chuẩn giao thức mạng không dây nào sau đây phân phối nội dung Wireless Markup Language",
+  "options": [
+   "WAP",
+   "WEP",
+   "802.11g",
+   "SSL"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "x130899c684",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Đặc tính nào của hệ thống bảo mật ngăn chặn vấn đề Replay",
+  "options": [
+   "Confidentiality",
+   "Authentication",
+   "ThreatRemove",
+   "Nonrepudiation"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x312ca3c7fc",
+  "group": "Bổ sung B: câu 96–143",
+  "ref": "bổ sung",
+  "q": "Lấy nội dung bản tin hoặc theo dõi luồng truyền tin là loại tấn công nào:",
+  "options": [
+   "Bị động",
+   "Đều không phải",
+   "Chủ động"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x51cbdbbd52",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security aging time # với chế đô Inactivity",
+  "options": [
+   "Các địa chỉ trên cổng sẽ bị xóa nếu không hoạt động trong một khoảng thời gian nhất định",
+   "Các địa chỉ trên cổng sẽ bị xóa sau một khoảng thời gian nhất định"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "xbf79d690b3",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh: switchport port-security maximum",
+  "options": [
+   "Giá trị mặc định của maximum là 10",
+   "Giá trị mặc định của maximum là 1",
+   "Giá trị mặc định của maximum là số cổng của switch"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "x11382d1278",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Shutdown có phải là một chế độ trong switchport port-security violation không?",
+  "options": [
+   "Sai",
+   "Đúng"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xee1cb8e39d",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Kiểu tấn công nào có mục tiêu nhằm tìm ra thông tin cấu trúc mạng, các cổng và dịch vụ, hệ điều hành mạng, các lỗ hổng bảo mật có thể có trên mạng?",
+  "options": [
+   "access attack",
+   "reconnaisance attacks",
+   "Denial of Service"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xca7619e0b5",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security aging time # với chế đô Absolute",
+  "options": [
+   "Các địa chỉ trên cổng sẽ bị xóa nếu không hoạt động trong một khoảng thời gian nhất định",
+   "Các địa chỉ trên cổng sẽ bị xóa sau một khoảng thời gian nhất định"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x629eb81cc3",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security mac-address sticky",
+  "options": [
+   "Switch học địa chỉ MAC và lưu trong chế độ running configuration",
+   "Switch học địa chỉ MAC và lưu trong NVRAM"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xb80db208ad",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh: spanning-tree portfast bpduguard default có tác dụng:",
+  "options": [
+   "Kích hoạt BPDU Guard trên tất cả các cổng truy cập",
+   "Kích hoạt BPDU Guard trên một cổng truy cập nào đó"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xf4bd87bcef",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "ARP Spoofing là kiểu tấn công mà",
+  "options": [
+   "Người tấn công sửa địa chỉ MAC (trong gói tin) máy của mình để khớp với địa chỉ MAC của máy muốn tấn công để gói tin chuyển cho máy của nạn nhân được chuyển qua máy của mình",
+   "Người tấn công sửa địa chỉ MAC (trong gói tin) tất cả các máy thành địa chỉ MAC máy của mình để bảng cập nhật ARP bị lỗi"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x648fc2dd48",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Loại chương trình nào dưới đây nhân bản bằng cách tự chèn (copy) vào chương trình khác?",
+  "options": [
+   "Virus",
+   "Trojan Horses",
+   "Worm"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xd63073a7e9",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Portfast trong spanning-tree portfast {default} có nghĩa là:",
+  "options": [
+   "Ngay lập tức chuyển một cổng (port) từ trạng thái forwarding sang trạng thái blocking",
+   "Ngay lập tức chuyển một cổng (port) từ trạng thái blocking sang trạng thái forwarding",
+   "Ngay lập tức chuyển một cổng (port) sang trạng thái disable"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x658b09e2f6",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "no edp enable",
+  "options": [
+   "Để ngắt chế độ hoạt động của giao thức cdp trên một cổng của thiết bị",
+   "Để ngắt chế độ hoạt động của giao thức cdp trên thiết bị"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x5f73ba0301",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security maximum",
+  "options": [
+   "Số lượng địa chỉ MAC nhiều nhất có thể được cấu hình",
+   "Đặt chế độ an ninh cho tất cả các cổng",
+   "Đặt chế độ an ninh cao nhất"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x5eb3719095",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Loại chương trình nào dưới đây là một chương trình độc lập, gây tác hại cho các chương trình khác và không cần sự can thiệp của người dùng hay chương trình khác để nhân bản?",
+  "options": [
+   "Trojan Horses",
+   "Worm",
+   "Virus"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xf5336788da",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security",
+  "options": [
+   "Dùng để kích hoạt chế độ an ninh cho 1 nhóm cổng",
+   "Dùng để kích hoạt chế độ an ninh cho tất cả các cổngp",
+   "Dùng để kích hoạt chế độ an ninh cho 1 cổng"
+  ],
+  "answer": 2,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x7bed60ee7f",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh switchport mode access|trunk có tác dụng để:",
+  "options": [
+   "Ngắt chế độ tự động auto trunking của giao thức DTP",
+   "Ngắt chế độ tự động auto discover của giao thức CDP",
+   "Kết nối các PC với nhau"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xe277e5d599",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Gratuitous ARP",
+  "options": [
+   "Là gói tín ARP Reply gửi bởi Client",
+   "Là gói tín ARP Request gửi bởi Client"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xcc756333a8",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Tấn công DoS sẽ gây gián đoạn kết nối và gây mất tài nguyên thời gian và tiền bạc. Đúng hay sai?",
+  "options": [
+   "Sai. DoS không gây gián đoạn kết nối khiến yêu cầu của máy khách bị chuyển đến địa chỉ khác",
+   "Đúng",
+   "Sai. DoS không gây gián đoạn kết nối nhưng xóa dữ liệu trên máy chủ, làm máy khách không truy cập được"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x4a8636a9fa",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Trong thuật ngữ authentication, authorization and accounting (AAA) thì authorization liên quan đến:",
+  "options": [
+   "Ghi lại những tác vụ, công việc mà người dùng (truy cập hợp pháp) thực hiện trên mạng",
+   "Hoạt động nào mà người dùng (là người truy cập hợp pháp) được thực hiện",
+   "Người nào được quyền truy cập vào network"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x486df585fa",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh: switchport port-security mac-address là chế độ cấu hình nào:",
+  "options": [
+   "Dynamically learned sticky",
+   "Manually Configed",
+   "Dynamically learned"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xc0b2be3b5b",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "show switchport port-security hoạt động với chế độ nào:",
+  "options": [
+   "Switch(config-if)#",
+   "Switch(config)#",
+   "Switch#"
+  ],
+  "answer": 2,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xe08e48f1ef",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "ip arp inspection validate",
+  "options": [
+   "Sử dụng đê drop các gói tin khi địa chỉ IP không hợp lệ",
+   "Sử dụng để drop các gói tin ARP khi địa chỉ IP không hợp lệ"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x3748290428",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Cisco Discovery Protocol (CDP)",
+  "options": [
+   "Là giao thức Layer 2 dành riêng cho thiết bị CISCO",
+   "Là giao thức Layer 2 dùng cho thiết bị CISCO và các thiết bị khác",
+   "Là giao thức Layer 3 dùng cho thiết bị CISCO và các thiết bị khác",
+   "Là giao thức Layer 3 dành riêng cho thiết bị CISCO"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xde8feb1b9f",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security violation có mấy chế độ",
+  "options": [
+   "Có 2 loại",
+   "Có 4 loại",
+   "Có 3 loại"
+  ],
+  "answer": 2,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xf39d6ea9c1",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "DHCP Spoofing",
+  "options": [
+   "Là kiểu tấn công trong đó có một server DHCP giả được nối vào mạng và cung cấp địa chỉ IP sai cho Client",
+   "Là kiểu tấn công tạo ra một DoS cho các Client đang kết nối"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x79d2675a25",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh switchport nonegotiatate dùng để",
+  "options": [
+   "Ngắt chế độ tự động auto discover của giao thức CDP",
+   "Ngắt cổng, chuyển sang chế độ không hoạt động",
+   "Ngắt chế độ tự động auto trunking của giao thức DTP"
+  ],
+  "answer": 2,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x76c997fe24",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh service password-encryption dùng để:",
+  "options": [
+   "Bỏ chế độ auto của dịch vụ password-encryption",
+   "Mã hóa tất cả các mật khẩu dạng plain-text",
+   "Mã hóa tất cả các dữ liệu"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x2a19242f8b",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Defense-in-depth",
+  "options": [
+   "Là một phương pháp, chiến lược để chống tấn công",
+   "Là một loại phần mềm",
+   "Là tên một tổ chức về Internet (như là IANA, ENUM ...)",
+   "Là một kiểu tấn công"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x16eddca519",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "interface range",
+  "options": [
+   "Dùng đặt tên cổng là range",
+   "Dùng để cấu hình chung cho một nhóm cổng",
+   "Dùng truy xuất nhóm cổng có tên là range"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x2a00eb8753",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "ip dhcp snooping",
+  "options": [
+   "Kiểm tra các gói tin trên các cổng trusted",
+   "Kiểm tra các gói tin DHCP trên các cổng trusted",
+   "Kiểm tra các gói tin trên các cổng untrusted",
+   "Kiểm tra các gói tin DHCP trên các cổng untrusted"
+  ],
+  "answer": 3,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xc894b2764f",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Các công cụ ứng dụng như nslookup và whois được sử dụng trong kiểu tấn công nào?",
+  "options": [
+   "access attack",
+   "reconnaisance attacks",
+   "Denial of Service"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x4f8ae4d6cc",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "ip dhcp snooping vlan #",
+  "options": [
+   "Kích hoạt DHCP Snooping trên Vlan 1",
+   "Kích hoạt DHCP Snooping trên các Vlan trong danh sách liệt kê",
+   "Kích hoạt DHCP Snooping Native Vlan"
+  ],
+  "answer": 1,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x107a090e2c",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security aging type",
+  "options": [
+   "Có 4 loại",
+   "Có 3 loại",
+   "Có 2 loại"
+  ],
+  "answer": 2,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x02f534cbc2",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "switchport port-security mac-address sticky",
+  "options": [
+   "Dynamically Learned Sticky",
+   "Manually Configed",
+   "Dynamically Learned"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "xe7abf442bf",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Câu lệnh security password min-length có ý nghĩa:",
+  "options": [
+   "Yêu cầu đặt password ngắn gọn",
+   "Mã hóa password với độ dài khóa RSA là min-length",
+   "Đặt chế độ bảo vệ password ở mức thấp nhất",
+   "Yêu cầu số lượng ký tự ít nhất mà password phải được đặt"
+  ],
+  "answer": 3,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
+ },
+ {
+  "id": "x4bf3c57800",
+  "group": "Thiết bị Cisco: câu 1–35",
+  "ref": "bổ sung",
+  "q": "Bpduguard trong spanning-tree bpduguard enable có nghĩa là:",
+  "options": [
+   "Ngay lập tức chuyển một cổng (port) sang trạng thái disable",
+   "Ngay lập tức chuyển một cổng (port) từ trạng thái blocking sang trạng thái forwarding",
+   "Ngay lập tức chuyển một cổng (port) từ trạng thái forwarding sang trạng thái blocking"
+  ],
+  "answer": 0,
+  "note": "Tài liệu không ghi rõ đáp án. Đáp án này do AI chọn, nên kiểm tra lại."
  }
 ];
